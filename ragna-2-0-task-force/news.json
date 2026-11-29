@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T07:37:50.324Z",
- "digest": "30 AMR headlines in the last two weeks; most about one health (2), surveillance (2), policy (1).",
+ "updated": "2026-11-29T20:38:22.498Z",
+ "digest": "30 AMR headlines in the last two weeks; most about surveillance (2), one health (1), policy (1).",
  "items": [
   {
    "title": "Westfield Health Bulletin: Antimicrobial resistance causes, risks, and what to do",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdUg3YXQzSktzZDlFX29vR29PLV9IcTZVaXc4bDZvYTNsMEFmbkpVbTZjeDBQUFc2LWVKNWRiZUF2ZmgtNGRJNGQ1N1lJSmpKcDNCZEZlbHRFSllWQU1tWVZqWi1UVG5qZWVGOGlzZnJQeUI2VkkwM3NselFWcVdheXpXUDNnWWl2NkFMS2xfZjc4dzR1Q1EzeWlEN1BxY1NIcGowRFYteE14X0tRUTVHWWRaV2EwQ0tUQWtxMFJzTXBUWVRXNE5naUln?oc=5",
-   "source": "MassLive.com",
+   "source": "MassLive",
    "date": "2026-11-28T11:00:00.000Z",
    "tags": []
   },
@@ -56,20 +56,18 @@
    "tags": []
   },
   {
+   "title": "Optimizing Antimicrobial Use In Immunocompromised and Critically Ill Patients",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVDdySXZFamFQLUlWSVdjYTdmZXB2ZTN2cGJHZzlpTms1V2N0V1NyTC0yNzNjck1QTllOdmhYZmhRUkgzcmlxY25ibngyaFZZV1FMOXJrVnJ2NlloX2Q4aFJaWFFFVTQyMGRCWWRkbmhYNEY2cFVCcDdzVW40TjlWLXg2ZV91Zi1FRE5HRnlTeXpLX091WE1nSU5LeFdSQnpPMWcycnRrRTBveTRmbnEtcHVYUlBiM0stMDlKTGFNa2FXTkc1UGtlX1A3WUJEdlV0VmMxZ3BFSXU?oc=5",
+   "source": "Pharmacy Practice News",
+   "date": "2026-11-27T17:07:15.000Z",
+   "tags": []
+  },
+  {
    "title": "Superbug infections up 72%: Can Europe’s new pharma reward turn the tide?",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjNJM1RKSzZQVUlCZGtkbHByQzUzTDFGN1JvNTdkc2xaUG9sUDhOWFJWTXJLQjJ0Vks3Y05KSldwcUtpTjdXbmJWR0lWV0IwLVNKUU5QUUdMbnNnd0k3aXNKcTNVWDdDZUliOXFWbkczZC1mMnRUN0g0TWxjX3VIYVFBNWRzNUREOTgxc3pYcFFydUhhQUpEM3VyRkJ5a0pyRDZPV19FTQ?oc=5",
    "source": "EU Perspectives",
    "date": "2026-11-27T15:59:58.000Z",
    "tags": []
-  },
-  {
-   "title": "Cationic Supramolecule Treats Fungal and Bacterial Keratitis in Animal Models",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGI2TjJKME52MTdIdVJLb2szS0sxYmxHYVI0NEtYZ1J5SDVXbU9jb2FrcGV3WE1YZUE1bGZPVnFHUEUwUEJKUjlRYUU0cmNNTUVlejhhamR5Wlh2bDM1NXpabHB6OW1MS3VyNGN5allvVlhMTUtNMzh4SmhodVk5X05NRTNpOTJNZUUwY3V6Z0lCeEVXZmx1anNLaTgxUzZpazFVNQ?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-11-27T10:56:50.000Z",
-   "tags": [
-    "One Health"
-   ]
   },
   {
    "title": "Urine Bacterial Surveillance in Jordan Shows Rising Resistance and ESBL Rates",
@@ -139,6 +137,13 @@
    "tags": []
   },
   {
+   "title": "Leighton Hospital issues warning over antibiotic resistance amid worrying rise",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0p6MGJLQkZwVkxqOFdDSEd1ZWlpR3dfMjFaM1otb0FmRXZlVDk0RVJPN00zWExJSUFqNHpLaXUzNFZrYk0zdG84cm1ybEJWTnVZRVlteGEyV0dfVlNZUjZSYkFJblZuUmUwSzJGV0k4amFWOXQ3NXFOS2ZrTmVKVnBudk4?oc=5",
+   "source": "Yahoo News UK",
+   "date": "2026-11-26T13:00:00.000Z",
+   "tags": []
+  },
+  {
    "title": "Beyond Antibiotics: The Pharmaceutical Industry’s Role in Addressing AMR",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYUFYNTBHQnA2LTBTQXNrOVRQWjM1N3RfZ3A5Z0xBdnlMbDdYTmlRc1N5WV9ldElIa0ZzY3RoeVV6bjVISWd1MWtCX2VtWVN2bHBTTGg1YVpQOWRpRDFzNFVTLXEwNENIX096a0luZ0NqT0ZwRmU0MWRadERxelhmT192aGQyQzc3SUtaY3RvS3lkYkpEdFpTSmluV1ZDUkhlbWxMNzVMVlc4cTZTMkFlRDIxR0VsQ2JVTmNCS182NFA1VlNUTHROeU5ZU2VwMmthYXdWSUE1dGJKUjg2cmdBbFZIb9IB4wFBVV95cUxQYUFYNTBHQnA2LTBTQXNrOVRQWjM1N3RfZ3A5Z0xBdnlMbDdYTmlRc1N5WV9ldElIa0ZzY3RoeVV6bjVISWd1MWtCX2VtWVN2bHBTTGg1YVpQOWRpRDFzNFVTLXEwNENIX096a0luZ0NqT0ZwRmU0MWRadERxelhmT192aGQyQzc3SUtaY3RvS3lkYkpEdFpTSmluV1ZDUkhlbWxMNzVMVlc4cTZTMkFlRDIxR0VsQ2JVTmNCS182NFA1VlNUTHROeU5ZU2VwMmthYXdWSUE1dGJKUjg2cmdBbFZIbw?oc=5",
    "source": "ETPharma",
@@ -185,13 +190,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMUpxX1c1bXdlTjN6OEdCWEc2SUFSWEVTeDN3cG05ckNnUFREWjE3enk1MjNWNGJ3ZUZQend6cDRkTUxDdmpibUtHeFFiSl9EcWZrc3lkTmlLNlc4TEdUTGV2SHdrU2hEN1o0cElTeFFIaXgyYTF6bFZsMmJJbHBOeUEzb2dkMVc4NGlEUzlId1ZGZWY2Z0N2S1VnQVdwaWo3WGd0LXNmRWhjUkxzN2ZuTDdDZjZiQy1tUGM0Q2hDOGhIUQ?oc=5",
    "source": "Bioengineer.org",
    "date": "2026-11-25T22:47:50.000Z",
-   "tags": []
-  },
-  {
-   "title": "HOSA Future Health Professionals at Rock Ridge help teach other kids about antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWJHWFFOdmw0dk95TFRVaC1Tc1JEOWNnTUpNTkI2LW1OdFBTZm95T041Q0ZTWFJwRk56RzB0TGZCZ1hOUUV3c1JQY3cyWWJkTGpjNWJxaVBTSURIbU1MQ1R3TmpIV2tzUk1VbGFiSVN6MEF4MEZVeXhOQ0lNRjByeG90X2xFMzdxNjQ4UEV4VXdHWEk5VHN5d0ZaRUdDdGRBbktyT2xPTkM1N2w3c0pYYVZvSjNMc0hkSmJmYmNLZkg0eGtsTVhwdElIRUR5QQ?oc=5",
-   "source": "WDIO News",
-   "date": "2026-11-25T21:19:53.000Z",
    "tags": []
   },
   {
