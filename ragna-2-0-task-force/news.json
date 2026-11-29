@@ -1,12 +1,19 @@
 {
- "updated": "2026-11-28T20:13:45.704Z",
- "digest": "30 AMR headlines in the last two weeks; most about one health (3), surveillance (3), r&d (1).",
+ "updated": "2026-11-29T07:37:50.324Z",
+ "digest": "30 AMR headlines in the last two weeks; most about one health (2), surveillance (2), policy (1).",
  "items": [
   {
    "title": "Westfield Health Bulletin: Antimicrobial resistance causes, risks, and what to do",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdUg3YXQzSktzZDlFX29vR29PLV9IcTZVaXc4bDZvYTNsMEFmbkpVbTZjeDBQUFc2LWVKNWRiZUF2ZmgtNGRJNGQ1N1lJSmpKcDNCZEZlbHRFSllWQU1tWVZqWi1UVG5qZWVGOGlzZnJQeUI2VkkwM3NselFWcVdheXpXUDNnWWl2NkFMS2xfZjc4dzR1Q1EzeWlEN1BxY1NIcGowRFYteE14X0tRUTVHWWRaV2EwQ0tUQWtxMFJzTXBUWVRXNE5naUln?oc=5",
-   "source": "MassLive",
+   "source": "MassLive.com",
    "date": "2026-11-28T11:00:00.000Z",
+   "tags": []
+  },
+  {
+   "title": "The AMR paradox — better prepared, yet far from winning",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkdGMkIybXAteVcwMkpfOTgxNFhZLXZpUTN3dEllX1pnU24zaVdkUjJmV2E0UnptcTMzSmpBaGxGRTU0RDFNR0lXVzZ2WjhpRFpGYXlraVViWHFMV2dMSFJldGpiMjdyajdoY3JCSXEyNktfR0RhaGk5V1ExZDFHZXJURW5kV3B3WDRrbVBVVFB2Q1hKQlFlLXdaanJpNDNDa1NSZEpPbWtDeWFLdXNLOW930gG4AUFVX3lxTE0wMHJoWHhkNHpWR2FEdzJnVk85V1luanZ5WW91VTBjcmk2WEx3WldkN1ViQjlLa2NiS3I5ejVwZG5LZGxHVjRSTWxxWmxheVlwM3RhR3FjdlNDX2lva0dyMDhHeVNfblNNT2t3X1RBSUR2ejhNUUU0ZXgtY2JrUFZEYUxFcjZaLXR6dHBPZi0tcmhhYjFnN2NBUkJqV05nSVQ0SEM2ZjRqRmQyb0hnbzlCLVV5Z01CNHk?oc=5",
+   "source": "The Indian Express",
+   "date": "2026-11-28T01:30:50.000Z",
    "tags": []
   },
   {
@@ -49,6 +56,13 @@
    "tags": []
   },
   {
+   "title": "Superbug infections up 72%: Can Europe’s new pharma reward turn the tide?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTjNJM1RKSzZQVUlCZGtkbHByQzUzTDFGN1JvNTdkc2xaUG9sUDhOWFJWTXJLQjJ0Vks3Y05KSldwcUtpTjdXbmJWR0lWV0IwLVNKUU5QUUdMbnNnd0k3aXNKcTNVWDdDZUliOXFWbkczZC1mMnRUN0g0TWxjX3VIYVFBNWRzNUREOTgxc3pYcFFydUhhQUpEM3VyRkJ5a0pyRDZPV19FTQ?oc=5",
+   "source": "EU Perspectives",
+   "date": "2026-11-27T15:59:58.000Z",
+   "tags": []
+  },
+  {
    "title": "Cationic Supramolecule Treats Fungal and Bacterial Keratitis in Animal Models",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGI2TjJKME52MTdIdVJLb2szS0sxYmxHYVI0NEtYZ1J5SDVXbU9jb2FrcGV3WE1YZUE1bGZPVnFHUEUwUEJKUjlRYUU0cmNNTUVlejhhamR5Wlh2bDM1NXpabHB6OW1MS3VyNGN5allvVlhMTUtNMzh4SmhodVk5X05NRTNpOTJNZUUwY3V6Z0lCeEVXZmx1anNLaTgxUzZpazFVNQ?oc=5",
    "source": "Bioengineer.org",
@@ -78,6 +92,20 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMXhUTXJFZ0RSOWMwOUJwWkt2SDZJU29fS19QZGt3bFc2YkhJaF81WmZBN183ZWliSFA3ZWtKOTlmeVVnWE0xSy1yM010MDZtR1JSNGNQNEZGMEdMa2ktYzlZMEk4aEdkb0hGV2tkeDV4eWNjRll5VFA3S2lSRUhJakRKemtxejA0c0dpRGpYVlMtV2FCR3NYVUpBeUlXY29mZk81aGtqQi1pMl9tdndVMFlOcGdIMzl2Rkpxa3J3?oc=5",
    "source": "Bioengineer.org",
    "date": "2026-11-27T06:30:47.000Z",
+   "tags": []
+  },
+  {
+   "title": "Hyphens Pharma licenses Seysara® for ASEAN countries",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pLXZzLXhoNmVMbzNfSGl6azlNZmNZSzVqM01mVjBFdmVRWDlJUTBqSXR3X21Xak5adFVQRzVqVDVpSnVkdnpQTDVnTHZFcEU5ZjZJYUF4a0I2clFC?oc=5",
+   "source": "ACROFAN USA",
+   "date": "2026-11-26T22:41:54.000Z",
+   "tags": []
+  },
+  {
+   "title": "Eight more die amid measles outbreak in Bangladesh",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LNXQ4dGdCUVJnWTVveVlIVWJidEhIUm9JMDY1aVYwcENkcDNGejNFRkJBVnAzLTR6akdVbTJHbDB0c0tOV0N4bU14X3ZpRC1EWk9nZUwxRG9udExqWFhwbDNHYmFyNlB5?oc=5",
+   "source": "Banglanews24",
+   "date": "2026-11-26T19:49:00.000Z",
    "tags": []
   },
   {
@@ -111,6 +139,13 @@
    "tags": []
   },
   {
+   "title": "Beyond Antibiotics: The Pharmaceutical Industry’s Role in Addressing AMR",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYUFYNTBHQnA2LTBTQXNrOVRQWjM1N3RfZ3A5Z0xBdnlMbDdYTmlRc1N5WV9ldElIa0ZzY3RoeVV6bjVISWd1MWtCX2VtWVN2bHBTTGg1YVpQOWRpRDFzNFVTLXEwNENIX096a0luZ0NqT0ZwRmU0MWRadERxelhmT192aGQyQzc3SUtaY3RvS3lkYkpEdFpTSmluV1ZDUkhlbWxMNzVMVlc4cTZTMkFlRDIxR0VsQ2JVTmNCS182NFA1VlNUTHROeU5ZU2VwMmthYXdWSUE1dGJKUjg2cmdBbFZIb9IB4wFBVV95cUxQYUFYNTBHQnA2LTBTQXNrOVRQWjM1N3RfZ3A5Z0xBdnlMbDdYTmlRc1N5WV9ldElIa0ZzY3RoeVV6bjVISWd1MWtCX2VtWVN2bHBTTGg1YVpQOWRpRDFzNFVTLXEwNENIX096a0luZ0NqT0ZwRmU0MWRadERxelhmT192aGQyQzc3SUtaY3RvS3lkYkpEdFpTSmluV1ZDUkhlbWxMNzVMVlc4cTZTMkFlRDIxR0VsQ2JVTmNCS182NFA1VlNUTHROeU5ZU2VwMmthYXdWSUE1dGJKUjg2cmdBbFZIbw?oc=5",
+   "source": "ETPharma",
+   "date": "2026-11-26T12:30:53.000Z",
+   "tags": []
+  },
+  {
    "title": "WHO adds Innoviva's zoliflodacin as a single-dose oral option for gonorrhea",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2dsaTZlMzNuajdYQ3lBLUVQRGt3M2haMU5BNTF4SXZMSFJxOXVUZWFEbWZ0TGJGSXVmX1ZPSkZydXlnLU1qRG16YW5FTU1wZnhFR3pTc3VudzVuVjczaU9hY1VFeW1DSmpMUGtGOHhqWHdZM2ROa2JfYnVsRUp0M1lpd3FYTktXODhfa2lMeWdEdkdQNllTd1ZVbw?oc=5",
    "source": "MLQ.ai",
@@ -125,6 +160,13 @@
    "tags": []
   },
   {
+   "title": "Staphylococcus Caprae Isolates Reveal Divergent Host Colonization and Antibiotic Resistance Traits",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnJpbTd3VkVXZnNCR1hLdGk5aWtneWdiSDc2dG5QcnNCaXdGUHhyZW1mRmtnNjlYeElmNElBX3NOZXNNYkMtOEZUSW5VOHdOUmFqRzZjd2J1bVo5dXFMTy1fOEc0M21yZW9keWJHU0g4TEsyckNHTUxpMXQtV3JhaU0xRFl4bHRfSW9hc1pxMTI1c1NSSGNxY2dpamJQRkVyZGFUUVZxZ1BSZFFCUkRJbW9RZVJhMzltYWJEVGtndzI?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-11-26T06:31:36.000Z",
+   "tags": []
+  },
+  {
    "title": "UKHSA reviews antimicrobial resistance of Listeria",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY25BaHBKMk1Td3lUV3prd3hBZTkyOEpZREpJMExEbEQwT2NSbmthZHE1Q2VSQUlXc3JQU1Uyd2NVMnRLbHNKalpFamU4bjNhU0t4Mlo0bHg0RHBwQ2UtY2dQQjNvQUx4NmJoRndlWVR0TVBndVA0TVpIS2MxNFpTRjUxM0tiSFJia3huWTVRcW5wWi1L?oc=5",
    "source": "Food Safety News",
@@ -132,38 +174,11 @@
    "tags": []
   },
   {
-   "title": "Molecular Diagnostics With Stewardship Are Associated With Lower Bloodstream Infection Mortality",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXlnU0Rnc1BKYnZvcG1OLTJiSVJzZEVtSnctMTRZdDF0Q2RLMUU3MGU0czFTbEwxc3R0dkEwdU5Oc2d3Ml9FNE92UGtXY0FNNUhRVVpmVVkyRzR5d19HZW5zQTRkSzJoNTdQM2N0RjJObWFXOWwxNmdrcEtlUUN4VHdXU3RHdDhPVS1fbkNKajZ2SHJoZFBvZG1kWDRGVVh2QWdtbV9zUXlDTWpKVk85TlAzQk5hMmRRNWlEdG9B?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-11-26T04:25:17.000Z",
-   "tags": [
-    "R&D"
-   ]
-  },
-  {
-   "title": "WHO Recommends New Oral Antibiotic For Gonorrhoea Amid Rising Resistance",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWDBTVzZkWUVtY05zbXJQLUtwcENSX19VNDAyYkJ3NUJ2clRuT0prTDd4V2NKQTZJMWF6MWt6NlRTS1dscEhVdVpKWlNNemVaeE5fVDBhSS1PM0ZKaDBqN2Q5aDBXeEJJODJnWEUzR1hfdTRPV2NnZDV5ZzJRZnUzc2ZiOThoQVRlYlFfZ3Vhd0oxWHpPNExjQVF4em9pYkZEUF9yZXNwbVpGU1pHYnVFb0dTNDRaZ3c2YVZpZTVIcXRvODhKWExleGRn?oc=5",
-   "source": "Health and Me",
-   "date": "2026-11-26T02:59:37.000Z",
+   "title": "World AMR Awareness Week 2026 Puts Prevention First as Drug-Resistant Infections Keep Rising",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaW1Xa1B6aGQ3MTZoQm5fQWUtTmVnLUN5VlNSZW5qOWZweVRFVjBtUzVGM3pJRGRfUHJOS1k0YlRpY0J2N2JPUV9BdXNYc21hOU52aUxodGg3U1ZaRER3RjRYZVNNMXduZllvWi1ud2dmS2ZUU19mcGlCVl9SbUV6QmZRT1dqUEFNV0xYOV81cm90X3VuV21xVVNUbUxMQ2dLNGtiV1hENWoxV2hiSThzOE9RSWdDa3JxVVZ1TQ?oc=5",
+   "source": "GeneOnline",
+   "date": "2026-11-26T02:18:24.000Z",
    "tags": []
-  },
-  {
-   "title": "WHO recommends new oral treatment option for gonorrhoea and reports new data on antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORU5nd1NyWGJHd282ckVkeHhzWmluTGNfX24xT3I1QmNnOVN4Q3ZGd2JQcU80NWVpaVFCOFhsLTJoUUhfYlp5NkN0VW94X28xU3paSXhqOTZtaU9BVG9FbFU0Wm5CYl8yMjhQOGhuSTFBZW5IQzNXODl1QklIT3RVYjVuVXlDeUZicFpyVDFUTnRtRWpFZUZDTFZKWlpXMUVkelMyU0JGN280ZGt2cmkxbGdsQUFoSjNmeE1XekVPUTVmT1UzRFlQME5VVFVTOGVr?oc=5",
-   "source": "European AIDS Treatment Group",
-   "date": "2026-11-26T02:51:30.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Bacterial Communities and Environmental Reservoirs Interconnect to Drive Antibiotic Resistance",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEJZb1A5dHdJS1hHMHp0VzY2ZFFVdnpwclp3TXBnVlhtZXNfdGZhMi1KRHlpQXh2a21XcWtGc0lCU1N0WG1sd25pby1ZbXg2aVFqcnU0bkxQTThXMXJ1QzZuZS1vUVRUTWpNSGtmWjIxNEhFdlV1OVlkcVZDN2pLV0Z4NndwT25rYk5NejBPOXQtaFBYaFFncnJuT1VpTWtWYkhpdm94QmtoSkl3Qk1lcmMyT3VEQ1hBeWUw?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-11-25T23:12:55.000Z",
-   "tags": [
-    "One Health"
-   ]
   },
   {
    "title": "Nanomaterial Strategies Offer Multimodal Mechanisms to Circumvent Pathogen Antimicrobial Resistance",
@@ -194,13 +209,6 @@
    "tags": []
   },
   {
-   "title": "DNA Hypomethylation Promotes Levofloxacin Resistance in Helicobacter pylori via ABC Transporters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTjh3LTdub2lYZlhnTUczdkZ3QW5najF6T0Q3VGxTNWNVdFgxeXBfTGl4ZlI5cnZUa1BOdzRFWW5nS2cxaEt2WmZKVEJpMUNobjVHY3YxYkgzUTFaOEtwekVtbjNMdy16Tml1aWsyTUhPc0dkMkVfeS1jaFE2LW1HUUQ5LXI1SHlkSENWeERORkJROEdlZFV0cV9qM1RTRTJhSV9iRUxfWXR6Y1VhbFlIendzVFRuMEtSbXh5cjln?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-11-25T21:12:28.000Z",
-   "tags": []
-  },
-  {
    "title": ") Receives WHO Recommendation as Alternative Treatment for Uncomplicated Urogenital Gonorrhea",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNmJNa0NQOGJaWWg0N2dpTHRHbnZsUVhuVmJQX2Z2Q0tXQ2FjSEFWM2VXNWNjUjhuZHV2b0xIc0JMUjVpX2NiOTJDb3psS2Y4ckhLNHQ1dE9lRlpMSFFWNGYxQVZCY1JMd3VLU3I3a1dVMVYxSEJySmdvdUxuUTZMZE04LWVUWFNZM3c3cE1ybTVDWlBZd0hzYlpsVzJkSUM2c3JnZFBkNzljS295Y0ZDemRnNER2NkR5aWxIUEduamJkSFZGcG82TG80N3NEUE5Tampzam1SNVJiaGJ5QjhCMjhXZlA1R0V5d3FBZEJxZjhYRUpIMVdBdnhTS2gyazNvSGc?oc=5",
    "source": "Business Wire",
@@ -212,20 +220,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZEZHV3Z4UTVqTWdwSzZGcC1PWUJqdGY2bmwwTWl1VXVrREpLcVo2bFd2dnUyN2VoM0h5VmxKdkF2VGM5YmdfUTBIelFuOGxZZDVtQXN1UHhRZ1FYeTY1ckcyTkVDVDlaRGVRZDNDUWpQUmQwY2pucUg5enZsbXVqcEVaMDFqX3EzZDJYR0lZODhwS09GVTRaNEZxVng1Rk8wUW94MFZ6WENkbEVsaS1DRXdYQjh6WEtzNl9xV2R3bUJTQXVMYkE?oc=5",
    "source": "Bioengineer.org",
    "date": "2026-11-25T19:36:55.000Z",
-   "tags": []
-  },
-  {
-   "title": "Nonantibiotic Farm Compounds Sustain Bacterial Resistance Across Global Food Systems",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUhSYlkyempicDIzcnpXY1AxZ2ZwNjU0SnN0NzRPaU5qaTZ0TWwwUkI1VVRMNEVGaDdIaThSdE1uYmxiT2NRT1J4QXA3VWd3ek5Najd5N0NsRlR1amhMcG96cFlaOFV0djl3U2VyZndhQ3NRLVc5MXAxYURGX0dNOTBwc2lFZlhhNnBDVkt3LXFJclVEZUpnUElkOEdOVDFiYi1ZY3ZWV1FETVJxblE?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-11-25T19:21:55.000Z",
-   "tags": []
-  },
-  {
-   "title": "Biocurious: Antimicrobial resistance ‘no longer a distant threat’",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPYzFmRndMZE9pWEFJX0dHQXlnMEFpbUo4UThya1o4MEhRVUxLa19URzR2S2ZwNjEtckZsYlAtLTZEdWU4SXlVRllVOFh3eEI5NW54MTdmSk9wT24zSmt2V1phR2d3XzhVdmRweS1QWXlMRmIycUUzWmh5TkFPa0hJc2lZUndEN2NteFFWQ2phRkRNWG56eHE0TGlmSkNFeGJQcl9naFVUZ0RtQ0NVbEhvb2s5ekhKX3JVMTZab2o0dkpSMGdMWjM3TFJkdHNUM1cydWJhX3VJS2k4SHhGQVFKTlB2VHdzR3VCZmR6UXRmbw?oc=5",
-   "source": "NT News",
-   "date": "2026-11-25T14:45:00.000Z",
    "tags": []
   }
  ]
