@@ -1,22 +1,115 @@
 {
- "updated": "2026-12-03T07:39:49.877Z",
- "digest": "30 AMR headlines in the last two weeks; most about one health (4), regulation (2), policy (2).",
+ "updated": "2026-12-04T07:59:52.221Z",
+ "digest": "30 AMR headlines in the last two weeks; most about one health (3), regulation (2), surveillance (1).",
  "items": [
+  {
+   "title": "Indiscriminate antibiotic use fuelling epidemic – Kano disease control centre",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTVNuNURRRDJFS25kcl95azJpb1pvM0RVbnQ1YUlfcmlnVDN5SWFtNHZybGg0WXE2SHlWVkozU0VLOTA5N1l5dE5uMkpranR5dldHY1MxUU5ERlNvdldKMTJ2d0RvRHJyWUNUcnlEU25jVkstRmE0N1R4YnN3VjZ5LW0ya05PbEc5dHliVkxjYmN2NC15STViVkVac0RmOGI4?oc=5",
+   "source": "Daily Trust",
+   "date": "2026-12-04T05:36:05.000Z",
+   "tags": []
+  },
+  {
+   "title": "Targeted mutation checks boost genome resistance prediction in canine pyoderma bacteria",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOGREcGNnd0RVZkNQaThMMDdjY2JERkFWWGZjb1ZYMzY4VmhKSXhzOTRNbmMwODh6dE9mWmpEbnVpN3QtVm80QW9rTVRsU2dZTUQwOFprUWVGOGxfaThnc253TUNSandGOVllZzZtT1ZsQVp6TFRVOHpUMFFXMFpGQ3hEbTlSRnpBT3p0S2hyT1g1UDlwRmxPM3p1Z2lHYWVsQWFQa0s4WXV0MXFoZnlob2d3?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-12-04T04:03:58.000Z",
+   "tags": []
+  },
+  {
+   "title": "Nigeria’s Silent AMR Crisis: Fighting Drug Resistance Without Enough Data?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMDhWNHBPUXlGV1lKQ05TZjdxUXd3SnhkZmhZWGplN0t4a3VLTUtiblpvU0E3cVZydGNfMG5RcHExa2hyYTFvc0dCdllDUmdSOUtFNFlreWlLMW5OaC1PS0xUdUQ5RWJVOU1WbG9NOFdvb1JlNkFBR1R2bm1OQlFrM2NCdWozaU43aVExbzl6M2hHMzZxSXdFYmhqaw?oc=5",
+   "source": "Independent Newspaper Nigeria",
+   "date": "2026-12-04T00:02:37.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Antimicrobial Resistance – Animal and Human Health",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDQycjJDdW9iME5mWWY1ZGUyUU9sSm1aSnlaeUxjeWhtbnlTaXloTlBLR2UxeEZtNzlBa2REZE9CWkxIQWQ0blpKU1hSRWx4R2RiVWhGRkhJWHJoYmNPNEtGMFFKcHlvUmZVcjZXM0didXNpRUFVeDVBQVVmd0JhbEVWampQRlcySUhCb0lRREJBcGcxeVF5dmg4MFVqdHdFSlhlYzhCQQ?oc=5",
+   "source": "Health and Social Care Alliance Scotland",
+   "date": "2026-12-03T21:58:19.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "Antimicrobial Resistance – Living with a recurring infection",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWkJfdVplVUhqa1hIMVN0SEVZdTAyVWhTcG5ib0NmaExhOURUZlhId3AxRVZNeEdzYnV6NDNpYXJBdWRaZDBuRDZWamdkMmxBSmxZaldqRmNsdGs1YjJVZTVlbm43ZUVteUlPWVVGbXZDRHR0Y0NnS2cxcTRORmtCSWNEZ1J4aXRKZi0yaV96X1B3YUJBUllZTkJpVFRrV1Vfd1o5aXk0SHZwSXc5REFLNTkwVGI?oc=5",
+   "source": "Health and Social Care Alliance Scotland",
+   "date": "2026-12-03T21:58:19.000Z",
+   "tags": []
+  },
+  {
+   "title": "Beyond Acinetobacter baumannii: Clinical Implications of Species Diversity and Antimicrobial Resistance in Patients with Cancer",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQV2RKREVBM2dXdkphNjBjRnVOcjJxa2FZV215RUFfR3dsazcxZEJuTjd2ZWZ4bDBMZEw2TjdFa3dSNUR1QUZVZjNza0dCVmZ4S0QyeW1XZ1ZieXdKaUc3cEh3NGdDa09BVXFDYmU1c2VVTTFlTk9PeW00amJJZzlKWkZfSWRpN2RwcXNhQ1BhRE02STlPNHNDUG9LYURfTmp0alFvUnVXa1BBWEdpSFJoY1VONm1HWXA5RmNoaWdUazZuUzJzWllTWl9Kd2w0ZzlxYU1qU1VZck45X2Iya0o0S1N4ZU9kTUtpTnRaSXdyYU1iU1AzT0FCdjZzelgxX1NDT29CWTZXWnNNZGprRVVMS3hsZVgtQnkxYlR3OWctS1VxcHNIcEpxUDhn?oc=5",
+   "source": "EMJ",
+   "date": "2026-12-03T21:37:59.000Z",
+   "tags": []
+  },
+  {
+   "title": "Age drives antimicrobial resistance in broilers",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3pSYWxVclNia3g2WHE3SFNaU1JNTDYyVEhFQktoZEJyaG14ZkJGRVU5Ty0tOVlJR2s1aU9wYlhQbVFHMEdGVzIxdGtYSnRTcnJBaGQyWkx6cnZpRDlpc19TN1BSTFJkdS1MeFJiMTRTMnJBQUdTT280c1RVa0NTbkowUUp1YmpXcDlyWkk5THRGcmJ4LVNWWEEtWkV2cGdPUzhidUNHU2JEUmppb2VRdTNmQQ?oc=5",
+   "source": "WATTPoultry.com",
+   "date": "2026-12-03T20:10:28.000Z",
+   "tags": []
+  },
+  {
+   "title": "Missouri’s Russ Kremer took his pigs off routine antibiotics after a superbug nearly killed him; he saved",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQM3FuZHFEYXU5TVJ0RlRtdEJoX29vY0ZFcmo3Y1VYMlJGTThrR21NN3NmVFJ0R2NoeDJQZ3VuamZ5NVpCVG9INXFzcFlVeENXN2tRRHpDV2JkR3p6TVlhUWw4d1dIWWloSi04SU1PcnVVdWg5TmNKTTJUZmwwVnNucDV2SmJDZ1ljcTV5WjhtZW43WmJzM1VPeFFXV1ZQc1ZlYXFubFc5T3FGWkkxQm1WMFlxRTBHUWFtNkdMc0NOeHpMcU9fSTBNckxucF9qejZsTnRWdFY5QndISkVMU2RlRzhMck9ZdFlmV0NJWGdmUGU0eUlRcXdoUDNWVll4Ujg1TjJXNlJIamhrdk9URXVYNVNuUC1tWUZaV0VoaUp3dXVqYlpJTVBwbVc2TVFSaU4zS1ZxNHpYTGRQbjhPNER6b2Nja9IByAJBVV95cUxOdkhvS3AzeGhXUF96YnA5RUZ3dGthb2hhNE1TTnBDUHRGVFpfbjlYZTFReDdrd2gzUkZKb3dZSmppbzNycG9nVEhtTlEtNzRnWlFtTVE3aS1pSjBOdTBPM013bmlLVm1VcGdIMDVST2MwNThTY0JVeHRIQW1raVJJb0J2VFFLWG5PRUdLY1V5Q1lBMDlqMmlLM1pueFdJSENZTWpsSW14MmtyNjUweVdTU2tMR3I3UXpYeHN3Q2VwSENNeXdoak04TEppY19famFsb0szLUZ1SGpLTWdPRWlqN0FvdDVnUlNZVV9HbGd6Tnh5S0N2YjRGaXNlY3RUVGlNSnptOFYyWGJpMHRlbFh5SDU1Z3BmdUc2aU5Gc2Y3clZmWWxrZmIzbC1UM25wS0R3eThmUk1BeTNlM3JEVnJkSFBtMHVIMG4t?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-03T19:50:00.000Z",
+   "tags": []
+  },
+  {
+   "title": "People’s Stories: Exploring Antimicrobial Resistance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX205UzFicHRVTTFmQzREZW5GNmpxSHN4UFhPVU5EYVpTSk1rRzltZVQ3a2NXRlU4dHpSRDExc1hodHhONmR4T00tYkF0bUNfZlI0QjJzX2FvUWwxT3BKTlRtRzVHQm5KOE56WkY1RUlrV3VjYTNiT18wbEZndUFsbWFhY3h0aDNHcUxEVGw2SklQLUZEVm95R2hvZXZENVU?oc=5",
+   "source": "Health and Social Care Alliance Scotland",
+   "date": "2026-12-03T17:31:14.000Z",
+   "tags": []
+  },
+  {
+   "title": "Islamabad bans sale of antibiotics without a doctor’s prescription",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1hVcHpJUzMxUGZaLTV4UEdlc0N3a1VWbUZSNzFHcWpRaGU3T3dWNDNTdkVTMEFYZ3dHTHYtZlZTVm5NdndMd2ZTRF9lQ21mYnBBMjIzSmxvNTI5WmsyUTZiVUVJQ292TS1UWU5sR1lEVEZNSXRCellQZmtlUzlzZjhDNGtoUDBfZWo4eDZKTE5ENzZKYlowenBRSzJlWEtMLVlN?oc=5",
+   "source": "Minute Mirror",
+   "date": "2026-12-03T17:06:32.000Z",
+   "tags": []
+  },
+  {
+   "title": "Federal Urdu University event highlights antimicrobial resistance and responsible antibiotic use",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPODdhN3hwcWhZYUhiSW5KNUlZUy1xZlNZZms2WjZiT0J4UHVEQ0x3d0oya1V3TkxaUUd1RTZ3YlhBNFpRYU5JRVUxak5kcUE0Mk1LZmxubWRBLUxXckZMTTVpQ0ZKQnZJYnVpWnM2SHpfc2F6cWdYU05HcG5zTE1yT2JiZ21VNC14SVdWYWJiWXhTVGhZT0VXLV9WNA?oc=5",
+   "source": "UrduPoint",
+   "date": "2026-12-03T16:35:03.000Z",
+   "tags": []
+  },
+  {
+   "title": "Islamabad bans antibiotic sales without prescriptions",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFh6NlNVVm9hUkFnMUFxa3ZLLTRlSnZJempKNThDQTk3Nk5XdmE0eGJWNHNUZFROeUZhcHRrR2dDODA0VENOakMwdHI3by1LNTdpYWxYRnZPb2IzUWJ3TVJXcmZxR1dQTGJiNFI3R0RGemxlSjJxSmZpNzk5RHUxLWpGU092dHEtaUtrcFlnNWpoU2hhczItd190aVlMV1p4TTV0cUw3UWw3QdIBvwFBVV95cUxQTnFkbE9FZ29nNEZrMEZLTGJiemZEUDltMloza3FCRlBLWC01VkVncERkdURSTHFlX2xTMGFaNFU0OUg2UmtVakRHUlg1LU1Va0tqTFRMMlVxX3dWZHdmdGJNUThOR0VaZVFfeFpuMEk1VEdicm15NXoxaVlMWmpXQzdXdEJBNFR5MWptT01yUVZNNkFvUVpTRU5Qb0lJdHJFNGRSZ1NkM0FhTDNrcTlkMDMtSjk1Um5Ib0plemlOQQ?oc=5",
+   "source": "Gulf News",
+   "date": "2026-12-03T11:51:24.000Z",
+   "tags": []
+  },
+  {
+   "title": "𝐍𝐞𝐰 𝐠𝐮𝐢𝐝𝐞𝐥𝐢𝐧𝐞𝐬 𝐩𝐫𝐨𝐦𝐨𝐭𝐞 𝐫𝐞𝐬𝐩𝐨𝐧𝐬𝐢𝐛𝐥𝐞 𝐮𝐬𝐞 𝐨𝐟 𝐚𝐧𝐭𝐢𝐛𝐢𝐨𝐭𝐢𝐜𝐬\n\nMoi Teaching and Referral Hospital has rolled out a fresh set of practical rules for how doctors choose and use antibiotics, in an important step to protect patients across the region from the growing danger of drug-resistant infections.\n\nThe second edition of the Empiric Antimicrobial Therapy Guidelines, a 107-page handbook, was officially approved on 6 November 2026 by MTRH Chief Executive Officer Dr Philip Kirwa.\n\nIt updates the first version released in 2022 and gives clear, evidence-based advice on when to start antibiotics, which ones to pick, how long to give them, and when to scale back treatment once lab results arrive.\n\n\"Practice guidelines would only be effective if they are adhered to,” Dr Kirwa said on Tuesday.\n\nHe described the revision as timely and necessary, stressing that every doctor, nurse and pharmacist shares responsibility for keeping antibiotics effective for today’s patients and for the next generation.\n\nFo",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTGJJVzhvWU9ELV81cm55OTN3alZXNGJabmxQQlkzYmZLbHRkMDdDZHBTRWZzc1VBNTAyRTd5LVNYS2xJa0EtNkFEQ2tVNTZyNlhXdGllVERoZlU1YkM2azB5b3U5MV95V3F0OEY2MVluZFlRbS1EX2FsbUVmVFJxak4wWU0tY2pwWFNGQzZ4bDREdS1oYXhJN09GcXVNWWM3XzAwVUltRnBRM0xUYmhkVXQxT2xrZHBVa1dSSDlIbEprYjU5Sm91SDFwQlJ5bDNILVd0V19SUXBqSzJC?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-03T10:35:13.000Z",
+   "tags": []
+  },
+  {
+   "title": "D I Khan seminar highlights responsible antibiotic use amid antimicrobial resistance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTBXWEFzUXF2Mk53dkdYcmxqS2dTQ2ZTWjF0R1FrajhmekNYZUJsVXd2SHZjdGYzRWdOdk50WHhQRHVfY29QbnNXTXFfOV9pVGNrRnpHTU1YWWJrSDRBRDhvZDlFY1d1ODU3UTNXR3JQMnZSaFlNYU1KcDVjLWFlTTNaUXZrRGZ5b3RzdHlDWkJjOVB2THhsMHRn?oc=5",
+   "source": "UrduPoint",
+   "date": "2026-12-03T08:50:21.000Z",
+   "tags": []
+  },
   {
    "title": "Gauteng Health raises concerns about overuse of antibiotics",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMThBWWFZOGFZQU83cFFnTmpLU29ZUXJkeFBWTFY4R21OXzB5clFwWU1rS29iS29RaVpFTWR5cnVRb3BNNkFUSFROckRPRUNrT2tUbExCVC1IalNIRi1PTkRPSTFmaU1EdkRJVVkzVGNXRWw2RXhFaVRQaWFYVTNtbzh0ZU52Wms4dkZuT0FsNnRBX2ZWMHlMX2pyRWJqQ1daeHFMblU0dkt4aVc0MWR1WUlvV1dMYU5hcHl4ZmdvQzJSalpnZFFBYlEzRnVwSGgwd1E?oc=5",
    "source": "The Citizen",
    "date": "2026-12-03T06:30:58.000Z",
    "tags": []
-  },
-  {
-   "title": "Antibiotics: How Skipping Doses and Shortening Courses Can Let Resistant Bacteria Develop",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXFuRFRhSDF1bXhZWkp5MGVPTjVtaFZKSU9GQ092VUwzWDhsMlZwZmc1OGk0UWlBQXhzd3JJVldtZkhwNjV1SzdhcGxmNC1kSlpjR2dxSUhlU0o5ZWpoY25LZ21TVy1DRERVRm9uR0dHYWRqbkNaanlBbUJLMkl4TXE4bEZDb0hDa3JqSllpeTk2M0ZZRmIzNmdFMTh1QWNlZ2xoektCYkNLN1dnRktfVnZRNA?oc=5",
-   "source": "upday News",
-   "date": "2026-12-03T04:34:34.000Z",
-   "tags": [
-    "R&D"
-   ]
   },
   {
    "title": "Antimicrobial Resistance: The Holiday Health Challenge Hiding in Plain Sight",
@@ -69,10 +162,10 @@
    ]
   },
   {
-   "title": "Shepherd Ventures III Portfolio Company AmplifiDx Announces Launch of STI NG Plus™ Research-Use-Only Molecular Assay",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRmpDNDRFaWNfVWw5T1ktMV8taTNBbXhzRU01UVVZT20xa0pKX0s3c2psckJUZ0FBOEZFa2ZENmVJaDcxNFVMZ2lDbVIwdkJEakpvSXNURVRKQlI1M1BIQ3Bhci0tOE9SemZqWERvTS1yM2lXMWlFRkRVZUJ4Mk83QUpMY0F1NWlEbDc1d3kwMk0wOWdsYklma3pMS0NZYWJxcHIxcTNYRWJ3b2dkSUZVMGNkSE1lSU50bVdfQVBPQWJHaFV2bDFkc19aTVRUM3BUQmVSS0hNTTFGbkpuZnVsb3lQOW9kNFdtQlFPUmhPNldtVm1CRVVlaVc5UjdLS1NnbklWVXJVY2o?oc=5",
-   "source": "The Des Moines Register",
-   "date": "2026-12-02T18:12:37.000Z",
+   "title": "Antimicrobial stewardship in 2035: what needs to change now?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZE0takQ4aXNqWDF3X09kTlIwWDdJNzhhUm9LOUZDelV5TXU2cFE3eUdRLXJLQ19JaVg2S2J2OERUdE9oRkZ0V3Rhb0hhaG9KcEVhX2Z5cXpDUGptWmp6SHNEUEpuU0c3YlZYVTZRYzFVYm9yc1k5WmdRT2lXZXluVzltYTQxVGpzOFByQ3BiN1BXVWMtVDVEdWtfbzdBbnJEaFVBanRvWVcxNDEyWlE?oc=5",
+   "source": "The Pharmaceutical Journal",
+   "date": "2026-12-02T15:19:56.000Z",
    "tags": []
   },
   {
@@ -125,22 +218,6 @@
    "tags": []
   },
   {
-   "title": "Filamentous freshwater cyanobacteria show higher beta-lactam resistance in laboratory study",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb1ZsS1lyNmp0YThYZjI5SlVzS0Q2MjNNa0kteGZQNzJhb3RwQXo5akpyeWd6bTA3cDNzZHFQTl95OFYwSzFjYkpyUWY5SGYxdnNQYjBwSklQbDVzVXQ3SXhGWlJzOXBHdk8wOHRSc1gwUFFXclVERnJLNmwzSlJiMFlNb3BQUkhKV1Rvb2sxZTVGeDZqd1BEZUFpNXU1SldZXzZROWltTjh2Q0NsOE1DbGRDeU9XZ0E?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T08:50:53.000Z",
-   "tags": []
-  },
-  {
-   "title": "Closing the World Antimicrobial Resistance Awareness Week (WAAW) 2026: One Health – One Action",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNUF2QzgwVEROUG04eXdpZjRuS0ROT1VPMVJ6andqQ1dyV0dZN3NXOEEzYUF2S0U5VTN6M01lcXI0eExHSl83eFJTMlQ4MTZSdnM3VUJjR0RRX015Z2s1dE5kajl4SmhHdThGaGtHdUxXT2FtSmxPM1RnTGE3UDRsLXRRNG93cnoyZ2IwWVhDQW1LWTJiS3dXdXdfMW00ZTNDS1FReTVVOUFJNlpzLXBsbUU0UHRKNWFvQ2dXUFc3bU1MSDg?oc=5",
-   "source": "Bệnh viện FV",
-   "date": "2026-12-02T08:32:22.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
    "title": "Canada invests in veterinary antimicrobial stewardship",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeXNWNGIyc1JhbFVlLTM3OUJEU0FhY3hpbnhtZ2NZamwwU1NBdmpDRURQSWVZYV9pZXUyRkpxUlJ1cDgtR1ZqQlBqbzBsd1hGSDVFMnNpVUZpRFl1bVg1LUpIWllyYWhLQUxHTmY0QVZwekxZa0drWnk3Y1hjYktyYVJELXBkU01XYlAtWlc3UUdQc3hzS0F4NzFB?oc=5",
    "source": "The Pig Site",
@@ -148,87 +225,6 @@
    "tags": [
     "One Health"
    ]
-  },
-  {
-   "title": "Play it safe to protect the medicines we all rely on",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWktDTzQ4TnY5ZjFiVTNmVnZJcE5IMG9Xc3hMWm9tZmNOWjctLXhuaTV3VXJGdjhBMWJ5UXlwYjNnekVsY1Q5c3dFdGV1V1JMQ2oycjZBeFdUYkV1STdMSnEyLWduSWNKX2FFWUxpMUtYZnllWUVoMUZPZVI3cnhXMkl1bU5nLUtJdDBtOElWNndFV1paajdEUnhSZGdaN21yeWlCYW1iMzh3Y1FfUGdJSmxCVkpuOEE?oc=5",
-   "source": "Australian Medical Association",
-   "date": "2026-12-02T05:44:15.000Z",
-   "tags": []
-  },
-  {
-   "title": "WHO Updates Global Antibiotic Resistance Dashboard",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeG0xaDk5NF80SHltcV9Qam5ienllZkNLbjNhQjBEUFRNSzZOd3N0WjI0SHdPWTZhYTBQek1sUzlIZ2FFZWVzR0xROGlXNTA2S0VqcldIN0o5TkFMRFZrU1NXUDBwaXNxcVRwZXpGdnpFbGpDczZ6aTA4ajI1M1l2eGxXaFFHLUNIVERaYTZpRUFxb3c?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-02T04:59:59.000Z",
-   "tags": []
-  },
-  {
-   "title": "AMRCC Kicks Off 2026 World Antimicrobial Resistance Awareness Week With Visit To NCDC Reference Laboratory",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObnF4bU02dXFWeV9HTVg2SGJvWXNLWkRUZWZHbmU3QS0tM2FwcEZZb29Rb0xTZUlYVXF3TDE0Y3pWT1R5NUNoSzlkbGdZUy1qMm1EQjJnb2FValJQbF9XSVE1Vjk4eUZtNFlNVWN4ZlZnekNSR3c5OTF4UXQwZThaaTFDNU5tTkxKcVJ2bU5KcnlJUVluWFExNjE1ZVY1bkJlWUNoMklZS0x2azJ1MU9GcmQtUXNfNlNfOHV4VHFIdGlUVkNjemFr?oc=5",
-   "source": "Federal Ministry of Information and National Orientation",
-   "date": "2026-12-02T04:26:04.000Z",
-   "tags": []
-  },
-  {
-   "title": "Review estimates 78.7% carbapenem resistance in Saudi Acinetobacter baumannii with low certainty",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWJ5NVJCSlJ4bndUaVk5eDBIbkxsMjlzNWl6QWNqeEJ2NEdMVUR2ajUwd0xnN3VTRlVmVXJHZ0t6NnZIZ2NiYXNHbnRHMXFRREdGTnRNU3hxcXpPdUJDVGhkSE1mXzczLWR2aXdNWUNzQTJpQW55TUZPenpTU0R4Zkw4bHBNVHY5Y2hxNFZzU2ZBN2pOaVhQVDdxZDJrZHIxMk5NTVUxWUdLZ1pjT21EWmh4d2ZEM1R4SUJGRg?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T03:59:59.000Z",
-   "tags": []
-  },
-  {
-   "title": "Stakeholder Study Identifies Representation as Foundational for Proposed Antimicrobial Resistance Panel",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTRNd240NzdZVk51N1FLam91ZUptaEpDT2g5U1Y5VEJmYzNGSWFteWtPUFZHS3pFRWRBTmRYaXBldENOa05WWG1lNzVKWm0zZlZfd21uSG43ME5xcHB3dVFFeW1SdGVCTVU1WktZS0d6NmFfenJKcm43d2pYTUg5UFNHWGVQemZuWTBjTTBPZHVtT3VzTDJKenNnWDAyOWs1bXRUYUFuY2x6T255SmhHb29VUHEwaWtvOHdkNlZiX0JEd2pQUFhF?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T03:14:54.000Z",
-   "tags": []
-  },
-  {
-   "title": "Serial Cultures Reveal Rapid Drug Resistance Surge in Severe Burn Victims",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTNqOTlCdk92WXZQQ1U4c2pxTXlTZUdlLWt3UWU0Y3dkemZqZ1hCUFNfYjRqSkI1R1lXQ2FKZUFKdm1WZlJGZmZCb1NFMzVSbEVVQlVfU3Mxa2l1ZVU1QnZhM2x1TUg5MnFmYXdySHMyYTA0My1SZW9XNWJtSllnV0gxajg4bVc5OThXb3dfT1hEQUVhUFFXU1dBVmlBeWM?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-02T01:44:39.000Z",
-   "tags": []
-  },
-  {
-   "title": "Motion: Australian Medical Association (AMA) Tasmania Briefing Paper, 'Antibiotic use in Tasmania Salmon Farming, Antimicrobial Resistance and Human Health'",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPanJxS1BIWFctUWdWZUZwTHdWV3gxdDEwN2xqUUMzMU8tN1pXb0d1RzUwWjg5NUpVRmluRkNud1E5a09pV2xmZDlaUHNpUE5EUTN5WVUxNVpmR3RXVkk4VUhFb1ZwcXoxR005UjNjZXhJVWNjQU0weTRSaGNGZlZ0clV0OTF4MmVMZVluWXVyZ1F1aS1fTlVVZ1psTkJtcDZXUmVVUnBoM1dYZ3lZcVQ0WnQxbmdYVjF5ZmhBa1piOEdJV1JUWnkxY09XTUJGOXdMMnE4UlRLdFd5VDMxS1p3Wm1pRWJiOTd4aTBOaTZFaHFFaTJCeDRWVDByQ1JKRnd6ekVkZEViamFfRGRVTGxQc2xvOTg?oc=5",
-   "source": "tasgreensmps.org",
-   "date": "2026-12-01T23:38:07.000Z",
-   "tags": []
-  },
-  {
-   "title": "How a global science panel could turn drug resistance evidence into policy",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3NfLTkydV9yd1BjdDZjUzdSbGhYYlB6dnBmd0FrZDR2d01sTzJ2WGNHcnJOUmp6R09TX1pyZkdaNE9uOXNpMVVPTjlQVzFYeHFNdlRhNm5mZXNBRzJoRUM3X1NnNVd5XzY5SmloVmtsMDRkc0tIUkZlS1J5V1EzUkk1d3Zndjg?oc=5",
-   "source": "Medical Xpress",
-   "date": "2026-12-01T19:00:12.000Z",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "From Pathogen to Infectious Disease Diagnosis: Rapid AST Speeds Targeted Gram-Negative Therapy",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLVRKNHBFNFRuUEtyX1YxYVBtRzZTcFdaVXlPSF9ObXA4bE5Tek9kMjFPSjlRcXlCU2U5UVByaTB5M3FYbkYtQmpXWGJBRkFLLVNQX1hjUURBNVNKaEI1RjdJajZ0UlBheGlVQzMteUZPYWhVaGladmEyLVRrMU5jZnFEbzNVQzZhckp6V3JGUGFwOU9wODZkdGlsaHJRZGx0WFJCb3M2Q1hGU3JISmxKN3p3Nzh0dzdUUnRxRUs4WFFOa2RCemRJ?oc=5",
-   "source": "Contagion Live",
-   "date": "2026-12-01T18:39:54.000Z",
-   "tags": []
-  },
-  {
-   "title": "Environmental pathways and drivers of antimicrobial resistance in waterborne Escherichia coli in Pakistan: A one health perspective",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OZmZPSnVuWkxoSFhpT3VrT0hQdW01UFVlT0N0MDlsVERlS1V1UlY5dER6eW10a3dwdWhJSFpveXJ1SXpNbHQtZUk4R2VpVmZfck90NHhqZXNpYVdw?oc=5",
-   "source": "EurekAlert!",
-   "date": "2026-12-01T16:19:52.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
-   "title": "Antibiotic resistance: why antibiotics stop working and how to prevent it",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUg3enFsLWQtNDlrOVFYeHB3Q1Q4STZsb1l0QXhFTTR0UmQzc083VGd2N0dhYUh1QkhqaGhkQlVIbmQyczNubm56VUtxRWtySmpEalp6QlphQ0Q5M1hMUkY4OWNtODgyYVVTS3k4ZVdDMGxlZDVrb1pEWDRKdFNzWDFRTnNlOVhtN2FKTDNWWi1zZUh5M016REhVNWpVcjQ?oc=5",
-   "source": "Head Topics",
-   "date": "2026-12-01T14:24:00.000Z",
-   "tags": []
   }
  ]
 }
