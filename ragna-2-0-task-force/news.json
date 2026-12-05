@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-05T07:57:25.445Z",
- "digest": "30 AMR headlines in the last two weeks; most about one health (4), regulation (3), policy (2).",
+ "updated": "2026-12-05T20:37:25.148Z",
+ "digest": "30 AMR headlines in the last two weeks; most about regulation (2), one health (2), policy (1).",
  "items": [
+  {
+   "title": "MoPH organises several events on the World Antimicrobial Resistance Awareness Week 2026",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQjh5NmlkcHkzSnBiNzNFT3J1NnFmNDNtdDFOaUpPNzc4ck51RkhPS0ZKVmo0Z1BZRm1GNDExOE1QTEM1NjFUbWFlLXRPQTI5UmdNYVIzVDI2OG1Tc05zZXdxQmdZb2ZFbGE5a2psNk5iZzNGVllfSlViTWxIcC1sb3I5UXR5YXpaclc0NHcxVmNaZTdQQVFsM2pPX2FLeWU2MFFXRGhBd0NmVmJCNm56Y3NubEVkNjFpRmQwUWs4aEhnYV9kdUI4NVJwejZuZWp0Z3c?oc=5",
+   "source": "The Peninsula Qatar",
+   "date": "2026-12-05T15:38:19.000Z",
+   "tags": []
+  },
+  {
+   "title": "Working AMR Coordination Systems Nearly Double in Africa, WHO Says",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOHNUaEI4cFp2b1daLXdwbzVqMndwV0RXeU0tWTU0WVRSblV1LXJETnJZOUNjZk5aazA4aGx0U1FkM3ZHd1lKTE0wcm85WHNYVTV3RWZEUE5zNmFUV2oyeWtsQXNwTDRYQ1gycUN5UW5DUmEwTlZJRS1WRXVjSFloZGZhcVFSSGZBQ2lIenF4anQ0N3lFbGg2SXZKNjhQSno1?oc=5",
+   "source": "https://streamlinefeed.co.ke/",
+   "date": "2026-12-05T12:48:29.000Z",
+   "tags": []
+  },
+  {
+   "title": "What to expect as Nigeria hosts Africa’s first global ministerial conference on antimicrobial resistance",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTVUzcXF6TkZCQ1hNdzdDd3lydDZmSEgtZnFTSHZwVG41d2ZZYW5LN3g1ZDRzaV9DMHNEd0l6WFFKNWgyY21DcW9SOHdxWnRKWkw5emF1ZG9CTGloUmFkdmlRMWdGRnhfY1VHVTRYRXRCeTA3Y2RqZk9KMkNockx4Q2o1VzFDcFRFd3h3TzB0MndSTnRHdFZObXN3Y3ZjT1NJVW8yNGxLM0NDYmk0WHBiZHVpSERjSmc0b1BBREdwa3BmS0tROFlIRGhDUDlOenVXczQ4bDhVZnVxMDdVN0NDTDJfYWRRSTlmbXRhWHJzRm83dnM?oc=5",
+   "source": "Premium Times Nigeria",
+   "date": "2026-12-05T09:48:44.000Z",
+   "tags": []
+  },
+  {
+   "title": "Only 1.4% of laboratories in 14 African countries can test for antimicrobial resistance-Africa CDC",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYVpqdDAxS1hpaTFXLWp5TFduZXljeXBYY2ZNLXRhZkphSGwtZ0tEQlc3OV9QM3prQ2lxQXpKUXotVVNWN3FkQXJrd1l4U1dfWk5admxlVzduYjNFX3NfdmsxbzNVTFY4RnduaEdmeTNhZzBhS2VFVHJkcGN2M0VwTi1Cd1FKeDhkWWJTTGdWd2tGNnVkZHVFWWdQV25fTl9KNmdaRXdaeUI3VllPa2JIbXlKa1I5UVhsREppek00RFNMRUVOTXlfLXktS095ay1uNXJRRERUN3lCTjBwemVDZHVuUF9YT2U4MVBoVFhBeXY?oc=5",
+   "source": "Premium Times Nigeria",
+   "date": "2026-12-05T07:57:30.000Z",
+   "tags": []
+  },
   {
    "title": "Cornell Launches Project to Track Animal Antibiotic Use",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWkzNVlZUDhlR0lweWsxWWgteUYyVzlfNkZPZ1VrNS13UG0wQjZLMmRHaE9TSnZvaE1lZ1ZWU2ZyZ0l4WWNvV1N5Nmp1MF9RUkpaTjYzeVRKSmdmeUZNUTNJRVRUT0NZemNQV2hia1poVkJZTFJEWlhXckNzaGRkNVVKamdFeWU1VVFJbkp1MA?oc=5",
@@ -16,6 +44,20 @@
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQREhrenByOXFqOEd0OGw0V3NYb2phNEMtUmlPM1RzWGxheGhvUGpoWFNIU2NheWo3VExfUUNpcDdXamd4YnByZ3NHX1F6QUpDTkZldE5KMVdiNnZmTXk1T0N0MGlBamVxMmRXWDZnV0JaeW81b2lRUnVESk45bTNfa043ZUVnZGZhOU04blVYcWdfMUlNQjM0R3lCcHlQOS1JbEZiS3dEN2hYSFRlQ2dtLWZBaEVuRk1FM2RlMGFMbndlbjZCQ2hNUTVSRS1BQXJVWGFLeEVtWEpscWJHUWVDaVZVcjdpYVVBTEloN2FMTWlXaGcwZXpN0gH8AUFVX3lxTE9EQ3BEQW1xaWlxMWc4YUV1Wm11WERwdVR0MjdkMU5Da3FVclk5Y1Z4aGktY2pVSnVIcGlnaVBadmtWVTFEcy10OVFyZm5fbHdlZk9pM0Nvbm0xQnNSQUdoQ0tfb1p4VlpjZXFJaF9RSzN0NGxLamxnbDlpVzZXYUtSbkdEUl9yeFN1cWdvV0ZvSmRJLWZZdXpJbG55VXR3OWFmRTlrZ20wS2Y4RVB1RVJXTEVXUFlvaVlVU0VOanBHeWloZ0ZKX0tfMFFBTDBkU2Jpdm9tWFVzNEl6WjM2SzBDNFdEU3NHb1RQYUJXN3FYMm1CXzczY21NdnZZRQ?oc=5",
    "source": "Hindustan Times",
    "date": "2026-12-05T05:30:47.000Z",
+   "tags": []
+  },
+  {
+   "title": "Collective Efforts Needed to Combat Antimicrobial Resistance: PCI President Dr. Montu Kumar M. Patel",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU1g0Y1otOEt3WFU4NmFEX0toTXJ4M25xWVFsY2V1VXlpR3IwYmQxalNqdFVqRTdxYzR5RGNuZDBFRXBBVEpSXzFRR0sxUk5FVHNqaUQxZXYtVTVvUHE2M1k3MjdVWGVOZFBNZE5OQjNfQXBqR25lXzRiYjVLSTVqLXQwOHNTZi1yVnN1amZjd0hGNDBQWkdvM0k0QWdDVEJHWWJJajI3d3h6SDVfNW9INkREUG1vbk4tdTNONVFXOVBVVnUxY0w0RHg1S0REZw?oc=5",
+   "source": "Cityairnews",
+   "date": "2026-12-05T03:50:04.000Z",
+   "tags": []
+  },
+  {
+   "title": "Africa Seeks Increased Funding to Combat Drug-resistant Infections",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRW5hUFdQWWpPZzJyT0N4SzRfNVVFZTRnMzJkNXFRQXB2V3E0X1VrbWJPYjcwYUNobmFqeUdHUDlLTlRlektpenlvdnZLZGVwUklUN2hHVG0xTDluSDhtUXhzcHJWUWFaYS1YTHpkTC1CcEkydlZXYnhTcnZLTlJvX1d6akxrR0RzQUFndjU5czRIZkNIbVgzMXF6eExBY1NtOHMzM042RzN5Zw?oc=5",
+   "source": "THISDAYLIVE",
+   "date": "2026-12-05T03:25:45.000Z",
    "tags": []
   },
   {
@@ -72,6 +114,13 @@
    "tags": []
   },
   {
+   "title": "Antibiotic misuse fuels drug resistance concerns in Kashmir, doctors warn",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObkh0Rm9CSXJtOGRFN0hEX0YwY2VGWUU1V01yRDZsMXY3UHlENEQ1NGlSbGx4UEF6WmZqc2Z5cE44MU5sSENKQ1RPQTBpWXFyeFRINkp0dUFWNjFHMER5MnJ6ZUMzSS1TMTZyUjJEWm1pTzJGYkt0cnlXNDlNaUh6S05KQmtXeGNSSU94cHNuYlVBc3VTanMxWUV2ZnYxdWxGWkJUbjAzdWNBeEVKVE1aZDI1dE0zUHRsekIycF9UdmJDejBYQTVLOFo5UQ?oc=5",
+   "source": "Kashmir News Observer",
+   "date": "2026-12-04T15:38:32.000Z",
+   "tags": []
+  },
+  {
    "title": "Pharmaceuticals: antimicrobial resistance, Advanz Pharma promotes awareness at Simit conference (2)",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUtnN2tzRlVGSDJHWUVMOUJ1dDlvMG9fb1hsanBiaVpkQnV4cWl4UzBId3Raa3N4X1laeWlwWmpyV1BkS1M1VmxYaWRkNU9fWU1rNmxnR0VIcW9OMkw0Ym80NG8wWVRUWGtQX3dNajB4d3Z2VlFuVWQtUkstSFBNWmlSRmY?oc=5",
    "source": "jiji press",
@@ -125,22 +174,6 @@
    "tags": []
   },
   {
-   "title": "Antimicrobial Resistance – Animal and Human Health",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDQycjJDdW9iME5mWWY1ZGUyUU9sSm1aSnlaeUxjeWhtbnlTaXloTlBLR2UxeEZtNzlBa2REZE9CWkxIQWQ0blpKU1hSRWx4R2RiVWhGRkhJWHJoYmNPNEtGMFFKcHlvUmZVcjZXM0didXNpRUFVeDVBQVVmd0JhbEVWampQRlcySUhCb0lRREJBcGcxeVF5dmg4MFVqdHdFSlhlYzhCQQ?oc=5",
-   "source": "Health and Social Care Alliance Scotland",
-   "date": "2026-12-03T21:58:19.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
-   "title": "Antimicrobial Resistance – Living with a recurring infection",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWkJfdVplVUhqa1hIMVN0SEVZdTAyVWhTcG5ib0NmaExhOURUZlhId3AxRVZNeEdzYnV6NDNpYXJBdWRaZDBuRDZWamdkMmxBSmxZaldqRmNsdGs1YjJVZTVlbm43ZUVteUlPWVVGbXZDRHR0Y0NnS2cxcTRORmtCSWNEZ1J4aXRKZi0yaV96X1B3YUJBUllZTkJpVFRrV1Vfd1o5aXk0SHZwSXc5REFLNTkwVGI?oc=5",
-   "source": "Health and Social Care Alliance Scotland",
-   "date": "2026-12-03T21:58:19.000Z",
-   "tags": []
-  },
-  {
    "title": "Beyond Acinetobacter baumannii: Clinical Implications of Species Diversity and Antimicrobial Resistance in Patients with Cancer",
    "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQV2RKREVBM2dXdkphNjBjRnVOcjJxa2FZV215RUFfR3dsazcxZEJuTjd2ZWZ4bDBMZEw2TjdFa3dSNUR1QUZVZjNza0dCVmZ4S0QyeW1XZ1ZieXdKaUc3cEh3NGdDa09BVXFDYmU1c2VVTTFlTk9PeW00amJJZzlKWkZfSWRpN2RwcXNhQ1BhRE02STlPNHNDUG9LYURfTmp0alFvUnVXa1BBWEdpSFJoY1VONm1HWXA5RmNoaWdUazZuUzJzWllTWl9Kd2w0ZzlxYU1qU1VZck45X2Iya0o0S1N4ZU9kTUtpTnRaSXdyYU1iU1AzT0FCdjZzelgxX1NDT29CWTZXWnNNZGprRVVMS3hsZVgtQnkxYlR3OWctS1VxcHNIcEpxUDhn?oc=5",
    "source": "EMJ",
@@ -169,10 +202,10 @@
    "tags": []
   },
   {
-   "title": "People’s Stories: Exploring Antimicrobial Resistance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX205UzFicHRVTTFmQzREZW5GNmpxSHN4UFhPVU5EYVpTSk1rRzltZVQ3a2NXRlU4dHpSRDExc1hodHhONmR4T00tYkF0bUNfZlI0QjJzX2FvUWwxT3BKTlRtRzVHQm5KOE56WkY1RUlrV3VjYTNiT18wbEZndUFsbWFhY3h0aDNHcUxEVGw2SklQLUZEVm95R2hvZXZENVU?oc=5",
-   "source": "Health and Social Care Alliance Scotland",
-   "date": "2026-12-03T17:31:14.000Z",
+   "title": "A call for a shift towards prevention-led approach in India’s freshwater aquaculture",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMXZQYkdKWTJwM3FwZVVmMkhDdTdOLWl0VnNEYUozSHB6WVZPS3FfMXN5THNvNld4Mjg4VklPenRnNkhyTzVURmtYM3N1RHFLaFBhYnN0TF9tOXI5U202aGVRTklsa2RZS3hKLXJ1Z2VGSEpqTXZLVWJwT3JLSGpwUFFyZ0VwWXFleTZ6cE5YRGlBeEZ5ZTJ5MnRMUDFFS0ZDdHRTMUJkUnNIN3QzYUgydVExak9qT1NJYVAwSVYxaGdGSGxZYmF5UmhSMktjX08zdzhZ0gHTAUFVX3lxTE8xdlBiR0pZMnAzcXBlVWYySEN1N04taXRWc0RhSjNIcHpZVk9LcV8xc3lMc282V3gyODhWSU96dGc2SHJPNVRGa1gzc3VEcUtoUGFic3RMX205cjlTbTZoZVFOSWxrZFlLeEotcnVnZUZISmpNdktVYnBPcktIanBQUXJnRXBZcWV5NnpwTlhEaUF4RnllMnkydExQMUVLRkN0dFMxQmRSc0g3dDNhSDJ1UTFqT2pPU0lhUDBJVjFoZ0ZIbFliYXlSaFIyS2NfTzN3OFk?oc=5",
+   "source": "Down To Earth",
+   "date": "2026-12-03T14:38:00.000Z",
    "tags": []
   },
   {
@@ -188,47 +221,6 @@
    "source": "Facebook",
    "date": "2026-12-03T10:35:13.000Z",
    "tags": []
-  },
-  {
-   "title": "Doctors urge caution over antibiotic use on Tasmanian salmon farms",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPd1FRR25Ib194YW1pMWxlWmtwbWh4UDVFX0VmTmVfemltd0ZoM0RyVW55TEVpbEtWMHlCT1NPeGItX2pQTkV1LUxCUEhBUkdkcG5hRWlnRFN3TWxHT0o0Z0Yta1ZFcnJvNFE3aFdUQ0hrSGtsWnpoNmNlbzRKZ0I5azhVcVBGUnJCV0tGN3NMMmZSOFY1NlppZjFzQkpCZW1TVzRYMHowVWVVV2ZqaVFkbmlpTHFmXzZONk4zNllCZjBCT0ttdFhqd2I5eXk0cHhidTU2YzdrMWtuQThjQU5QczQtajBNb3F1R3ZmbEtuWnVEb3M1NzBmV2Rxd1EtUFZLN2pvRGhKcw?oc=5",
-   "source": "Fishfarming expert",
-   "date": "2026-12-03T09:43:47.000Z",
-   "tags": []
-  },
-  {
-   "title": "BRIN Research Reveals Antibiotic Resistance in Companion Animals and the Risk of Environmental Spread",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTViUmZILTF6dmcyRzdEelNUWURqZFlQYThJaXNsV0lkRlFSRG1ZOVAwSGNUVHBfV0pLR0ZuVlBwX3NRZnJORWQxRm9jd2pDWFBJS1JyemNmTmdMTURTV1JFV1Z1amJDVlQ0VHlxU3NKTmVtUktvR2NKd2VGZVlibVV6Q2pOUWJhVzhGaDJ4cVQwd3NvTW1objdXSm1IQVM5SzlUdGpESWpxY3hBYWRtaVJkem9wRTRoTE5iWm0zMl9EWS02N2NZMlFnN1dhQzNMb1REUWF3?oc=5",
-   "source": "Badan Riset dan Inovasi Nasional",
-   "date": "2026-12-03T07:20:29.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
-   "title": "Antimicrobial Resistance: The Holiday Health Challenge Hiding in Plain Sight",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjRhS2JSUGRGUnBPTWRRTC1FZWtOWFAySFUyNWI5dTZkeDcwYjJ0cXExMHFMcEpQS2kxZ25PZDNRYkNFSUxRdVI2bEhaRWtYbTE3ZjN5TTB3SlBFUEJuaDNSX1dfRUhyT3hVdmJ5bjBOTmJqQ3NMTFZKR1RtV1o4T0ZQR255a3liOU5pSXNFaWdOWlFTX2RKM1B5Z3VYY3FmaUxyWkVJbktPMmVEWVE?oc=5",
-   "source": "Alberta Innovates",
-   "date": "2026-12-02T23:32:35.000Z",
-   "tags": []
-  },
-  {
-   "title": "Upper house calls for caution on salmon antibiotic as regulator weighs new permit",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmdfU01MZlV4QTViSUJmdmxKVmxYOUJ0YUZsVUxWYkRfQk9hcndza1FVWFJMVlZzbTlPSWlrcFR4dG03OVVRdll5QWVTNmNZSmlMbGc1YW5TRG9kLVo5Y3I5ZjM0Q2lEODAtY2ZrejV3dl9VOUk4WEp0YmpVZy1iQS11cHE4RkVBN211a3B6U2ZHZ0pXM2FrTkNFMVdMMVc5SUQzV0pjQk5VUWZpNEV0WUxabmNoc2M?oc=5",
-   "source": "Pulse Tasmania",
-   "date": "2026-12-02T22:33:48.000Z",
-   "tags": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "National Action Plan for Combating the Antimicrobial Resistance Burden, 2026-2031",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCNWdYZ21uOFBrR3FCMmljSjJQMDd1WjVkekk3UW5JdXdhOU91VVBOQVFtX3RIUWZIODRDdHdIS3pEWlNWc0RuUm9hSjQ3ME9UOEVKR3Fn?oc=5",
-   "source": "HHS.gov",
-   "date": "2026-12-02T18:47:57.000Z",
-   "tags": [
-    "Policy"
-   ]
   }
  ]
 }
