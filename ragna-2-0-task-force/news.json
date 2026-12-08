@@ -1,7 +1,217 @@
 {
- "updated": "2026-12-08T02:12:41.312Z",
- "digest": "30 AMR headlines in the last two weeks; most about surveillance (8), one health (4), regulation (2).",
+ "updated": "2026-12-08T18:40:25.073Z",
+ "digest": "30 AMR headlines in the last two weeks; most about one health (7), surveillance (4), regulation (2).",
  "items": [
+  {
+   "title": "New AMR scientific panel aims to turn evidence into action",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDVkLWVILVF5LW16RFRiOElHNi0tLXBDek9wbzRzczlhRHgtOURTTE5yQlN1WHdIRDVpRFBRZ0JfQTc4Yk90dWpCRzljTVBUNk43M3J4VnFZLVJhb1MwNm5iZThncG83Y3VLUEduSFZIblhINVdtMFJqR01OY1BKQ1MzMTVyN25yX1BGby1KbmE4akZoMVhUN0M5YUtoZndOdUItV193?oc=5",
+   "source": "CIDRAP",
+   "date": "2026-12-08T17:58:00.000Z",
+   "tags": []
+  },
+  {
+   "title": "IDSA Reporter - Study finds no clear link between drug resistance bloodstream infection deaths",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9sdmN3VXBXT2t2RkhFeVZoYk84aW92MmRRZThlU0IyY1I0X09fRzBPMjA1T0RpbkFsbTdN?oc=5",
+   "source": "Howl.Link",
+   "date": "2026-12-08T17:46:39.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Some countries still use antimicrobials to promote animal growth – WOAH",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNE9jZVZfMkZKUWJ2UEhacTNkWEFDdUVSbnNFbTA2Yllpc182S1MtZFVIc0FUYjV1Q0N5Rkh6NUQ5N1pNczRGRTVUSFg2VHplZkloV3dPMUZRT3psek82RGVvVnhNdFhoV3hXanU3SnliT0sweloxVEVJYU80MjcyakZoRzlEaDU3SnZ3TDU1azJCVzh6TFNqRWtrWnRVNU1mMk9xM01obGVKdW16MlNtVHdma2ZndzBmVF9TX3ZrcC1MRkQ0SkFLOHBJdw?oc=5",
+   "source": "Premium Times Nigeria",
+   "date": "2026-12-08T17:25:11.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "Nigeria records drop in livestock antibiotic use – Minister",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdkxiLUVEcWxLNDQ1V1dab2p1ZlF4OGc0TjUyeEo5UEZ3T21NWFdZdTR2c2NCOU5IZVEwN0VLam85bFgxZUNrMzBubkxTbkZtaDlXTmJNQ0hGNXkxWFVWZWxzVjRxZU5ja1lCdnQzR1laY2E5aUc1RTZodWJ6RTZSaDFGYWpKS1pjMlBPT3A2UmRhSm8?oc=5",
+   "source": "Punch Newspapers",
+   "date": "2026-12-08T17:24:29.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "Poor diagnostic capacity masks drug-resistant infection outbreaks in hospitals – Africa CDC",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQy0wR3FrNWNSQjd4N095cnFLU1ZUQ1FfQ1hMR1QyVDJ1dE1wbVZjOEh2R2NkRUJQMV96eTM0VjZJNmJmS2ZxUFNOckQwRlRCcGFyUnUyOHZHNWlTWDlNX0xKRFVKWVl3YWU3M1ZScWRoZmY5d3c2c0g0aXJRcjBRalR1MktWdk1NSU1zWW9RX2NMT05WaHp1X2VCM0cxRS1FcURVdWYxTGExOW1qT3R5U0ZTTnJWSXpIOXZDZUdPT01oQjdZS3dUU3RMSEJiR0szWDE5OFk2WTVlUnJCeGdqcW1LRFhrZw?oc=5",
+   "source": "Premium Times Nigeria",
+   "date": "2026-12-08T16:21:04.000Z",
+   "tags": [
+    "R&D"
+   ]
+  },
+  {
+   "title": "New global panel to turn AMR science into government action",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSU9Ma0pEWkJtc1A4bkZPazI2dk92eDFSMlRBTXdhYjhGNnhvN043OGlqUXBFT3NvQ0V1WkFIclFPT29qbnVUeUJ2M3kzUml5T0Z6cHhNVEE2cjFSbW5KU2ZBRTVwS3ZtcmwwZG51QUJvNmhBeHo4bzVQT1Q3V3p3cV9iVGNqd002NktCX3dVYUhpMXlqd1J0eDFpeEtQMXRYclE4MWhmbHlSVG8?oc=5",
+   "source": "New Food",
+   "date": "2026-12-08T15:35:23.000Z",
+   "tags": []
+  },
+  {
+   "title": "Nigeria Announces Measures To Restrict Antimicrobial Use In Livestock",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRXNITHd1c1pZM0pkRWlvV2tIZENjbENnZEZHeEhWNFliQm92LXA5TkJpdnkxTXhHTVU0eVhudVhHaWVDLXBRdGw1dUZQcmpRdkRnTVJKYm9qV29jaFNINVVvSWV4OERYVVRZbzNQOVgyUHFyaTF3V25KTTJUZlp6WkFrTWdtMGkxUkxITzdwQ0JTS3c?oc=5",
+   "source": "Voice of Nigeria",
+   "date": "2026-12-08T14:48:41.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "Action to tackle AMR as global livestock sector predicted to face massive losses",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTnJZN2QtUVBkejFtUURlUXdGRUVGSjEwZWo1TFBzY253WEpQQWRPSTg4T3BPOTNYREZEcjI1NDF0NTNhX1FoQXlDTjExZlFtbk41cGY1ZjM5ODdxN0xySm5mdnFzR0ViSi1sdFpJdmp5X19jVXFDSXVHdkl3a3NKV3J2MGh5cVRtQWU4cnljcmp1V3JCRHZSNTdJWjNWRlJIVzhPd09wRWNCTGVlb2JmLUNXSEhhYTBtS0NGQXhB?oc=5",
+   "source": "Agriland UK",
+   "date": "2026-12-08T14:30:00.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "Only 12% of surveyed African countries implement WHO infection prevention guidelines nationwide - WHO",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1M3YjZic1dlSl9WeTJPVlZ2SEdIMDBhZFhLcjE4TFM3WEZhSGV1X0N1anVMNDlQVGtoMjFGSjFrLVBPVXFIN0FPQlRQVDh2VWZBMG1NWXU3RS1fLVFMemRkVkgxejBIU08tcGFXaFRPNUxkcVRCNUE0UE12YVhWVVBac0ZLSjlRclJUd21yd1NZUWk3V2hnZktMS3VkbDZjSFV4dUR5NVVuQnFYWnRtNG5tY2U4bVBOUXdyTm1udXN1U2U1WkJjUHNsMl9SQU9PY3djTDBsRklrOC0wVE5RSFBUVC16dWtxQXFj?oc=5",
+   "source": "Premium Times Nigeria",
+   "date": "2026-12-08T12:30:02.000Z",
+   "tags": []
+  },
+  {
+   "title": "UNEP Warns Of Drug-Resistant Pollution In Nigeria’s Waterways",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUhCbjMtcXloV3hrWkhQa0dEQXFCUUg5WUJubFFYQnVvazBDelJtY293cklPV3IyenFKc0FoNXRCYUlJckNkQUlwVlZfaVFXWGZWT3dsU01Nd0ZnVVBsY204WlhLTlRJY3pUUnlyN1VobTN4c0RfQWpBdFl3VmZNOXNwc1FPTlU?oc=5",
+   "source": "https://thefact.ng/",
+   "date": "2026-12-08T12:04:09.000Z",
+   "tags": []
+  },
+  {
+   "title": "FG moves to restrict colistin use in livestock over drug resistance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0RPbkNlYUx0ZWRoOU16RC1HUlAxNzBqejdxYTRJWV9RaVdhVXZreU5pbXUydV9zdUFnT29KVjgxZnlmc2d3aEhFbGxpUnduQ01hQnZyMXJFeE5ZTzJRNXhFRzdhRGd2V3NPRF9Va0hFYldpYzVVc2VVUnZFc1pTaWhKSjNMbXBFMFJ5dDk1azdxNEVGUm91b1pjaWE?oc=5",
+   "source": "The ICIR",
+   "date": "2026-12-08T11:25:17.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "Nigeria Introduces Accountability Measures to Combat Drug Resistance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONEt5bFhSYnk3UG8zNUlrZU5OVzRmRkZoaU9vdlFWelB3LVMtUDd0VVhRbVBVSXRMYWRSUEtxNmRIQnU4cmFDS2E3amowU3BlZm5OVlB6ZldMWmVjeGxTakhDcldpTlRtZHZ4V1REaXZZcks5dnc5UHlDbU0zczM0VEVJeWJHLW8xeGROekpHRGkyQQ?oc=5",
+   "source": "Voice of Nigeria",
+   "date": "2026-12-08T11:12:59.000Z",
+   "tags": []
+  },
+  {
+   "title": "Nigeria Hosts Global Conference on Drug Resistance",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DTEpvZDg4bU1GMjNoX1lnOWU4Wk1KbFllVXE1UVZQR083UTVXQTZzM2xEQ1duSW85SUNmdmtISzYzRUUwMk9IWDNpdXJVclR3Tk45Y0NmZXVkdWpKZjJUYXN0R3pZeWg1NUQybkpualcyOVB2LVZEbm93?oc=5",
+   "source": "Voice of Nigeria",
+   "date": "2026-12-08T10:53:48.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu announces plan to ban antimicrobials as growth promoters, colistin in animal feed",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84ZlVIMW5sbmlhWUh3SXZzajd6YzlTTGhFZWlwSkpsa2pkSlh5Zk1ZLWRtWUhXaWpSRHZHdUtVUWdOd1k4ZTlyaFN1UzlIRC1tcEVB?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-08T10:31:40.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "A One Health approach to managing antimicrobial resistance in aquaculture.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbDg3VHB1VExoM2VCdy1meUVFVEs1dVM1dVVLMXFVczZkMkdGdWhoVmdaZF82YURzcHRHY29IbEFldWNBaWd0cW1QRUd3aWJzUTJkWEwwZmM5MU1XaG1iMW0wMnZhTjBkUk1LRlRRd2JFcEVYVEVYYmVmbXpPdXJPdnBVRTNDWDFmcXVIOTkwMmRfSDlHVV9rU01JTk1NUmxZYlA0?oc=5",
+   "source": "Vietnam.vn",
+   "date": "2026-12-08T08:58:15.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "WHO, FAO, others launch independent scientific panel to tackle antimicrobial resistance",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX1FhQ29SQV9uWHF0bGswa2V4bzl1NXRWdVB6T214RzlGVFRZd0hkNjJLWEhrUnhoWXR1ZjhIQXlwTXo0VUlwTFl2eDZVQ0F5SzNzaDlFY21WaGlKaGExek1STFpUb0Y0bWk0OGZTSXhkRjYxLWo4TExqcmtYd3JsS2dXOHl3ZzhoSXNHNFRDMnZ2QWVJdHR3d3lsQ1dYRDF5cUw0TVM4Sm9qcGZncjJXVFZNc1Q3OTFZaVkxSVJTLWo3ZlhYZGkwdy1DS3VRVmhJZ1YtdlV0bGthdU9PSXU5ag?oc=5",
+   "source": "Premium Times Nigeria",
+   "date": "2026-12-08T08:54:10.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu Urges Stronger Global Action Against Antimicrobial Resistance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVW5RU0hsSlJnOEF3WHV6anlBT2ZRdXRweDRWM1hDbHVkVUVSMllSX0J2Nm1WQ3ZET0RXdC1zV1ZwdFM2cmlsRTRpU3p2WlVpdHJ1Nm4zbnlxYWtMRTdyWUFqWVROYXl4OHhCYndPdEhjd0kxeVVtWkxGVnFfQU1Gc1dYSGdRcFdRR2hrcThJSVlXQQ?oc=5",
+   "source": "News Agency of Nigeria",
+   "date": "2026-12-08T07:07:18.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu Orders Annual Reports On Nigeria’s Fight Against Drug-Resistant Infections",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSmZ5TzR6YjVORmdYbmJEVXFJWWZxRkFCQXFMUXNtZFZNVkZpOUNEZzZJbGJ6Uno2cFBwVC1ORE9mUmlDWHhQZXBhOVl6ZnllMXhwVVg4RVVqSWlEQkNWVU16UF9tZFI1U0phRkpwYzU0UHZtTDhSd3pvT0dORkxYeGlxaElra2EtbmtnVWtjM0l6TFpaNE9HMXBXOUFuUFAtVFVJcHh3?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-08T05:55:53.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Venus Remedies’ VRP-034 selected for India's PRIP funding to tackle antibiotic resistance",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY0w5V2NTc0o0QUNiTzJ6Q3lLdVg4WFdySmtyQUxXSndyd1RaX2pZS3VVYWV5a1dYbi0xb2h4NGREZHh4UkRJUFZ2cktXaUxSU0pGd2JuSnVMTDdPZFh5Y3pySG5aZ0NsZWttZ0lKVVhnMGVWUFVOdXhDM2p4aGpyXzBXU1JTbTZVbmhaUGRwWGVLTnFwem9wTTJpUTh4RUpROVpXRWJQaEd2VHRubHozVU5rVXRVVmE0ZGIzUmRPM01uWmZJajZZRnphVdIB0gFBVV95cUxNTUxlSEJsMFpTaFFqYlpaaUc2RkRaUEZMenRGeDVkT3RPa3k3Q01scVpHRm5LZ3lHWWVEbW4zNUVHVjJBdFZveklEdnRYRGJKQXJnYzI1ZXRPcVY0WWRCOUVxVGF1d3EybEpzTUVrMnZ1RmxoaG9mbnhEOUZjblRCWGFEaEE4Rzd6QjZXeDZIS1R3NWxQUGhkTVFvZVNpRWVWSTFOU0d6cGZvVlFFRWFncHNlQ1duaXBXR2xrRThySVFWVnVmQXROTU5CSk5Fa19Ed3c?oc=5",
+   "source": "Indian Pharma Post",
+   "date": "2026-12-08T05:22:37.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu Orders Annual Reports on Drug Resistance, WHO Warns of Over 1m Deaths Yearly",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWVOeElFWDJMSEVYa01FV0tZWTlmcExCaUlNLXVJNTYydDhJWVN1d3Ffdnk0YWdLbHdrdmxxa3E4Si1IWWNjMjVVcmdSdUphMVhKN0NaV2lxODIyNy1ZdjY3VEpFbWtJREM5Y01kOUNlT2NPc2hTcTdmck9oX3R3bVNWM2xlVWRkT21nemhtWTRNeHl3bThVWjZGa1YzeVRxajljNVNxdzFJOXFTZXJMVHRLNjZzeFJBQTFKZkV2RQ?oc=5",
+   "source": "THISDAYLIVE",
+   "date": "2026-12-08T05:19:00.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Nigeria, WHO to Conduct National Survey on Antimicrobial Resistance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVXZsOVYyWFcyTmpJQm1IN2dxVkhySlh4YmFHVW5VN0xyYTIxVmc0akMtTXBVb2JKTFBJb2VBSXkzQXFCU2NzbmxPS2NheWd3cllXNElFR2Q5bFgwelZ2WUFQTG9CU21CVkU5b3FyODJidkFBZjZiblpfd1JCQ3hVRTZPZTBSY0ZlVUJLNzlzY2g2VGlwSnBZalI2VWthaWpSTlRmTjktUV9pZw?oc=5",
+   "source": "THISDAYLIVE",
+   "date": "2026-12-08T05:02:00.000Z",
+   "tags": []
+  },
+  {
+   "title": "Gujarat: Milk samples contain disease causing E. coli bacteria triggering urinary tract infections",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaGhlLTVCcmpaZXJJNnBSenFjd1ZPdkZ6Z1JJay1BWi1Ha3JlZUxlWEx4aHFXQ1lxMkVtMnE2b0N6bjZNUlVWb0J5X2FMSWhKZU8tbjhZa2lleDFtZEFwbmE2NVNVbGpLbnFHZnZGdE9hc0ZGdUFHOXQxNHNsd18zNDdPOHZrUmxzUG5hOW1JVjJkZ3RsMWlOMndneXhxc3p5Y1ZXZ0xybUdRY251TUVKLTZXRk9sNnhkd1plcVh3NjRjY1ZUQ3BlSGhJQkMxLWc?oc=5",
+   "source": "The Avenue Mail",
+   "date": "2026-12-08T02:51:06.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu demands annual updates on drug resistance strategy",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ3Bqc1VBcC1WbkhzbUphTjJQdEpsMHBvZmlFVHRpaVNJdkNqVk1Rc25ZS0xJZDFnMDRjR09hX0ZvWk5GbkxXSHV6ODVEOXVaaXZodDg4anlkTlQzNmFKX1ZISFl2SDZBTzRlMllrZkkyLWZTLWx3dFlMbU5PT3Z6SDdyWEQ?oc=5",
+   "source": "Punch Newspapers",
+   "date": "2026-12-08T02:48:01.000Z",
+   "tags": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "Tinubu orders annual AMR reports as Nigeria declares Ebola-free status",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjJNWGVqTGp0RHA1c2N5cHhwaWluazl2UVZSVnluRmFjaUZfZWo2SVp0N25hMXRQQWZuSHFscGU4dWdqVmpCQzZ0bUxZMTg5WlNrdFBEWWMyS3gwSlBnZTZOT1hjQ01HZWx5S3NoVjNTQkZfeTl3VE15bG1WMjF3QjFGbTV1dEw1MzF5ZXRTc0k1UE0?oc=5",
+   "source": "The Sun Nigeria",
+   "date": "2026-12-08T02:24:20.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Gujarat rolls out five-year action plan to combat antibiotic resistance",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVFkwUDRaYkNXbDZiNzBoT05oTGZxMnAzSDNBcklzblF2X0t1TWQ1Rnk4ZG9NSXlnWGc0c3R5dW5ZdE1NLV91QXc4VDk1QVJjTGFCYVhNY2VaV0Vnc3JsU3hwSnlpQnMwTDFuSmNGUjVfZVFHQW5KenU2dDJwZWVHTG1UczBjZ21DYlpTWXg4bjlZR1FRQzIyczJtUnd2bDBOMWNSdHFyQnlvS1JNSFVmb0tXS2RHbDNRZTZxdmY0c2hXajFHWkRHUF8yRGIxRnFOdno2QVpqUHE3MlVzRGhqT3d30gHnAUFVX3lxTE9IeTFFS3YxZXhIVUFuNEtWcGVaWGtMaU5Mdm9tTkQyS0lMZk9SeVl6NF9QUF9QZTJEbDF4cXQ4LVF6eDZJN1R4Vkd3dFJkdHM3TzAxc1VFaFMwQ3ZFYTR5U25oVVVrVHBoYzdlSUFPNU9fSDRDVkJ4SkloU1dnWGV3Qzd5cC1SbktXelFjYmRrNnk3aGhHai1hMV8xblhWRVUyS0YxdjA2UHdVMV9weWR5VGNmakZnVGpVbF9BMkI1NXI5a2dra3FOOWtmOWR5QWlBdmJkNmI0NzdCZ0FBVzVNVjhGTDdOdw?oc=5",
+   "source": "The Times of India",
+   "date": "2026-12-08T01:37:00.000Z",
+   "tags": [
+    "Policy"
+   ]
+  },
+  {
+   "title": "New independent scientific panel to inform global response to antimicrobial resistance threat",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQnB0R0pLMjQtVU9uSVhtSGZhblY4STJCYkxONUdiRUpyVzhnMkZrRVNfWjZqeHV3U2YxQW5nYUFhcmVIVm5icm4wZkg5SFRIYnJyYW9ueExlNkw0dExBdFA5QWh1VU93ZjJYTkVSOHVzSFBXekZrbkxncmFFVGJoWEhPbm9HTWpUMW4xNmRmblUxZXBQcjVqVmQ0Rjd0NFh3bkdlTV9WUTVtUXk5R1ZBOUo0ME1JZWFHWkFQM0llYVFhb2pZcEVsVmxmbFM?oc=5",
+   "source": "Food and Agriculture Organization",
+   "date": "2026-12-08T01:34:37.000Z",
+   "tags": []
+  },
   {
    "title": "Africa Faces 4.5 Million AMR Deaths By 2050, WHO Warns",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcTRqSVNwZHRzUmpjTC0zX0ltdGthTlNCWVlNZHNMQW9uY1A1SDVJX01ScUVfTFk4Y0pDZTVZaXNlUFR5SzFiX1ozTEgxYXN3X0VYUmlla1pwWjZkYlcxb3JCZVdfcjI3enRUUjVCeUxMOUwzSHBVQkp4Q29UazE4ODVJVQ?oc=5",
@@ -10,9 +220,16 @@
    "tags": []
   },
   {
+   "title": "UAC researchers awarded grants for antimicrobial resistance research and collaboration",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMGJjSllrSERtX2NBWHVPTmpxbDJSeXQyc1RsamNIcW84aHVqMkRRa2xjajVIRVZVMHJfTHVQWk5NQ0RJckpVelZITV9Lb3RqVXB0dHl6YmhndXlLZmtXSExlYkNUbmFMTG5wUkJOTGxJRHJVSjZzM2ZWTkRpc1ZOU2FQWVU4VnF5UFlPTENtNGJmZnBJTm52b1FwM1FBWmU0a1FsdnIyUjRVYmpvckxuZGpLZTYzZUl0dE03SmFFaWkxbDBPa0YzejZyR1piT09WZVI2bU05RzFJMXQ2X1N1dnBSR2x3NGthTTdTUEtiSERaOWJzaWJB?oc=5",
+   "source": "Uppsala universitet",
+   "date": "2026-12-08T00:00:00.000Z",
+   "tags": []
+  },
+  {
    "title": "AMR: FG moves to tighten regulation on antibiotic use as infections become harder to treat",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVVpzSEh6YWt0RjlEQnhkS2dYNUVESDF6VVpfYzVodDVwb05fRnRMSlNoaEs3aTVyLV8zV3FjSG85S0lGTHlzNHNhYXJ0RGJqVG95Rk5VYTlyMTdXVUxZRXd2STFELU9Xa2VSQVhEMHVXVjYxWk9zLU9CamoxNVJRd1pHSUgtcGNhTkpUZkVuNE1PNk5xUVhybVBLaE1WNUJKVzdNRERmZzU0ay10QXdWX3M4S09Mc1VSREMxamFUN24tWUZOREZubExRZ2RhS3BV?oc=5",
-   "source": "Business News Nigeria",
+   "source": "Businessday NG",
    "date": "2026-12-07T23:42:10.000Z",
    "tags": [
     "Regulation"
@@ -21,227 +238,9 @@
   {
    "title": "African countries face pressure to speed up action against growing drug-resistant infections",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZUVfUzdRWC1DZWVlQ3pzZnlNSktfbEVFN3huODh1UW9ILXBkdUtIakhzRHgzLVdLcmhBMFlWbFFkVEdEc19lZ19Rbzl0TjhkZXVCbGlsSmV5Mk9FWTZqeW50YkVZYmUtdG9lZUlQUGg0eFJaQy00SzBIb0IyYlBtWHRiNkt2U2ZuNGFncXhRcVJ3VXFmbWZWWVM1Z0Q1SzVRMTFtNGFXVHpjNFEtWUQ4Y0pQYVFhU2V0eUxVLU1Kb09uS3RwNVhPZk5fb1ZwNzY5d3E2cQ?oc=5",
-   "source": "Business News Nigeria",
+   "source": "Businessday NG",
    "date": "2026-12-07T22:15:48.000Z",
    "tags": []
-  },
-  {
-   "title": "WHO urges vigilance as Nigeria declares end to Ebola outbreak",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXpBVVdLeEV4SXg0QkFLNE5WS2lDRzZ3eGsxcE01bHdhS1loemdSSXZBdnY5OW5XQ0dfcWRhaGcxM3RHbnVfT2ZBUlNkQzJFWW8xS0d4X2tjRm5mZldjMWM2VVUxVWg3anpmSHFzRWx3WFQ5LTRhODUwYUEzb0pfUmU5S0pFTFNFdkw4bWhoamVfVTFjc2gtM1RJbUY4RGc?oc=5",
-   "source": "Business News Nigeria",
-   "date": "2026-12-07T22:15:48.000Z",
-   "tags": []
-  },
-  {
-   "title": "New report provides first EU-level analysis of antimicrobial use by animal species",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEFUT3hpTm1UbC1Ya3ExMEtFTGlKWU9XeHg2MlFSd0NXelo2Sl95S2FkVzVkR0JzaGlIdDNTS3RaZV9OS1dEMGI3NTh4c1VtTjZkcTUxbFZ4Ynh3bjJUNnpLU183LUVnRDdUTUNaQXdmM1JpY2kzR1hfWHFGS3dOMkhMUC11VlZVV1dPUjkzWjVoSFI5d3Nwa3NEQktFamFuX05XajNCVmwxMkxyZnVB?oc=5",
-   "source": "European Medicines Agency (EMA)",
-   "date": "2026-12-07T21:07:00.000Z",
-   "tags": [
-    "One Health",
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "CDC issues ‘urgent’ warning over 4 superbugs killing thousands of Americans each year",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTllrN3ZHVnRQbC1qbzhHejNPRHU3Z3lqNHFMRGtWTDVjSTlXMTZYODBYNG56aFpxeFNTYjJXSlNiNHVrcktiZ1Y2Nktfb08zZFhaVm51ejRrMy03RlZqcDlLYjdtQjlieGN6cHlPVFpkaGJvYVZuYW0zRkd4UWVreVFBaWhGVU1jRWl5RHMtUEtFTXNSNGN1cDBzS0U?oc=5",
-   "source": "New York Post",
-   "date": "2026-12-07T19:46:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Tinubu Orders Annual Reports On Antimicrobial Resistance, Backs Tougher Measures To Curb Drug Misuse",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclJkY3FPWXRkb29uRXUxdTY4YjZGVk14UWY1c2twaU00U2tySVZRMUpObU1USTlyR1UxeWxhTTBXdWtHcDZIM0NpRjZwTDJYR2hoa2Y5SW50TTVrdU5aY3RxcU92aTJiM2lFdUVFLWxPMVl4VW5BQlg4OXJ1eTBuZVVTcmhlWGxCVVItN1BVbXdhWU5FQlpNY3FqUUJQTW55R0ctbkI4STZuejFrYWYzdEdVajNKcUxxRHNoOFcwSQ?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "date": "2026-12-07T19:26:26.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Tinubu directs ministers to submit annual reports on fight against drug-resistant infections",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWW1pWENZb2tCZFN5cVUzZE0tanduZWxmQ0VTdlk1V011SmVjSEhnTFNqMklndHlXT1RxeXZWOUJRUm5Bakw3SmtkZVJ5cTNKRFNHcDNtUDFfRUk5WTlaZ1RaWFpnZG5rYmswRVlGSjdBc3p3SkoxaXhjS2tBdEhlSl90T1dJXzI4VHNUZU1UOGxGb24xQW1WQ3lGYnZNNk5ScFp6OG5ybFZhRm9QQzFPaDhIcw?oc=5",
-   "source": "Punch Newspapers",
-   "date": "2026-12-07T19:25:17.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Drug resistance threatens Nigeria’s health security, food supply, economic future – President Tinubu",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbmVSWmw5S3JXY0o2ODNibmRYcjJ1RzZfSktZYUk0WHp1VDFkTHZLekJ5Vi1aeUhWdXVyWGl2TmJXT0VBeG5SLXF4VEJEaG5PNVVWbklqVE5HbTllemgtTGRGRjlaM2NJaUdoOWxZclV1VDd4SEtFYjFUQkptOTdWR1ZmY2hWVk5Sc3F5QVNKSGdKQlVzb2lHQllPSG5iTzdHQWhpbGkxNWdHZ1Ywa1VZWWVVQWptTmJxX1J0MkJNZVFuOUpyQkNpaVFIZGlIaE0?oc=5",
-   "source": "Apex News Exclusive",
-   "date": "2026-12-07T19:17:13.000Z",
-   "tags": []
-  },
-  {
-   "title": "FG links untreated wastewater, farm chemicals to drug resistance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQckFNMU4xT2RpSDl5Tmpwa0c0R2J1cGJGOERlZnFLcmZzWUc3ZHdRVS01WloyWEFLeW1oMzZ5dUhOX3VmZWM4YWlFVGpSdkhtSWdZNmhKbzZJOVpxWWcxQ19JR2czQzRZVURhM040YkY0SUVWLVZwdW5rdVhiazQ2Rjk3V3JqOUdhNno1UFdXRlNvMGJOR0RvOW44ZnphaXpTVUE?oc=5",
-   "source": "Business News Nigeria",
-   "date": "2026-12-07T18:58:46.000Z",
-   "tags": []
-  },
-  {
-   "title": "New resistance emerging in US Candida auris infections",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUNuU1J0UDNuLXZMbXlBdy1iVXk3RjlKOEpibFgtei05Z2VBdWZPb3kwdmdyYzVGcFJhcTR1SFdQcGQwT2IzdHZKNXYtTE95M2ptQzZkY0lSQ2lKZTk4MVI0VDhNcE9RZGFlUkpYSmNCdDBJWm1sS2RhOENWcUJTZTdSVmF1dUFSdjNkakxXTGRYOWxreWw3UmVubw?oc=5",
-   "source": "CIDRAP",
-   "date": "2026-12-07T18:58:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Tinubu Orders Annual Ministerial Reports On Drug Resistance, Declares War On Preventable Infections",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcU04VUxSdFp0YUFUZzVCUXVDcXg5MjE4ZVp6Ylk3Y24tTlMxeW5KUThOdFkzZ2Y3b0N1OXcyNnJUNXEzOXUxU0FKdHAyMjl1TmNLZ3c5akVCUlRFOC1CX245SXpZbWVEOTVRbXlMWEpHZ0xxeTA5VG90Q05XSEptY1ZwUUhwSnBUdXBrTnNxUFk1WGRrbGd4cEw3ZlBPaWxuQzJhNFd0SnVkV05fUGJXLWJiVTBEZmNqQkJKbw?oc=5",
-   "source": "Arise News",
-   "date": "2026-12-07T18:20:38.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "AMR: Africa CDC faults African govts over poor funding, weak implementation",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON2Y5eXpycGJJOGJXLS1DM2dMbWpocHhfSkZFREpLOFd5LXV4Wk1qS1gzSWFrdXZqV1kzRHRmTkxCa3VpNzBveXphbnZadWJTQUJkU3dTS0dobGdBY2VvUWtsMUFzSVZFWVRxc1Bra0VTUzdudEs2czgxZElHNC0tOG5oM0FqUWtKay11S0xxWU93VEhVRVhvRHVEa3dYcDY0b1Zuang0bGlFMXlwZmVN?oc=5",
-   "source": "The Guardian Nigeria News",
-   "date": "2026-12-07T17:36:19.000Z",
-   "tags": []
-  },
-  {
-   "title": "FAO urges investment in farm-level prevention to cut antimicrobial use",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORkFmQ1ZlUnZWdmFScUtIOVNmam9VbnNSanB6LXJMbTNIN3owMW11ZDBPTmNHQkk3TEpiQ0FRYmxpb0UwYUczRlRVMm1YM0pfcTB3LVcyX2VJVDZtU1l5aDhHYV9PZ1ZVWnVyWTloa3JaZHZEOUstcTlIcmNnTVVGSEF3V3V2cWluQkR4NUFQY0M4VlNBZklZd2F3?oc=5",
-   "source": "Peoples Gazette Nigeria",
-   "date": "2026-12-07T17:23:45.000Z",
-   "tags": []
-  },
-  {
-   "title": "AMR: Tinubu Orders Yearly Progress Reports From Ministries, Agencies",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWlhaFVNRFRGNnlTNTBPZHNaOU13NmZnM0wwMm5ZdFBtNVpDNExqalZhSGo1MzBXVmc4MkpPdl9kRDFfUUk2N0ZaV3lSc1o4dnJxMHk5aFVsSlZUci1QRHlVa1phanNpalRfeGhvYldXajZJNmt2UDJidkU0b0hKTmNZNzFCbTlyTE4xWHFFUQ?oc=5",
-   "source": "https://thefact.ng/",
-   "date": "2026-12-07T17:09:10.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "New independent scientific panel to inform global response to antimicrobial resistance threat",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHUtTHFUSDZMZFZ1M3AwcVFvVkVpYTl5NmxWbmVObmNhTGtSck5ldk9WSlB2RU1ZcEswTlJjR01hbTZ6ZF9sR29pczVDTWRMb2QxMmdDeWNQYlYyQXdmUHhEZmpfS2c0T1hXdlpOU1F3V0Myc3htMDZVWUliQWZBaTdfMzFCbDZSYzkxeS02QnNtTEVZM3FvTUlLOElyZU0wb2JiN29udXJlcUFGdF93?oc=5",
-   "source": "UNEP - UN Environment Programme",
-   "date": "2026-12-07T16:51:09.000Z",
-   "tags": []
-  },
-  {
-   "title": "EU veterinary antibiotic sales rose for a third year despite 2030 goal",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEk4RHBFNjdSWFRNR21fRTN2czhaNVNGcjQ4LUxNR2JvcGh4bnpuZk1tRnJxOF85Sm44ZHpYSnRib2xCaTF3LUpGaWxGOEc0Smd0RDhMMnRBaHB6TDJ2WUhXeGNBSHEtTktPR2t0dERseUJkdjV4WThtM1ZRMlZNVW81MVlzVWM0Q0dmMmg2Q3JkaXNvUVVuQnF2MmFpN0R4ZzVHNHpZLXUtdWE1MEhpQzZKRQ?oc=5",
-   "source": "MLQ.ai",
-   "date": "2026-12-07T16:42:34.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
-   "title": "Tinubu Orders Annual Reports on Antimicrobial Resistance",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUxkZjlpM09Hb0hlaVNoSWU1RGwwT0QxVVhkNks0NnZid3k1YnJZc1lUVjI4aGNGNHhRbXN0MEtDQXV1TTIwWC0xOG8yQjBEOUVwdHVDWnZYdVExcVNidlk0cGJCaFlOQkt6X0d6emp5MW0xQjQyNThmMEpaRXFlanNSZ3U3ZWVrc0otRl9YSDBSVUxK?oc=5",
-   "source": "Real Broadcasting Network",
-   "date": "2026-12-07T16:18:38.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Only one-third of Africa’s AMR action plans are costed, budgeted, monitored -Africa CDC",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3NPemhaZ3lESWlZUnljQ1VJQWVuam5lT2ROcUN0ZmZ6SWlNQUNYY0U1VEpNR3lBa2xYdHVTSXNIVUFNQkkyQUY0MW1JQUxuVV95Wi1weDZhY3pVSVdFZnRsZ0VLRVVvbUxiNWIwUXBJa1RSRXBMckZlTWttaU1ZenRjRDNKSWtLRlVvTWZ2RXZsMVFQYVo2NDNUZ3B1TkZ4XzN4THFkb1V5dFZTRkNPWUhZeTdtS3dnSXBzZFJESEtrVFM3ZnV4Wi1VZzZXQlJjZjEyVDZjdF9vaVpPSWc?oc=5",
-   "source": "Premium Times Nigeria",
-   "date": "2026-12-07T16:16:49.000Z",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "Tinubu urges stronger global action against Antimicrobial Resistance",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjJhcDBOd2dlZkY5dW50ZkhhSEV0aUNidmc4WXk1dDB1blI5U044ZmNrSTJudVpDeTNWNVFQdlpPSWFNZWFjMXNDd3p5RGsxMFBoR3FRSTNZR0Nmc0pwdDVTT3U2Mms2bi1LY20zN0pmVjFyZlJjZEg4UEVRSjNXX0NyQVpNSE92UFZxUnRVYm1BeWFTSXZHMlNNc1dtZnd2UjlYRlhWQ2JpczhXWXplYXpCZw?oc=5",
-   "source": "Galaxy Television",
-   "date": "2026-12-07T16:12:45.000Z",
-   "tags": []
-  },
-  {
-   "title": "Tinubu orders annual AMR report, warns against global threat as Nigeria declares Ebola-free status",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdEdrMk44Y09zemJrRWYtVlcta3ppczVLLWZuNzBfUzZvZUVkYTNxTUNjT0piUjNYeE1BcTBIN09weFEzNElZT2RqS2NCbjVPMlczQzBlVmFMTUlKSWtTS2k1Q2lYeVBhREx3Tlhzd3UtNFVOS1ZuQmpNSDFKaW1jeUFxRW9zcXdSQlhxTHBMQjFoQXMtbnVMSkRjQWhRWmdCMVNIdEdsUHU5UHFodE1sYW9xY0RuV1k?oc=5",
-   "source": "The Sun Nigeria",
-   "date": "2026-12-07T15:54:05.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "WHO Director-General's opening remarks at the Fifth Global High-Level Ministerial Conference on Antimicrobial Resistance – 7 December 2026",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOc0FNc0RGTWpnakllNWN1OW43cjFVU0JiVHNDMFZrR0tqWTdLZk8wVWFTQVk2MFY3eVRVRXRkVDdmTVJqdHA3cmotT2dUT25NUmwxVmN5VkhRS1JwSURtSnNnTGxFV0Y4d1gxMWNtUEdsc3FHanNEWEJibTRkdDJKUWZvdFBNMEtvVXktdmg0SEN0c0MxYVZDa183ejEweG1acHJBT0FYWnhGQVZOVzNOTmZjWmZ3YUdkNlJQNEpnM2JRWFZLVWZZMmhMb0xLQ0k1SmN2TlYxVmxYdm9tTmtZZXBaS1VhRUxJT0FkN25OWG1SOVlkOTFCSXVCZWJ3MGpienZKbHFDSkp4d1hD?oc=5",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-12-07T15:38:20.000Z",
-   "tags": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Enterobacteriaceae in Sampled Nigerian Surface Waters Show High β-Lactam Resistance",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkVDaFllam5IWHNIRnoxRUMyOEdfX0x5QjBlbUNBdHkySVZGMlBuWExyLVlrTmdPTXpDRmMzNmtQZFBRemNUTy1DY3VLTXpIaG9rNk9JcFJEMUlKRVk0OWQ0bnRva2JURVBqX1ZVTDd6UnV5ZEdzZ09nQWZTR01PWTZyUHZCMUxnUGNNNGNpdmJzbHVhQWdFNFBMMHo0SFdrTUFpOUttbHlSUmN4NWR5MTNVVQ?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-07T15:37:16.000Z",
-   "tags": []
-  },
-  {
-   "title": "AMR: Nigeria to ban use of antibiotics as livestock growth promoters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXdGS3Fobk5POWJCd1pRM1V3dkFocURYdTRIUTF0b253UXVhYnVjRm4yNUdsX0xMOXVFWk5oUUZRckhuVTJnd0RYczVNbmtxc2tvOUxXOVhRcTFrRjlvVXpIM21DR3hlRVp0a3hvTTZDNkdaaFA4VWlRR0lQb21OQmVCUjFGMHhqeEJWc29XQnBHaEx1ak90Y2VCUFczdEN1M1BHM3IwUmNfb2JMcC1FR3NPZ3VveXhILTdfWWFLRGhJRElLX3JfSw?oc=5",
-   "source": "Premium Times Nigeria",
-   "date": "2026-12-07T15:11:40.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
-   "title": "‘Over 1m people killed annually by Antimicrobial Resistance’ – WHO, FG urges global action",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wNlhoTUUxSWRpajFjbG1ubzlxUmY4cGdfem4ySXVrS0w3cFpXMTd5VXdpeHk1WXU1WTI4VVRHUVJVbVl1bnFtY1dYaTRVYk5Zak1r?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "date": "2026-12-07T14:49:42.000Z",
-   "tags": []
-  },
-  {
-   "title": "SAPCAR-G 2.0: Gujarat rolls out five-year action plan to combat antibiotic resistance",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFhIa3VURDl3dDlPQVc1eUNxclFjc0JzQ2Z0cjhNYW9zUnQ5ajdqbUkwa1l0MVlvQUdpXzNRaEFpWXh2OEpBWEdwSUxOVDhyMl9VM29BQ2pDaHE2YzVBdk45UHJWVkVkckVzR2VGTnJNYmhFaXFxSHVmSU1JVTROV3lzM25xb0FUc0VHcEJpRjNkTFpXLWNXeGJvbGQxRkZfU29GbTNySG9ZakRBNlh6eUJjZkxjcENEMGRB0gHAAUFVX3lxTE9wWGYtaXVvVE9qbzF6YmE4bmF6QmJmWG9jcllHaEJzWmJMOGlWNXRfT0tidk9xek9GZnZUNVF6Z3dSMWpETTcyVW5iRXhWVFpOeE5abkI5U1VHVFAzLXBPLVlNMHJCTml4NDRwRUo5enE0dWtsNjNZTWxod1FQZzFqYW9jUGcwMlRINXpxNGJ6U01sR2ZHVTdIelYydmpJaU4yaXRnY0VGOTc1YllMZmVRRGNzSGlzTzRjTnlia09Mcw?oc=5",
-   "source": "ThePrint",
-   "date": "2026-12-07T14:47:46.000Z",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "Review finds poultry antibiotic alternatives lack commercial evidence of reducing resistance",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdUlNQ0VvMWtRZ3JhaVVyczdORkpGcFd6VWRGVC14aEdPM1lBRHZadFZkS0trOXF3clRSLVR1MjJDMFZlSWppbzhrRkV1UFExQWVuNk12cURKLWRFZ1BfLXRKUkRWQ1JQeWJmYS1rQ1hnRWpidEtzX0RJalFDOEdBa2V1Y1VlcnotVXBtY3MtSTZkSGtyemt3UmRrSG9YVUFmdmVGbVVfS25fSE1WRGs0RjVvUzdNTjda?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-07T14:42:14.000Z",
-   "tags": []
-  },
-  {
-   "title": "Environment Critical To Combating Antimicrobial Resistance – Lawal",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU3RGMGdaMnk4ZnBMVTNELVZPQ1N6YkQzWTJWc0w1WEphc2hDcDdteEp0THdxUmM2VXdHOXNZbmpURHpuY0EzUm9TYjlWdHpfb2tBQUdsOTJjREtzWHBmb0lod3RxUGUxT04tWmo2ZDBwT3lnalQtZ3ZkQmdZcm0tYjNoaWstR1JFaXc3UQ?oc=5",
-   "source": "News Agency of Nigeria",
-   "date": "2026-12-07T14:41:08.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
-   "title": "New WOAH guidelines tackle antimicrobial resistance in aquaculture",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNemZNRFBVR0hQZnA3WkRHaE5YVEZUalJaUzQtVC1VX3RUeGVwQjJtTVpXSWd1STJnOTlvSGJlTDRwQkxSRHhQQVBjT3JoRkt1dG5vblNWS2c4aFkzUnVZSEd4X1JDM3E4UkM4TjctdXVWZDlpS3BaZ2xoMlNCVE4yTzFyQUFQTE9laUlSNHZ3am9OdzhtQUY4LXIyWUxBcTJXUm5uNGhScjhxZw?oc=5",
-   "source": "Global Seafood Alliance",
-   "date": "2026-12-07T14:22:16.000Z",
-   "tags": []
-  },
-  {
-   "title": "Tinubu orders annual reports on Nigeria’s antimicrobial resistance response",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUTJUQ2JKUjYtdEpySjVBTDhDSkp2YjVCMlJ1cTFiR0gwM243ZWtjQ29kQ2xTMDZ3R0NBQ09DREUtR3V1UUI3M3p5UXEwS0hUNXgzOGpnZVMxYkcwYVAtZ0t3di16bWJTYzVLbFc1SDZIMTB1Q094QlVwVzhKZkFEcXU3NnpWMzNvb25mYWN4VGEzTGhCSm9qa3phQTItRTVmWnRrWFVJT2U0NUpXMnRlS05lQmp1blBYTV9LanBZa25TdWl1aWtBQTRsNFhMMF9tNWRDYzh2QUZvZw?oc=5",
-   "source": "Premium Times Nigeria",
-   "date": "2026-12-07T13:30:34.000Z",
-   "tags": [
-    "Surveillance"
-   ]
   }
  ]
 }
