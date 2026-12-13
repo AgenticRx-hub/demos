@@ -1,229 +1,26 @@
 {
- "updated": "2026-12-12T09:42:31.975Z",
- "digest": "30 AMR headlines in the last two weeks; most about surveillance (3), policy (3), regulation (1).",
+ "updated": "2026-12-13T04:35:52.868Z",
+ "digest": "3 AMR headlines in the last two weeks.",
  "items": [
   {
-   "title": "AIIMS doctor flags rising antimicrobial resistance in newborns | Latest News Delhi",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXNlWnNTc1hvdjNaN0hUMFhaZVBMUGZ2emg3M1lxNk4tcjFkOFVnWlh2YjEySHZHWW84ZHB6WmlSUVZlTDRrN2lvcC13TEcxSm1JQUFyOG1kd19NOElueXhYRi1RZG1weV9WQUdHN2pIOC1jaUVXMEU0ZFRpdTRlOWtsSktPbUZnNmRCVERrLVlrQkNZZXU1U0NfOUlqZGRuR1J0Q040SHlobE9KODJVUVBQTFd5NTdveTJSM1VQYUd6N1ZrQUFseGxmMVPSAdIBQVVfeXFMTzVYWUkzeEhId0xsVlNVQUJBRl9NYV81R1d4bkRMZGJWT2NwX3pXRWtqVlQ3WXY1V0x2cjU1RmlKTThlSFJTazlJcldLRWh3Q0tQUS1vZHJfbjF3aEVoc3BXc0poOWMwN1IybHlNQ3o3SC1aaXFCSXk2dUJxUGd6MDRDTnVOWHprQ3FxMnlhcXMyWGsyLWdWTUJ0WUV2b2dBY3ZCSWJWbUlTa3l1NXlhTkpLbnB3YVp2b1hrZzk0eEt0LWxncHlYWkZ5bk5WV09GMlF3?oc=5",
-   "source": "Hindustan Times",
-   "date": "2026-12-12T02:01:10.000Z",
+   "title": "Independent evaluation of global COVID-19 response announced",
+   "link": "https://www.who.int/news/item/09-07-2020-independent-evaluation-of-global-covid-19-response-announced",
+   "source": "WHO news",
+   "date": "2020-07-09T13:40:54.000Z",
    "tags": []
   },
   {
-   "title": "75 countries registered for antimicrobial resistance summit in Nigeria — Health Policy Watch",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdHowaks5NVlJZTZiYkhPbmJlUGFVZm5heURNb2tyYW9wOE5QN0otLVh6Yjd4eUZDUjJsSl9vR0lHd2UzOWVQSW9MSk1JaEJTR3JPeEVQMEx5VWtnVlczWWFEb2xZQUc3R1M4R2MyYXMzV0FEV1B4Y0RleFI0LVY0UXJKRzV1RjJSNmdEZTdsdGFiYzFyZHo2dFIzaUpxZjBfRm9Wd0R0QThENEhQX1dsTUJidnRNSjZYSlRTQ2pSQVV5aXpHandhcXcxWTA?oc=5",
-   "source": "UA.NEWS",
-   "date": "2026-12-11T21:30:19.000Z",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "Under Half Of The World’s Countries Attend Global Antimicrobial Resistance Summit",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOGdOZ0FHTFRlRXZoMzA3WHZNOWpQYjNyUlFyS1RqVEZVOXJXZHlTOTJmUGtUXzFEZDF4Y1BJUE9Oel9DdU4yY1VyeW5RMzQxem1uVnlYZFVyVHVzd1B2UExodWhVUVhPT3hqQlhRYU1GUU9Oc2hBY3pWbmswUlFyVDR1U3Y2VzNTNEstWENPajRUajdJWWVHWnV3U0VQQzFJd3dHZHc4V2toaWJ1cEtTa0dHZw?oc=5",
-   "source": "Health Policy Watch",
-   "date": "2026-12-11T21:09:07.000Z",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "New global scientific panel on antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3dvWUlPQks1amhpclp5ZkxqLWcycWFaMXBxMGYxMUpQQ3pYTUJ2VENhdk1PeWlScHlkMXlYUS03ai05UUZ1SVBaNmRjUlJ0WWczRklXdXhRbUZPT0FaWlJTdEV6TTVhUGtvVnpLRmtOU0tkMWVGMEFhWG93a0hfUWd5YnZCUWY5b0M0T25XS21STkgxbjlfZFdwak4weFVsMlpjRXczMEszTTQ?oc=5",
-   "source": "3tres3.com",
-   "date": "2026-12-11T19:09:05.000Z",
+   "title": "WHO calls on malaria-endemic countries to strengthen monitoring of antimalarial drug efficacy",
+   "link": "https://www.who.int/news/item/11-12-2010-who-calls-on-malaria-endemic-countries-to-strengthen-monitoring-of-antimalarial-drug-efficacy",
+   "source": "WHO news",
+   "date": "2020-01-10T12:27:45.000Z",
    "tags": []
   },
   {
-   "title": "ICYMI: Tinubu asks ministers to submit annual reports on antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZklCSGY5b3dJUTFjWFZzZWt5Y3FfSWFsczJxU0F3YzZoMnFxMUdWTmpDQ29UaHNVYmx4b1ZLWHlXU3VCVGllbzlEZVdVLU5JTURWTVZOeVRLZE85LVNIOFBYTFlHcEVGQUk4V0E4RnBlSjJ3eDV0TmVrX1JRWEl5dE9lZV9SMjczTy13bi16OVl3R3djbU5Fc2VBWkU2bVY4?oc=5",
-   "source": "TheCable",
-   "date": "2026-12-11T18:29:00.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Antibiotic-resistant genes found in homes near factory farms",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnpuZnNTenplcjAxZE1weFh0RzJ3RXo5RzVPaUNCSFliQWU3eDhLTlpqNnJWRGJkQWhQQkZOZzVkZVlTemc0WXFOeWxreUV6T2NPY1JINnprX25IbFZfZ2FWVDlqNEZtYzFoMVFDaFFYZWdUM3VlR0J4TUdSUkR0ZFNQY0JqRG92a1JLZDJiR0hCTFpENjBQZ3hn?oc=5",
-   "source": "Barron News-Shield",
-   "date": "2026-12-11T14:00:16.000Z",
-   "tags": []
-  },
-  {
-   "title": "UN launches independent scientific panel to guide global action on antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWGJoSkV6c2hNeGJXcnFRN21XLTE1NGJreTZ3QmlfNUk4Uk4xYUpBaUM0ZE55VGtlMnRnXy1tcHg3RFZDbVoxYjNEYVpkVk1ucWw3dEJLU2hWaUc4SXN5bmFlZjBiZWJzdjB0TWs0Z21jc1I0b29GdVlGNkJUWEdFTk4tRldPekhjMnREVWd2OVp4ZW5pSTJoZ0haQW9UVDY1WG1qa0czeUJYWmw5U1oyQkpyOWNUYWlzd0gtcE40cVc4XzVoZjVvddIB1gFBVV95cUxNOWFXMmh6ZUhGR0xqdEhHOHh5UTVsLVhOVWxzTE9rdHJZUDZCMHBKY1N6cWRzSTBZLXlBZjZ2QUNlTE4zSGNqZmt6Nl83QjY4VlpXNDBQWXZsUzE2VVhmS0VCSlB2QklDTlRhUXlxRE5TWmF5d214T3NKSVFhNU1CYnlGeFhob19ZdkZOWHpqMjhfQjNsalY1RlVIYlNpMzk4b05KdVZXYWNRVTItYWF2VzkwMDNZWnVOTHM5M2JkTEhiOEhsa2J2b0c5RVFYX3ViZ0RaVUVR?oc=5",
-   "source": "Down To Earth",
-   "date": "2026-12-11T11:15:32.000Z",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "Tasmania’s Salmon Farms Get New Seven-Month Antibiotic Permit Despite Fishers’ Fears",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQUtMamp1eE9tVlE4U1dud1BSQUlJOTZDN2l0akNDLXZUOEkzZG5LMFpmYXVlRUxuTkpfenlUaVJTdTlqczNVSVVrYjZ4b0JjWlRENklwTi1SMzhXVDlyem0zemU1NjA4b2V2OG5JYUxzM2NTSWtYcDg5Q1JwMXpSb2ZJdzFCdFVHSDRFMnNqaHJOSzZfSkw3MlpIZUFBWmZIT050TG45cEtuSUV0dVVET2dJcXhpUV9QQVhaa1lRcDQ4NS1JZ1V4Z2d4UWRwcHkxUDc4b1RRcDlSUQ?oc=5",
-   "source": "Nature World News",
-   "date": "2026-12-11T09:32:34.000Z",
-   "tags": []
-  },
-  {
-   "title": "Pet Antibiotic Misuse Is Driving Drug-Resistant Bacteria That Can Threaten Owners’ Health",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa053SUt6REN1eGREYU5MVHFXZG9rdm9EUTZZTENwYmprTTd2MkVWRFNMMEhtQko3aTZzcUJZVTdRSDhEWDB1RU9SMTRYWDBoVkRjS2VoT1VQMnpGcU1ZV25GNzY1TGRUNEZJWHRHOUxETnlDTmNSc21XQzhYam5jRk1XNHdwZTJBRWc?oc=5",
-   "source": "헬스조선",
-   "date": "2026-12-11T07:35:14.000Z",
-   "tags": []
-  },
-  {
-   "title": "Nigerian Languages Enter The Fight Against Drug Resistance",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFdCOTdxcXJMTTNsdmNQakZzandxZUlWR3RhbnBESmZ4QWdGU0FHVms5aFZqMGNrMG1yc2RvczcxNkJsdHVZblRiRE81cU9EbWR2TFJfNGkzcl83SmVGWHk2RmowLXU0TVNMdkF5NW12dDRfeUhxTko0cndBMjZUNC1JOWYxZHRUOUdDbg?oc=5",
-   "source": "Bantu Gazette",
-   "date": "2026-12-11T07:31:23.000Z",
-   "tags": []
-  },
-  {
-   "title": "Tinubu Directs Annual Reporting on Antimicrobial Resistance",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbDM1dFpYdjBpVmpwaEtNYy11bkZlT1ljdEloak9WRVRERU4tYll1NDJ2djgzOWl4RWszOUhoRk9GNWM4bFJ2UXBpWEo5VFpVM2VCNkRqM1liMDctWngzaGxHdXA2ZjhKNGpFUVdnRjk1VVJqV3NfWmdMd19IWWEwc2lpYnF2ejZ2eVRqVzR0MndTdGs?oc=5",
-   "source": "Realnews Magazine",
-   "date": "2026-12-11T07:30:34.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Drug-resistant germs are 'growing threat' to US, causing more than 50,000 deaths annually: CDC",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0o2cFplaXlYYjFjOXZyczV0eXphY3hPVW81dTRRNlhCSTgxTloxT0tEVkRCX1kxT01vYkRPLW0xbTFMR1QyX0xETnBtTmFac1dKUHhCZkJRTll0ODB6SG45MzhpQ2N0MzZJU214OVRzZjhLTkhHWTM3WUttT3k0a0k3UV9iV0pKMFRwMEtRSXZCX1A1d09qVVdXdVdOSGvSAaQBQVVfeXFMUExheC1kN3pRM0VMYjN4RzE5OXlCMlB4d0NKSVhVcGplZkcxLXZCUTZ2OWF6Yzc1YnBmLTNLdkEwck5WZ2piZTBJMERnYU1qOXRxNTZGUDBjWEIwWTdIaEpVYXBxd0RHOE9tekxsRTR1TzNIWmxNX1BuVUlIUUZjR3JDcWxHTk1jdmtTTk41X3dWY1JxQUlIVTVabkVEMUVEVVhRVGo?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "date": "2026-12-11T02:20:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Impact of preprocessing strategies for MALDI-TOF mass spectrometry data on machine learning-based antimicrobial resistance prediction",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EZHpYdUl2N3FSSmJXaVpoV21UbklVZXJrTnN2Znk5VldPZmZ6Sm93TDRSSk9SLXFDZjl4NlVpMDFhSGVMUzY2YnVLWmMzV3FBZHFUODM2Z2Y0REY1bUIw?oc=5",
-   "source": "Nature",
-   "date": "2026-12-10T23:01:42.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "CDC warns of rising drug-resistant 'super bug' bacteria cases in US",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlc1UUxHV0phU3RxOEhMOVN0NEVyMm9BVU5HQi1McFpiSm5fQ2o2dHdKUnZ4YU9oakJVSk1CUXY3MTJkNERZeTk0TTNMRUhaQUswWko1Z016V2RHblAxY1pmZkFGaVczcHlTYVl4UVdIVGhCbTBoVzJqTjJKRUVRaTZ3bmFsZ9IBiwFBVV95cUxQR3o2NWVRWXVBbGxWRUxuRjBUOWVXSEJ0N0FRUHhiUldfdlBCRGtYTF9LYjVzTXVCdDQ4VFEybUs0cmZoZ1pkcHU3aGZQYzRaVWJ0MXNSOU5TV3NhX2s5UW1tV1p4VnQ0VDR6WVRMRVpDQ0xTT1BIUEdlVy0tS253SldBbFJtV0ljcDZr?oc=5",
-   "source": "FOX Weather",
-   "date": "2026-12-10T22:25:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Anthelmintic Resistance Remains Outside Most Drug Resistance Policies",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPby00N09JVUxZWk1NWlZ6U09fTWFfMXllSVNqRE5Zc0hBYTRGS3piNW1YMlJ2NVVMVmpDTS1VM2l5OUpVVjY4N3R0ZGg4RVBhMl93bDQyUXc3YW5GaXpEUHM0Z24yRmJLb0FkZzJHQjVtYTQ0Mk9IX3Rjc1MtZEprTHR5a0hCaENpMmx0bnNHY2RhenBQR3lxeFZR?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-10T22:20:27.000Z",
-   "tags": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Nigeria commits to reducing antibiotic use in agriculture",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNmFKOUZoZGFjTEQ1N20tQ3JkanBfejdrV3JzQm5YMFA3U3h0N1J2NjROOVFmZ3ZXLVNmZldDMEJZMGNCUnlaakZmamdsTTQwd2lQSFFZQllGbE1kV01kWGcyMElZSTFicFd5cmN0SGd2STR4SEZUZ1lQVjBqcWFPSms3XzhlandKSHRhQVpjelJQQ0dlNDA4azFCTXZFdnpsWWFyR005QUZ4YWpPckp4Zlo5RDB0TERuczAzZmhkMGNJUFdobnhoT2oxMnpWWl9fMHVpSWt1VjZQRG9LcEVTSUo0WTZDSGhENW92T0lWS2NYeDQ?oc=5",
-   "source": "Feed Strategy",
-   "date": "2026-12-10T18:40:28.000Z",
-   "tags": []
-  },
-  {
-   "title": "What if antibiotics no longer work?",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM3FYaFhySm4yT0loMERlSEFnNUpUTWVxd2swc2VOVE9IMjhtcGNPcEI4WnFWS001aGV3S3JfdVJacjJndjRmTy1lcmEwcTgzQVh5Z0FuTkQ2SlpBd0pLRnFoWjZrT21ibTVsMFBhS2ZxSGtiRjBYcXBXU2JZT21SbXFwOU5zRW5CREV6V2RSUlN2TF9Bb016NzBBM2ZqU285dkFDSUY3em1MRWxMblE?oc=5",
-   "source": "Agroberichten Buitenland",
-   "date": "2026-12-10T18:08:09.000Z",
-   "tags": []
-  },
-  {
-   "title": "Africa’s Antimicrobial Resistance Stumbles on Funding, Lab Gaps",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhlcHUwd3drSVFyWlkyVmZhekxsb0dtdGNyWjNwU3gtak5jdzczTHFzVTBEZTJ3WUlHRmFIZTRLc1BTRW5VazZMQW90YXk5ZVlMZFBhZjN3UDdKUzVFWnlkSkRwclJyRUFrcUJCNDhBZzRRTkRSd3pWWDZUdlpvSXBJUEpZTkc0MkpPRm1rN3VYOVp2UXlXTE82dTVGN0pM?oc=5",
-   "source": "Per Second News",
-   "date": "2026-12-10T12:52:37.000Z",
-   "tags": []
-  },
-  {
-   "title": "WHO, ReAct Africa launch parliamentary guide to boost fight against antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVm5fdkp5WHpqb1BQcjFtdlJOWEpTbVprZFpWUXhGN0JMdndGVjFnUkN1VkptNWNlNFMxUGhzM2xvbkZzZVo1S19PQmxhZWxVZWQwTFJUUFgzT0xmTllBRnd1Rjk3RmQweHQ3RWpiQXpFb0NpQWtJRGhCNERMZzZrdHdEaDY3RzhhNEVLNEkzMnBoTUpDamEyZzkyTl9ZUGhyamxZOFFYdXhJR1g5VEVBTVpUWjBOWng0dEpNSzV3RnV5WDdUaGZn?oc=5",
-   "source": "the authority news",
-   "date": "2026-12-10T06:39:19.000Z",
-   "tags": []
-  },
-  {
-   "title": "UK launches fresh £3m project in Abuja to tackle antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnZ0eU16alZMN3picDRGYlRHMVdsejA4Q3d6Q3dmOXVOWWV0YmpsOWdzdjYyYU1BX1RCalVIb1dVTTN1SE9jZzFIRVhQZXFBcEtpUGRKWkJPMlVKcjZuOGl6akcwRnM1OVdQSUhXM2Q3SXUxNGJWZy1oTGc4QkVqcU5peVRYWjRXY2tEUmlfeEtGVjBUM0lLLWpGQ3Q?oc=5",
-   "source": "Daily Trust",
-   "date": "2026-12-10T05:39:11.000Z",
-   "tags": []
-  },
-  {
-   "title": "UK Launches New £3 Million Project to Tackle Antimicrobial Resistance in Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekhLdTlfZTRqaDBhLThhcWVlWFk3MS1pNHpyWWU2ZEQwMWJub1VnUDFkakxDcXBDZjhIVkNuQTE1bWlQQ1Y2UWVMb2hJaEVFaFdQbHFPRHlIa0xYejNwUVJLd3d0UFY3RXlpTVN4NE1WblVNVC02a3dJZ3YtN0l0OFlOc01vdnhnckJOd29JMjZ4R0JRaDk4Z2Nha1hmODFTR1dNb3hXUzFUbHBSc0l5aTczRUJjV1FLbTNWRkVFckpXWVpURm5TOE5hbw?oc=5",
-   "source": "Nigeria Communications Week",
-   "date": "2026-12-10T03:22:24.000Z",
-   "tags": []
-  },
-  {
-   "title": "UK Launches £3m Project To Tackle Antimicrobial Resistance In Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0Y5cGQ2eGJrZ290RHNiQ3RGdlNfc0lxLTVBcE1GNzItLWx3cC1kNWVIaHJXX1llVEN1Mm5DV1dOR0QwNGtXa0FjZzlEc1NJZG5SeFdSRU9EWGFvT2VkbXdaaFVYT2o2X2RxeEpRQUY2WlBlbWNobXFZNWk4TmxlYUotWXR2dWRDNVhwR2Y3YnYyeE9fV2laY0RJTVNJQzBxbS1ZTHktZTg3dDA?oc=5",
-   "source": "Channels Television",
-   "date": "2026-12-09T23:45:22.000Z",
-   "tags": []
-  },
-  {
-   "title": "Fish farms emerge as a major source of antibiotic resistance genes in rivers and lakes",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyaGNJc3I3UlJQUDZtMmFKbjk0U1RKcllkRXhXZXNITW1iRnc5Z3JtYkdTaWtiZHpnc0pwSk1fWVI5UmxHOVU0bGIwUUlFOTUyWUV3NnVoekhMYkxWSHlmVDZ5Q1gwdGpDNnpoT0tIMlUyMUU?oc=5",
-   "source": "Phys.org",
-   "date": "2026-12-09T17:50:02.000Z",
-   "tags": []
-  },
-  {
-   "title": "UK invests £3m in global project to combat antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRG5FTjNvSzVWNUs1Q3BfLWtTX0JxbnBVT25ySzZwVHItMmpDbHNOUG5iYkFzYnh2djI2UExBSHpZcGRzVjA1emtKWWp0SnB1cEdTRlFhZ1Q5aWtQZUVxWEpvMlFibEl1dHFzRGtaMWwyWmswb3pPZE02Y0hZbVFQOXRab0FVOXFLNFFlOWVLS3dOanptdDI4RkxVUkNIWVJlNmxj?oc=5",
-   "source": "EnviroNews Nigeria",
-   "date": "2026-12-09T17:23:33.000Z",
-   "tags": []
-  },
-  {
-   "title": "Over SEK 36 million to antimicrobial resistance research in Gothenburg",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3M1Y0Jnc28zZkhyc0JFSFJ6Zk56XzJOR0h6RVBkNml4THRSb1hmU3BCTk43TExHSHdoZGtSRU00YS1CbTZCd0tUWDhEVDMtWWNvbDVlUnNfMl8wdE1jaDdzWi1kZUdjUUYyQm8xbjIzN0UzYzlTOXRVczk2bGMxLTREZFY5SEVrY3NkNWY4R1hpcWNWNWVRZXJZNDI?oc=5",
-   "source": "Göteborgs universitet",
-   "date": "2026-12-09T17:08:18.000Z",
-   "tags": []
-  },
-  {
-   "title": "SBL Receives Gold Tier for Antimicrobial Stewardship",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONFFSUHEySVJvU3ZTdld2U3VFQVRHMFhBdGJCUHVpTDZydVcyWTRLWm1DM0FiTHZhSzluSkVjRUJqYlZwWl9rWjg3VFdRWllBdVhxSUp0UEIxbE9ZRHhPNEFiMWg2OE01Nmc0R2lJN194Z2c4SXRJMnI1VW9yem9IY3JFd3laM1F3TjY4SHE1dGhuZjBNelVJ?oc=5",
-   "source": "MyRadioLink.com",
-   "date": "2026-12-09T16:38:40.000Z",
-   "tags": []
-  },
-  {
-   "title": "Building lasting health security",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObDhWOGxjU1k2SEVlSml4LVFvaFFqMUVHOHR2MEFyMmliRlRST2tkT24zcVNNbmxLdVMtWFdsbEhtRTFXSDJRdk5zZW9neEd0ZlBxbVJzVVhTTXpySVYtU2JQU1JaUkZrMHk5bXhXdHBPMzNWODlzMUpFd0tYZUNvLXE5aWJVLUtUcm5JZmxrT1AzXzZVOUJ6NmRPU3lwbERC?oc=5",
-   "source": "GOV.UK",
-   "date": "2026-12-09T16:34:46.000Z",
-   "tags": []
-  },
-  {
-   "title": "WSU doctoral student earns global award for antimicrobial resistance funding study",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYldFRUxTdi11aXgwYThKZ0ZSNnFzQVpjT2hJYnVBNHp4eml4bC0yd2tDM3hZRUt6UDlJNXJLZEdHQVpHY3FwaUgzQkcwbGV3LTZkekk5T2o2V3lVaERqUVAzN0RuZzNXczZlT3UxTGRPU2t0UlF0M2tQOEhfU0hFYzNhWDYtSUZoeDB4SlBlQnE3SmNlX1h0RFRzNHJTVWZURVduTzNtR0pRbmtCR0F4b2djWElkV25YbS1pdQ?oc=5",
-   "source": "WSU Insider",
-   "date": "2026-12-09T14:49:42.000Z",
-   "tags": []
-  },
-  {
-   "title": "UK Launches £3m Project to Tackle Antimicrobial Resistance In Nigeria, Worldwide",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmMwR0w3X0pXbkdUdGdSV2F0bTRwcDl3a2xpNWVxTFNWang3OEZuU04yTHZ2LWpGU3ZJOG0yYUpjcTVEQUNKVXM3VDNQRG1Ib3BaMEtpenFNZ0I5VFdoVUtFOEdrRGg3OHlLNHFBWFVvWWVScy1xbTJvUUlYczVYdDZqNVRaSF9sT2VVMURXZmpyWHVwMkJCUTlvVXJ0eXdjOEh2NQ?oc=5",
-   "source": "TVC News",
-   "date": "2026-12-09T14:25:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "A-RAM, Democrats and Vinces address in a day the good practices against antimicrobial resistance and the roadmap for the next legislature",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZldQcW5yc2MwN21wYW9mcWFoeXFFWVh2Szl5ZC1LWVlKT0tSblBvbi1sZ2FFMF9weGw4cnhKZndSdmJNMWdjS1R3czVYZUkza3pvcFV2M0FReV9wNVR6NDh0bU9MY2RaVUxVM3paMnlYSXlDcjFzaGNoS1M3aldOTzdUUVF2dEgxVHdJNXNkSUJMQU05UkFuNGMxM285OEFfSTBlSEZ3cllUY3VPWk15VnJWQndJUGhrZHh5bmcwVERWYW4tUWpFQVh2Q0JtQ3VMSWw4dkVkWklSQnoyS0RGdHBmdzFEbmdmSDcxejBNemtYMzY5ZjktdG9XeTRnVnpFaUtxOWRsVdIBhwJBVV95cUxPZldQcW5yc2MwN21wYW9mcWFoeXFFWVh2Szl5ZC1LWVlKT0tSblBvbi1sZ2FFMF9weGw4cnhKZndSdmJNMWdjS1R3czVYZUkza3pvcFV2M0FReV9wNVR6NDh0bU9MY2RaVUxVM3paMnlYSXlDcjFzaGNoS1M3aldOTzdUUVF2dEgxVHdJNXNkSUJMQU05UkFuNGMxM285OEFfSTBlSEZ3cllUY3VPWk15VnJWQndJUGhrZHh5bmcwVERWYW4tUWpFQVh2Q0JtQ3VMSWw4dkVkWklSQnoyS0RGdHBmdzFEbmdmSDcxejBNemtYMzY5ZjktdG9XeTRnVnpFaUtxOWRsVQ?oc=5",
-   "source": "Demócrata",
-   "date": "2026-12-09T13:46:55.000Z",
+   "title": "WHO recommends 29 ways to stop surgical infections and avoid superbugs",
+   "link": "https://www.who.int/news/item/03-11-2016-who-recommends-29-ways-to-stop-surgical-infections-and-avoid-superbugs",
+   "source": "WHO news",
+   "date": "2018-06-02T02:19:44.000Z",
    "tags": []
   }
  ]
