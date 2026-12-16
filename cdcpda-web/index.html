@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CDCPDA Website Concept</title>
+<meta name="description" content="Agentic Rx LLC working concept of the redesigned CDCPDA website (Website Redesign, Content Audit and Usability Update RFP). Illustrative sample content.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0d2a46;--teal:#0e7c80;--gold:#b8954f;--goldsoft:#f4ecdb;--ground:#f3f6f8;--panel:#fff;--line:#d8e0e6;--ink:#13212e;--muted:#5b6b79;--bad:#b3342b;--badsoft:#f6dedb;--ok:#1d7a46;--oksoft:#dcf0e3;--warn:#9a6a00;--warnsoft:#f8ecd2;--serif:"Source Serif 4",Georgia,serif;--sans:"Public Sans","Segoe UI",Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.55 var(--sans)}
+header{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.hw{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.logo{display:flex;gap:12px;align-items:center}.badge{width:46px;height:46px;border-radius:8px;background:#fff;color:var(--navy);display:grid;place-items:center;font:700 19px Georgia,serif}.badge sub{color:var(--gold);font-size:10px}
+.nm{font:600 20px Georgia,serif;letter-spacing:3px}.tg{font-size:9px;letter-spacing:2px;color:#d8bf86}
+.rt{text-align:right;font-size:12px;line-height:1.5}.rt b{letter-spacing:.5px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nw{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw);display:flex;gap:4px;overflow-x:auto}
+nav a{padding:12px 12px;color:var(--muted);text-decoration:none;font-size:13.5px;white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--navy);border-color:var(--gold);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw) 60px}
+.note{background:var(--goldsoft);border:1px solid #e3cf9f;border-radius:6px;padding:9px 13px;font-size:13px;margin-bottom:16px}
+.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--gold);font-weight:600;text-transform:uppercase}
+h1{font:600 28px/1.15 var(--serif);margin:4px 0 6px}h2{font:600 18px var(--serif);margin:0 0 8px}
+.lede{color:var(--muted);max-width:70ch;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile .k{font-size:12px;color:var(--muted)}.tile .v{font:600 26px var(--serif)}.tile .s{font-size:12px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px;min-width:0}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}th{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:500}.ok{background:var(--oksoft);color:var(--ok)}.bad{background:var(--badsoft);color:var(--bad)}.warn{background:var(--warnsoft);color:var(--warn)}
+.bar{display:grid;grid-template-columns:120px 1fr 70px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.track{height:12px;background:#e8edf1;border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--teal)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:8px 0 8px 38px;position:relative;border-bottom:1px solid var(--line)}.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
+label{display:block;font-size:13px;color:var(--muted);margin:8px 0 3px}input,select{width:100%;font:15px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:6px}
+button{font:600 14px var(--sans);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;margin-top:12px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.node{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:6px;padding:8px 12px;font-size:13px}.arrow{color:var(--gold);font-weight:700}
+.gantt .row{display:grid;grid-template-columns:220px 1fr;gap:10px;align-items:center;font-size:13px;margin:6px 0}.gantt .t{position:relative;height:18px;background:#eef2f5;border-radius:4px}.gantt .b{position:absolute;top:0;height:18px;border-radius:4px;background:var(--teal)}
+@media(max-width:600px){.gantt .row{grid-template-columns:1fr}.bar{grid-template-columns:90px 1fr 60px}}
+</style>
+<style>
+.site{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.sitebar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line)}
+.sitebar .brand{font:600 16px var(--serif);color:var(--navy)}.sitebar .links{display:flex;gap:12px;flex-wrap:wrap;font-size:13px}.sitebar .links span{color:var(--ink)}
+.donate{background:var(--gold);color:#fff;border-radius:6px;padding:6px 12px;font-weight:600;font-size:13px}
+.hero{background:linear-gradient(135deg,#0d2a46,#0e7c80);color:#fff;padding:34px 22px}
+.hero h3{font:600 26px/1.2 var(--serif);margin:0 0 8px;max-width:30ch}.hero p{margin:0;max-width:60ch;color:#dbe7ee}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;padding:16px}
+.card{border:1px solid var(--line);border-radius:8px;padding:14px}.card b{display:block;font:600 15px var(--serif);margin-bottom:4px}
+.tl{border-left:3px solid var(--gold);margin:0;padding:0 0 0 16px;list-style:none}.tl li{margin:0 0 12px}.tl b{color:var(--navy)}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:12.5px;margin:2px}
+textarea{width:100%;font:15px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:6px;min-height:70px}
+</style>
+</head>
+<body>
+<header><div class="hw">
+ <div class="logo"><div class="badge">AR<sub>x</sub></div><div><div class="nm">AGENTIC RX LLC</div><div class="tg">WEBSITES · PORTALS · ACCESSIBILITY</div></div></div>
+ <div class="rt"><b>WEBSITE REDESIGN CONCEPT</b><br>Prepared for the Central District Community Preservation &amp; Development Authority (CDCPDA)<br>RFP: Website Redesign, Content Audit &amp; Usability Update</div>
+</div></header>
+<nav aria-label="Demo sections"><div class="nw" id="tabs"></div></nav>
+<main>
+<div class="note" role="note"><b>Illustrative sample data.</b> Page text, tenants, rooms, events, stories and analytics figures here are invented to show how the new site would work. They are not CDCPDA content or data.</div>
+
+<section id="overview" class="view">
+ <div class="eyebrow">Home page concept</div>
+ <h1>A site that tells the Central District story and gets visitors where they need to go</h1>
+ <p class="lede">Four audiences, four clear paths: people who want to rent space, donors and sponsors, alumni and neighbours sharing history, and businesses working with the CDCPDA.</p>
+ <div class="site">
+  <div class="sitebar"><span class="brand">Central District Community Preservation &amp; Development Authority (CDCPDA)</span><span class="links"><span>About</span><span>McKinney Center</span><span>Rent Space</span><span>Events</span><span>Centennial</span><span>Doing Business</span><span class="donate">Donate</span></span></div>
+  <div class="hero"><h3>The McKinney Center for Community &amp; Economic Development</h3><p>A home for Central District businesses, nonprofits and gatherings at 2120 S Jackson St, Seattle.</p></div>
+  <div class="cards">
+   <div class="card"><b>Rent a room</b>Rates, capacity and a virtual tour, then send an inquiry in two minutes.</div>
+   <div class="card"><b>Tenant directory</b>Find the organisations that call the McKinney Center home.</div>
+   <div class="card"><b>Centennial Exhibit</b>Oral histories, photos and a timeline of the building and neighbourhood.</div>
+   <div class="card"><b>Give monthly</b>Recurring gifts through Classy, with stories of what they make possible.</div>
+  </div>
+ </div>
+ <div class="tiles" style="margin-top:16px">
+  <div class="tile"><div class="k">Pages in the new site map</div><div class="v">22</div><div class="s">14 required + 8 supporting</div></div>
+  <div class="tile"><div class="k">WCAG 2.1 AA issues (sample audit)</div><div class="v">37 → 0</div><div class="s">target at launch</div></div>
+  <div class="tile"><div class="k">Mobile page weight (sample)</div><div class="v">4.1 → 1.2 MB</div><div class="s">slider and builder removed</div></div>
+  <div class="tile"><div class="k">Staff who can publish</div><div class="v">All trained</div><div class="s">no developer needed</div></div>
+ </div>
+</section>
+
+<section id="audit" class="view" hidden>
+ <div class="eyebrow">Phase 1 - discovery and content audit</div>
+ <h1>Every page reviewed: keep, rewrite, merge or retire</h1>
+ <p class="lede">The audit becomes the written findings report the RFP asks for, with accessibility, usability and performance issues ranked by impact.</p>
+ <div class="panel scroll"><table id="auditT"><thead><tr><th>Current page (sample)</th><th>Decision</th><th>Accessibility issues</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+ <div class="g2">
+  <div class="panel"><h2>Issues found by type (sample scan)</h2><div id="issues"></div></div>
+  <div class="panel"><h2>Naming rules checked on every page</h2><ul><li>Organisation spelled out as "Central District Community Preservation &amp; Development Authority (CDCPDA)" on first reference.</li><li>Building named "The McKinney Center for Community &amp; Economic Development" throughout.</li><li>Automated check runs before each page is published.</li></ul></div>
+ </div>
+</section>
+
+<section id="rent" class="view" hidden>
+ <div class="eyebrow">Rent Space</div>
+ <h1>Find a room, take the tour, send an inquiry</h1>
+ <p class="lede">Room details, rates, a downloadable rental packet and a virtual tour, with an accessible inquiry form tracked in Google Analytics.</p>
+ <div class="g2">
+  <div class="panel"><h2>Rooms (sample)</h2><table id="rooms"><thead><tr><th>Room</th><th>Capacity</th><th>Sample rate</th></tr></thead><tbody></tbody></table><p class="lede" style="font-size:12.5px;margin-top:8px">Rates shown are invented; CDCPDA staff edit rates and room details in WordPress.</p></div>
+  <div class="panel"><h2>Rental inquiry</h2>
+   <form id="inq" novalidate>
+   <label for="rm">Room</label><select id="rm"></select>
+   <label for="dt">Preferred date</label><input id="dt" type="date">
+   <label for="ppl">Expected attendance</label><input id="ppl" type="number" min="1" value="40">
+   <label for="msg">About your event</label><textarea id="msg">Community workshop for small business owners.</textarea>
+   <button type="submit">Send inquiry</button>
+   <p id="inqOut" role="status" style="margin:10px 0 0"></p></form></div>
+ </div>
+</section>
+
+<section id="story" class="view" hidden>
+ <div class="eyebrow">Centennial Exhibit and alumni stories</div>
+ <h1>History the community can add to</h1>
+ <p class="lede">A timeline, oral histories and an SOIC/SVI alumni story form. Submissions go to a staff review queue before they are published.</p>
+ <div class="g2">
+  <div class="panel"><h2>Timeline (sample entries)</h2><ul class="tl" id="tl"></ul></div>
+  <div class="panel"><h2>Share your SOIC/SVI story</h2>
+   <label for="sn">Your name</label><input id="sn" value="Sample Alumna">
+   <label for="sy">Years at SOIC/SVI</label><input id="sy" value="1978-1980">
+   <label for="st">Your story</label><textarea id="st">The training I received here led to my first job.</textarea>
+   <button id="subStory" type="button">Submit for review</button>
+   <h2 style="margin-top:16px">Staff review queue</h2><div class="scroll"><table id="queue"><thead><tr><th>Story</th><th>Received</th><th>Status</th></tr></thead><tbody></tbody></table></div></div>
+ </div>
+</section>
+
+<section id="give" class="view" hidden>
+ <div class="eyebrow">Donate, newsletter and analytics</div>
+ <h1>Fundraising and sign-ups you can measure</h1>
+ <p class="lede">Donate links to CDCPDA's Classy recurring giving page; newsletter sign-up connects to Constant Contact; GA4 conversion events track donations, rental inquiries, sign-ups and event registrations.</p>
+ <div class="g2">
+  <div class="panel"><h2>Conversions last 30 days (sample)</h2><div id="conv"></div></div>
+  <div class="panel"><h2>Doing Business with the CDCPDA</h2><ul><li>Active RFPs and procurement notices</li><li>Public records requests</li><li>Board materials: agendas and minutes archive (searchable, accessible PDFs or HTML)</li><li>Vendor engagement and contact</li></ul><p><span class="chip">Board Portal</span><span class="chip">Meeting Minutes &amp; Agendas</span><span class="chip">Stay Involved</span></p></div>
+ </div>
+</section>
+
+<section id="roadmap" class="view" hidden>
+ <div class="eyebrow">Delivery plan and handover</div>
+ <h1>Kick-off in February, launch in May 2027</h1>
+ <div class="panel gantt" id="gantt"></div>
+ <div class="panel"><h2>CDCPDA owns everything</h2><ul><li>All code, content, theme files, admin credentials and documentation are handed over at launch.</li><li>Agentic Rx accounts are removed after the 30-day support period.</li><li>Editor guide and recorded training so staff run the site independently.</li></ul></div>
+</section>
+</main>
+<script>
+{
+const V=[["overview","Home concept"],["audit","Content audit"],["rent","Rent Space"],["story","Centennial & alumni"],["give","Donate & analytics"],["roadmap","Delivery roadmap"]];
+const tabs=document.getElementById("tabs");
+tabs.innerHTML=V.map(([k,t])=>`<a href="#${k}">${t}</a>`).join("");
+function show(){const h=(location.hash||"#overview").slice(1);const ok=V.some(v=>v[0]===h)?h:"overview";document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!==ok);tabs.querySelectorAll("a").forEach(a=>a.getAttribute("href")==="#"+ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+addEventListener("hashchange",show);show();
+function rows(id,data,fn){const tb=document.querySelector("#"+id+" tbody");data.forEach(r=>{const tr=document.createElement("tr");fn(tr,r);tb.appendChild(tr)})}
+function td(tr,t,cls){const c=document.createElement("td");if(cls){const s=document.createElement("span");s.className="pill "+cls;s.textContent=t;c.appendChild(s)}else c.textContent=t;tr.appendChild(c)}
+rows("auditT",[["Home","Rewrite","9","Slider not keyboard-operable"],["About Us","Keep, update","3","Update board and staff"],["Rent Space","Rewrite","6","Add rates, tour, packet"],["Events","Keep, update","4","Calendar feed"],["Gallery","Merge into Media","8","Images lack alt text"],["Old news posts (24)","Archive","5","Redirect to Media"],["Contact","Keep","2","Form labels missing"]],(tr,r)=>{td(tr,r[0]);td(tr,r[1],r[1].startsWith("Keep")?"ok":r[1]=="Archive"?"bad":"warn");td(tr,r[2]);td(tr,r[3])});
+const iss=[["Missing alt text",34],["Low contrast",22],["Keyboard traps",9],["Form labels",14],["Heading order",18]];
+document.getElementById("issues").innerHTML=iss.map(([n,v])=>`<div class="bar"><span>${n}</span><span class="track"><span class="fill" style="width:${v/34*100}%;display:block"></span></span><span>${v}</span></div>`).join("");
+const R=[["Community Hall",120,"$95/hr"],["Board Room",16,"$40/hr"],["Classroom A",30,"$55/hr"],["Gallery Lobby",60,"$70/hr"]];
+rows("rooms",R,(tr,r)=>{td(tr,r[0]);td(tr,String(r[1]));td(tr,r[2])});
+document.getElementById("rm").innerHTML=R.map(r=>`<option>${r[0]}</option>`).join("");
+document.getElementById("inq").onsubmit=e=>{e.preventDefault();const n=+document.getElementById("ppl").value||0,rm=document.getElementById("rm").value,cap=R.find(r=>r[0]==rm)[1];document.getElementById("inqOut").textContent=n>cap?`That is over the ${rm} capacity of ${cap}. Try the Community Hall.`:`Thank you. Your inquiry for the ${rm} was received (sample). Staff reply within 2 business days. GA4 event: rental_inquiry.`};
+const T=[["Year A","Placeholder entry: CDCPDA supplies the dates, photos and captions."],["Year B","Placeholder entry: an oral-history clip with transcript and captions."],["Year C","Placeholder entry: SOIC/SVI alumni photo with alt text."],["2019","CDCPDA established by the Washington State Legislature."],["Today","Placeholder entry: Centennial Exhibit highlights."]];
+const tl=document.getElementById("tl");T.forEach(([y,t])=>{const li=document.createElement("li");const b=document.createElement("b");b.textContent=y+" ";li.appendChild(b);li.appendChild(document.createTextNode(t));tl.appendChild(li)});
+const Q=[["Sample story: J. R., class of 1975","2026-12-02","Approved"],["Sample story: M. T., class of 1983","2026-12-09","In review"]];
+function q(r){const tr=document.createElement("tr");td(tr,r[0]);td(tr,r[1]);td(tr,r[2],r[2]=="Approved"?"ok":"warn");document.querySelector("#queue tbody").appendChild(tr)}
+Q.forEach(q);
+document.getElementById("subStory").onclick=()=>q(["Sample story: "+(document.getElementById("sn").value||"Anonymous"),new Date().toISOString().slice(0,10),"In review"]);
+const C=[["Rental inquiries",46],["Newsletter sign-ups",128],["Event registrations",212],["Donations (Classy)",31]];
+document.getElementById("conv").innerHTML=C.map(([n,v])=>`<div class="bar"><span>${n}</span><span class="track"><span class="fill" style="width:${v/212*100}%;display:block"></span></span><span>${v}</span></div>`).join("");
+const G=[["Discovery and content audit",0,1],["IA, wireframes and design",1,2],["WordPress build",1.5,3],["Content migration and rewrite",2,3.5],["Accessibility testing and launch",3.25,4],["Training and 30-day support",3.75,5]];
+document.getElementById("gantt").innerHTML='<p class="lede" style="font-size:12.5px">Months from kick-off (February 2027); launch by May 2027.</p>'+G.map(([n,s,e])=>`<div class="row"><span>${n}</span><span class="t"><span class="b" style="left:${s/5*100}%;width:${(e-s)/5*100}%"></span></span></div>`).join("");
+}
+</script>
+</body>
+</html>
