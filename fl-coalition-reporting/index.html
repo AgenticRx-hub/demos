@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coalition Workflow and Reporting Demo</title>
+<meta name="description" content="Agentic Rx LLC demonstration of WebAuthor workflow and Tableau reporting improvements proposed for the Coalition (RFPMart SW-122903). Illustrative sample data.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0d2a46;--teal:#0e7c80;--gold:#b8954f;--goldsoft:#f4ecdb;--ground:#f3f6f8;--panel:#fff;--line:#d8e0e6;--ink:#13212e;--muted:#5b6b79;--bad:#b3342b;--badsoft:#f6dedb;--ok:#1d7a46;--oksoft:#dcf0e3;--warn:#9a6a00;--warnsoft:#f8ecd2;--serif:"Source Serif 4",Georgia,serif;--sans:"Public Sans","Segoe UI",Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.55 var(--sans)}
+header{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.hw{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.logo{display:flex;gap:12px;align-items:center}.badge{width:46px;height:46px;border-radius:8px;background:#fff;color:var(--navy);display:grid;place-items:center;font:700 19px Georgia,serif}.badge sub{color:var(--gold);font-size:10px}
+.nm{font:600 20px Georgia,serif;letter-spacing:3px}.tg{font-size:9px;letter-spacing:2px;color:#d8bf86}
+.rt{text-align:right;font-size:12px;line-height:1.5}.rt b{letter-spacing:.5px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nw{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw);display:flex;gap:4px;overflow-x:auto}
+nav a{padding:12px 12px;color:var(--muted);text-decoration:none;font-size:13.5px;white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--navy);border-color:var(--gold);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw) 60px}
+.note{background:var(--goldsoft);border:1px solid #e3cf9f;border-radius:6px;padding:9px 13px;font-size:13px;margin-bottom:16px}
+.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--gold);font-weight:600;text-transform:uppercase}
+h1{font:600 28px/1.15 var(--serif);margin:4px 0 6px}h2{font:600 18px var(--serif);margin:0 0 8px}
+.lede{color:var(--muted);max-width:70ch;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile .k{font-size:12px;color:var(--muted)}.tile .v{font:600 26px var(--serif)}.tile .s{font-size:12px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px;min-width:0}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}th{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:500}.ok{background:var(--oksoft);color:var(--ok)}.bad{background:var(--badsoft);color:var(--bad)}.warn{background:var(--warnsoft);color:var(--warn)}
+.bar{display:grid;grid-template-columns:150px 1fr 60px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.track{height:12px;background:#e8edf1;border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--teal);display:block}.fill.old{background:#9aa8b4}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:8px 0 8px 38px;position:relative;border-bottom:1px solid var(--line)}.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.node{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:6px;padding:8px 12px;font-size:13px}.node.man{border-left-color:var(--bad)}.arrow{color:var(--gold);font-weight:700}
+.gantt .row{display:grid;grid-template-columns:240px 1fr;gap:10px;align-items:center;font-size:13px;margin:6px 0}.gantt .t{position:relative;height:18px;background:#eef2f5;border-radius:4px}.gantt .b{position:absolute;top:0;height:18px;border-radius:4px;background:var(--teal)}
+select{font:14px var(--sans);padding:6px 8px;border:1px solid var(--line);border-radius:6px}
+@media(max-width:600px){.gantt .row{grid-template-columns:1fr}.bar{grid-template-columns:100px 1fr 50px}}
+</style>
+</head>
+<body>
+<header><div class="hw">
+ <div class="logo"><div class="badge">AR<sub>x</sub></div><div><div class="nm">AGENTIC RX LLC</div><div class="tg">HEALTHCARE SYSTEMS · DATA PLATFORMS · PUBLIC PORTALS</div></div></div>
+ <div class="rt"><b>WEBAUTHOR WORKFLOW &amp; TABLEAU REPORTING</b><br>Prepared for the Coalition<br>RFPMart SW-122903</div>
+</div></header>
+<nav><div class="nw" id="tabs"></div></nav>
+<main>
+<div class="note"><b>Illustrative sample data.</b> Every provider, child count, report and ticket on these pages is invented to show how the work would be run. Nothing here is Coalition data.</div>
+
+<section id="overview" class="view">
+ <div class="eyebrow">Engagement dashboard</div>
+ <h1>Fewer manual steps, reports staff can trust</h1>
+ <p class="lede">One view of the improvement programme: WebAuthor workflow changes approved and released, Tableau reports fixed, and staff trained to maintain the work after handoff.</p>
+ <div class="tiles">
+  <div class="tile"><div class="k">WebAuthor workflows reviewed</div><div class="v">14</div><div class="s">9 improvements approved</div></div>
+  <div class="tile"><div class="k">Manual steps removed</div><div class="v">37</div><div class="s">≈ 22 staff hours / week</div></div>
+  <div class="tile"><div class="k">Tableau reports in scope</div><div class="v">18</div><div class="s">11 validated, 4 in review</div></div>
+  <div class="tile"><div class="k">Staff trained</div><div class="v">46</div><div class="s">admins, report creators, users</div></div>
+ </div>
+ <div class="g2">
+  <div class="panel"><h2>Progress by workstream</h2><div id="prog"></div></div>
+  <div class="panel"><h2>Release gate status</h2><table><tr><th>Release</th><th>Coalition approval</th></tr>
+   <tr><td>R1 Provider enrollment form and routing</td><td><span class="pill ok">Approved · in production</span></td></tr>
+   <tr><td>R2 Eligibility redetermination notices</td><td><span class="pill ok">Approved · in production</span></td></tr>
+   <tr><td>R3 Role permissions clean-up</td><td><span class="pill warn">Demo held · awaiting sign-off</span></td></tr>
+   <tr><td>R4 Monthly attendance report refresh</td><td><span class="pill warn">In test</span></td></tr></table></div>
+ </div>
+</section>
+
+<section id="workflow" class="view" hidden>
+ <div class="eyebrow">WebAuthor workflow review</div>
+ <h1>From re-keying and email chases to routed, tracked steps</h1>
+ <p class="lede">Each workflow is mapped as it runs today, gaps and manual steps are marked, and the improved version is shown to the Coalition before anything is released. All changes stay within existing WebAuthor licences.</p>
+ <div class="panel"><h2>Example: provider document review</h2>
+  <p style="font-size:13px;color:var(--muted);margin:0 0 6px">Today</p>
+  <div class="flow"><span class="node">Provider uploads document</span><span class="arrow">→</span><span class="node man">Staff checks inbox</span><span class="arrow">→</span><span class="node man">Re-keys data into spreadsheet</span><span class="arrow">→</span><span class="node man">Emails supervisor</span><span class="arrow">→</span><span class="node">Status updated</span></div>
+  <p style="font-size:13px;color:var(--muted);margin:14px 0 6px">Improved</p>
+  <div class="flow"><span class="node">Provider submits WebAuthor form</span><span class="arrow">→</span><span class="node">Auto-routed to reviewer queue</span><span class="arrow">→</span><span class="node">Supervisor notified on exceptions only</span><span class="arrow">→</span><span class="node">Status and audit trail recorded</span></div>
+ </div>
+ <div class="panel scroll"><h2>Change log (forms, notifications, permissions, reports)</h2>
+  <label for="flt" style="font-size:13px;color:var(--muted)">Show </label><select id="flt"><option value="">All changes</option><option>Form</option><option>Notification</option><option>Permission</option><option>Report</option></select>
+  <table id="chg" style="margin-top:10px"><tr><th>ID</th><th>Type</th><th>Change</th><th>Gap fixed</th><th>Status</th></tr></table></div>
+</section>
+
+<section id="tableau" class="view" hidden>
+ <div class="eyebrow">Tableau report clinic</div>
+ <h1>Every agreed report checked for accuracy, clarity and use</h1>
+ <p class="lede">We inventory the reports, reconcile each one to its source, score it, and fix the ones that matter most first.</p>
+ <div class="g2">
+  <div class="panel scroll"><h2>Report inventory</h2><table id="rep"><tr><th>Report</th><th>Owner</th><th>Accuracy</th><th>Clarity</th><th>Status</th></tr></table></div>
+  <div class="panel"><h2>Before / after: enrollment by county</h2>
+   <p style="font-size:12.5px;color:var(--muted);margin:0 0 8px">Grey = old report (duplicate children counted); teal = reconciled report.</p>
+   <div id="ba"></div>
+   <p class="lede" style="font-size:12.5px;margin-top:10px">Reconciled to the WebAuthor extract of 30 Nov (sample): variance now 0.0%.</p></div>
+ </div>
+</section>
+
+<section id="training" class="view" hidden>
+ <div class="eyebrow">Training &amp; handoff</div>
+ <h1>Coalition staff own the work at the end</h1>
+ <p class="lede">Role-based training, written guides and a supported post-release period, with every open issue tracked to closure.</p>
+ <div class="g2">
+  <div class="panel scroll"><h2>Curriculum by role</h2><table><tr><th>Audience</th><th>Sessions</th><th>Guide</th></tr>
+   <tr><td>WebAuthor administrators</td><td>3 × 2 h live + recordings</td><td>Administrator guide</td></tr>
+   <tr><td>Tableau report creators</td><td>3 × 2 h workshops</td><td>Report standards &amp; data dictionary</td></tr>
+   <tr><td>Business users</td><td>2 × 1 h by team</td><td>Quick-reference cards</td></tr>
+   <tr><td>Leadership</td><td>1 × 1 h</td><td>Dashboard reading guide</td></tr></table></div>
+  <div class="panel"><h2>Handoff checklist</h2><ol class="steps">
+   <li>Change log and administrator steps documented for every release.</li>
+   <li>User and administrator guides accepted by the Coalition.</li>
+   <li>Handoff session held and recorded.</li>
+   <li>Post-release remote support; unresolved issues tracked below.</li></ol></div>
+ </div>
+ <div class="panel scroll"><h2>Support ticket tracker (post-release)</h2><table id="tix"><tr><th>Ticket</th><th>Area</th><th>Raised</th><th>Status</th></tr></table></div>
+</section>
+
+<section id="governance" class="view" hidden>
+ <div class="eyebrow">Data &amp; governance</div>
+ <h1>Change control and data protection built in</h1>
+ <div class="g2">
+  <div class="panel"><h2>Change control</h2><ul>
+   <li>No change reaches production without a demonstration and written Coalition approval.</li>
+   <li>Every change is logged with its reason, the gap it fixes and administrator steps to maintain or reverse it.</li>
+   <li>Work is done within existing WebAuthor and Tableau licences.</li></ul></div>
+  <div class="panel"><h2>Data protection</h2><ul>
+   <li>Least-privilege access granted by the Coalition; accounts removed at close.</li>
+   <li>Child and family records stay in Coalition systems; no copies on consultant devices.</li>
+   <li>MFA, encrypted connections and an access log for consultant sessions.</li>
+   <li>Report certification: each validated report carries its source, refresh schedule and owner.</li></ul></div>
+ </div>
+</section>
+
+<section id="roadmap" class="view" hidden>
+ <div class="eyebrow">Delivery plan</div>
+ <h1>Sixteen weeks with approval gates</h1>
+ <div class="panel gantt" id="gantt"></div>
+</section>
+</main>
+<script>
+{
+const V=[["overview","Overview"],["workflow","WebAuthor workflows"],["tableau","Tableau report clinic"],["training","Training & handoff"],["governance","Data & governance"],["roadmap","Delivery roadmap"]];
+const tabs=document.getElementById("tabs");
+tabs.innerHTML=V.map(([k,t])=>`<a href="#${k}">${t}</a>`).join("");
+function show(){const h=(location.hash||"#overview").slice(1);const ok=V.some(v=>v[0]===h)?h:"overview";document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!==ok);tabs.querySelectorAll("a").forEach(a=>a.getAttribute("href")==="#"+ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+addEventListener("hashchange",show);show();
+const bars=(el,rows,old)=>document.getElementById(el).innerHTML=rows.map(r=>`<div class="bar"><span>${r[0]}</span><span class="track"><span class="fill${old&&r[2]?' old':''}" style="width:${r[1]}%"></span></span><span>${r[3]??r[1]+'%'}</span></div>`).join("");
+bars("prog",[["Workflow review",100],["Workflow releases",64],["Tableau clinic",61],["Training",45],["Documentation",40]]);
+const C=[["WA-01","Form","Provider enrollment form: required fields and validation","Incomplete submissions","ok","Released"],["WA-02","Notification","Redetermination reminder at 30/14/3 days","Missed deadlines","ok","Released"],["WA-03","Permission","Split reviewer and approver roles","Self-approval possible","warn","Awaiting approval"],["WA-04","Form","Attendance correction request with reason codes","Email requests","warn","In test"],["WA-05","Report","WebAuthor waitlist export cleaned for Tableau","Manual reformatting","ok","Released"],["WA-06","Notification","Supervisor alert only on exceptions","Inbox overload","warn","Demo scheduled"],["WA-07","Permission","Remove 23 inactive accounts","Access risk","ok","Released"]];
+const ct=document.getElementById("chg");
+function drawC(){const f=document.getElementById("flt").value;ct.querySelectorAll("tr:not(:first-child)").forEach(r=>r.remove());C.filter(r=>!f||r[1]===f).forEach(r=>{const tr=document.createElement("tr");tr.innerHTML=`<td>${r[0]}</td><td>${r[1]}</td><td></td><td></td><td><span class="pill ${r[4]}">${r[5]}</span></td>`;tr.cells[2].textContent=r[2];tr.cells[3].textContent=r[3];ct.appendChild(tr)})}
+document.getElementById("flt").onchange=drawC;drawC();
+const R=[["Monthly enrollment by county","Programs",98,"A","ok","Validated"],["School readiness waitlist","Eligibility",96,"B","ok","Validated"],["Provider payments summary","Finance",88,"C","warn","Fix in progress"],["VPK attendance trend","VPK",91,"B","warn","In review"],["Board KPI dashboard","Executive",99,"A","ok","Validated"],["Quality rating distribution","Quality",79,"D","bad","Rebuild"]];
+const rt=document.getElementById("rep");R.forEach(r=>{const tr=document.createElement("tr");tr.innerHTML=`<td></td><td>${r[1]}</td><td>${r[2]}%</td><td>${r[3]}</td><td><span class="pill ${r[4]}">${r[5]}</span></td>`;tr.cells[0].textContent=r[0];rt.appendChild(tr)});
+const B=[["County A",[1240,1172]],["County B",[860,845]],["County C",[515,468]],["County D",[302,301]]];
+document.getElementById("ba").innerHTML=B.map(([n,[o,x]])=>`<div class="bar"><span>${n} (old)</span><span class="track"><span class="fill old" style="width:${o/13}%"></span></span><span>${o}</span></div><div class="bar"><span>${n} (new)</span><span class="track"><span class="fill" style="width:${x/13}%"></span></span><span>${x}</span></div>`).join("");
+const T=[["T-104","Tableau refresh failed overnight","Day 3","ok","Closed"],["T-109","Notification wording for providers","Day 6","ok","Closed"],["T-112","Permission for new finance user","Day 9","warn","Open · 1 day"],["T-115","Waitlist filter by age band","Day 12","warn","Open · 2 days"]];
+const tt=document.getElementById("tix");T.forEach(r=>{const tr=document.createElement("tr");tr.innerHTML=`<td>${r[0]}</td><td></td><td>${r[2]}</td><td><span class="pill ${r[3]}">${r[4]}</span></td>`;tr.cells[1].textContent=r[1];tt.appendChild(tr)});
+const G=[["Discovery and current-state review",0,3],["WebAuthor improvements (approve, release)",2,11],["Tableau report clinic",3,12],["Training and guides",8,14],["Handoff and post-release support",13,16]];
+document.getElementById("gantt").innerHTML='<p class="lede" style="font-size:12.5px">Weeks from notice to proceed (indicative).</p>'+G.map(([n,s,e])=>`<div class="row"><span>${n}</span><span class="t"><span class="b" style="left:${s/16*100}%;width:${(e-s)/16*100}%"></span></span></div>`).join("");
+}
+</script>
+</body>
+</html>
