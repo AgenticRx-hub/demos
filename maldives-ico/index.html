@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ICO website and Mahoali RTI portal - concept</title><style>
+/* Layout: navy letterhead with gold rule, sticky section tabs, one centred column of panels. Single light theme by design for print and screenshot fidelity. */
+:root {
+  --navy: #0d2a46; --navy-2: #173c60; --teal: #0e7c80; --gold: #b8954f; --gold-soft: #f4ecdb;
+  --ground: #f3f6f8; --panel: #ffffff; --line: #d8e0e6; --ink: #13212e; --muted: #5b6b79;
+  --bad: #b3342b; --bad-soft: #f6dedb; --ok: #1d7a46; --ok-soft: #dcf0e3; --warn: #9a6a00; --warn-soft: #f8ecd2;
+  --c1: #0e7c80; --c2: #d08a1e; --c3: #5a6fb3; --c4: #9aa7b3; --c5: #7a4f8f;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1140px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--navy); color: #fff; border-bottom: 5px solid var(--gold); }
+.band .wrap { padding-block: 22px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.mark { width: 60px; height: 60px; border-radius: 12px; background: #fff; padding: 5px; object-fit: contain; }
+.brand-name { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: .14em; }
+.brand-tag { font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-top: 2px; }
+.prep { margin-left: auto; font-size: 13px; color: #c9d6e2; text-align: right; }
+.prep b { color: #fff; font-weight: 600; letter-spacing: .04em; }
+nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.tabs .wrap { display: flex; gap: 4px; overflow-x: auto; padding-block: 0; }
+nav.tabs button { font: inherit; font-size: 14px; font-weight: 500; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 14px 14px 11px; cursor: pointer; white-space: nowrap; }
+nav.tabs button[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--gold); }
+nav.tabs button:hover { color: var(--navy); }
+main.wrap { padding-block: 28px 44px; }
+section.page { display: flex; flex-direction: column; gap: 20px; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; margin: 0; color: var(--navy); text-wrap: balance; }
+h2 { margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); }
+h3 { margin: 0 0 4px; font-size: 15px; color: var(--navy); }
+.lead { margin: 6px 0 0; max-width: 72ch; font-size: 16px; }
+.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.banner { border: 1px solid #e7cf9c; background: #fdf6e6; border-radius: 8px; padding: 10px 14px; font-size: 13px; color: #5c4a1c; margin: 0; }
+.banner b { color: var(--warn); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+.tile, .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.tile { padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; }
+.tile .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.tile .num { font-family: var(--serif); font-size: 29px; font-variant-numeric: tabular-nums; color: var(--navy); }
+.tile .num.bad { color: var(--bad); } .tile .num.good { color: var(--ok); }
+.tile .sub { font-size: 13px; color: var(--muted); }
+.card { padding: 20px 22px; }
+.card .note { margin: 4px 0 14px; font-size: 13px; color: var(--muted); max-width: 78ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 14px; }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding: 8px 10px; border-bottom: 2px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.nw { white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tfoot td { font-weight: 600; border-top: 2px solid var(--line); }
+.r { text-align: right; }
+.neg { color: var(--bad); font-weight: 600; } .pos { color: var(--ok); font-weight: 600; }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.pill.High, .pill.A { background: var(--ok-soft); color: var(--ok); } .pill.Medium, .pill.B { background: var(--warn-soft); color: var(--warn); } .pill.Low, .pill.C { background: var(--bad-soft); color: var(--bad); } .pill.D { background: var(--bad); color: #fff; }
+.pill.api { background: #e3edf7; color: var(--navy-2); } .pill.noapi { background: #eef0f2; color: var(--muted); }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+.chart .lab { fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(13,42,70,.14); border-radius: 8px; padding: 6px 10px; font-size: 12px; white-space: nowrap; z-index: 3; }
+.tip .t { color: var(--muted); }
+/* workflow */
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 12px; counter-reset: step; }
+.step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 16px 18px; border-top: 4px solid var(--teal); }
+.step .n { font-family: var(--serif); font-size: 26px; color: var(--gold); line-height: 1; }
+.step h3 { margin-top: 6px; }
+.step p { margin: 4px 0 8px; font-size: 14px; }
+.step dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 12.5px; }
+.step dt { color: var(--muted); } .step dd { margin: 0; }
+.gate { border-top-color: var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--panel) 60%); }
+/* simulator */
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px 24px; margin-bottom: 16px; }
+.ctl label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: var(--navy); }
+.ctl label output { font-variant-numeric: tabular-nums; color: var(--teal); }
+.ctl input[type=range] { width: 100%; accent-color: var(--teal); }
+.ctl small { color: var(--muted); font-size: 12px; }
+.scen { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.scen button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--navy); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.scen button:hover, .scen button.on { border-color: var(--teal); background: #e6f3f3; }
+/* heatmap */
+.heat td.g { text-align: center; }
+.check { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.check li { display: flex; gap: 10px; font-size: 14px; }
+.check li::before { content: ""; flex: none; width: 16px; height: 16px; margin-top: 3px; border-radius: 4px; background: var(--teal); -webkit-mask: radial-gradient(circle, #000 0, #000 100%); }
+footer { border-top: 1px solid var(--line); background: var(--panel); }
+footer .wrap { padding-block: 18px 22px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+a { color: var(--teal); }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { section.page { animation: fade .25s ease-out; } @keyframes fade { from { opacity: .4; } to { opacity: 1; } } }
+</style></head><body><header class="band"><div class="wrap"><div class="brand"><img class="mark" src="data:image/png;base64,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" alt="Agentic Rx logo"><div><div class="brand-name">AGENTIC RX LLC</div><div class="brand-tag">Digital services · Portals · Data &amp; governance</div></div></div>
+<div class="prep"><b>ICO WEBSITE &amp; MAHOALI RTI PORTAL — CONCEPT</b><br>Prepared for UNDP Maldives / Information Commissioner's Office<br>RFP Ref. UNDP-MDV-00433</div></div></header>
+<nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
+<button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+<button role="tab" data-tab="website" aria-selected="false">Public website</button>
+<button role="tab" data-tab="portal" aria-selected="false">RTI request portal</button>
+<button role="tab" data-tab="work" aria-selected="false">Officer workbench</button>
+<button role="tab" data-tab="data" aria-selected="false">Data &amp; governance</button>
+<button role="tab" data-tab="roadmap" aria-selected="false">Delivery roadmap</button>
+</div></nav>
+<main class="wrap">
+<p class="banner"><b>Illustrative sample data.</b> Every request, agency, name, date and figure on these pages is invented to show how the redeveloped ICO website and Mahoali portal would work. Nothing here is ICO or UNDP data. Statutory time limits shown are placeholders to be configured from the Right to Information Act and ICO rules.</p>
+<div style="height:20px"></div>
+
+<section class="page" id="overview" data-page>
+<div><div class="eyebrow">Concept</div><h1>One bilingual home for the right to information</h1><p class="lead">A redeveloped ICO website and a rebuilt Mahoali portal on one platform: citizens find guidance and file requests in Dhivehi or English, information officers in every public authority work a shared queue with deadlines, and the Commissioner sees compliance across government in real time.</p></div>
+<div class="tiles">
+<div class="tile"><span class="lbl">Requests this year</span><span class="num">2,418</span><span class="sub">sample, all authorities</span></div>
+<div class="tile"><span class="lbl">Answered on time</span><span class="num good">81%</span><span class="sub">within the configured limit</span></div>
+<div class="tile"><span class="lbl">Overdue now</span><span class="num bad">37</span><span class="sub">across 12 authorities</span></div>
+<div class="tile"><span class="lbl">Appeals to the ICO</span><span class="num">64</span><span class="sub">22 open</span></div>
+</div>
+<div class="grid2">
+<div class="card"><h2>Requests by month</h2><p class="note">Filed vs answered on time (sample).</p><div class="chart" id="ch-month"></div><div class="legend"><span><i style="background:var(--c1)"></i>Filed</span><span><i style="background:var(--c2)"></i>Answered on time</span></div></div>
+<div class="card"><h2>Who the platform serves</h2><ul class="check">
+<li>Citizens and media: guidance, request form, tracking, appeals, published responses.</li>
+<li>Information officers in public authorities: queue, deadlines, templates, extensions, transfers.</li>
+<li>ICO staff: appeals case management, compliance monitoring, annual report data.</li>
+<li>Commissioner and UNDP: dashboards on compliance and service levels.</li>
+<li>Everyone: WCAG 2.1 AA, mobile first, Dhivehi (Thaana, right-to-left) and English.</li></ul></div>
+</div>
+</section>
+
+<section class="page" id="website" data-page hidden>
+<div><div class="eyebrow">Public website</div><h1>Information Commissioner's Office — homepage concept</h1><p class="lead">Plain-language tasks first. Language toggle switches the whole page, including layout direction (right-to-left for Thaana). Dhivehi strings here are placeholders; final wording is set and reviewed by ICO translators.</p></div>
+<div class="card" id="site" dir="ltr">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><b style="font-family:var(--serif);font-size:20px;color:var(--navy)" id="s-title">Information Commissioner's Office</b>
+<div class="scen" style="margin:0"><button class="on" data-lang="en">English</button><button data-lang="dv">ދިވެހި</button></div></div>
+<div class="tiles" style="margin-top:14px" id="s-tasks"></div>
+<div class="grid2" style="margin-top:14px">
+<div><h3 id="s-news-h">Latest news and decisions</h3><table><tbody>
+<tr><td class="nw">2026-12-02</td><td>Commissioner's decision on appeal 2026/041 published (sample)</td></tr>
+<tr><td class="nw">2026-11-18</td><td>Guidance: how to request information about public contracts (sample)</td></tr>
+<tr><td class="nw">2026-11-05</td><td>Information officer training, Malé and online (sample)</td></tr></tbody></table></div>
+<div><h3 id="s-ao-h">Find a public authority</h3><input aria-label="Search authorities" placeholder="Search 200+ authorities (sample)" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit"><p class="note" style="font-size:13px;color:var(--muted)">Each authority page lists its information officer, proactive disclosures and response statistics.</p></div>
+</div></div>
+</section>
+
+<section class="page" id="portal" data-page hidden>
+<div><div class="eyebrow">Mahoali RTI portal</div><h1>File and track a request</h1><p class="lead">No account needed to file; a reference number and email/SMS link let the requester track progress. Accounts are optional for people who file often.</p></div>
+<div class="grid2">
+<div class="card"><h2>New request</h2>
+<form id="f" style="display:grid;gap:10px">
+<label>Public authority<select id="f-ao" style="width:100%;padding:8px;font:inherit"><option>Ministry of Health (sample)</option><option>Malé City Council (sample)</option><option>Ministry of Education (sample)</option><option>Maldives Customs Service (sample)</option></select></label>
+<label>Information requested<textarea id="f-q" rows="3" style="width:100%;padding:8px;font:inherit">Copies of the 2025 procurement plan and contract awards over MVR 1 million.</textarea></label>
+<label>Preferred format<select style="width:100%;padding:8px;font:inherit"><option>Electronic copy</option><option>Inspection</option><option>Paper copy</option></select></label>
+<button type="submit" style="justify-self:start;font:inherit;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer">Submit request</button>
+</form><p id="f-ok" class="banner" hidden></p></div>
+<div class="card"><h2>Track a request</h2><p class="note">Sample requests — click one to see its timeline.</p>
+<div class="tw"><table><thead><tr><th>Ref</th><th>Authority</th><th>Status</th><th>Due</th></tr></thead><tbody id="trk"></tbody></table></div>
+<div id="tl" style="margin-top:12px"></div></div>
+</div>
+</section>
+
+<section class="page" id="work" data-page hidden>
+<div><div class="eyebrow">Information officer workbench</div><h1>Every request, every deadline, one queue</h1><p class="lead">Officers see what is due first. Extensions, transfers and partial disclosures are recorded with reasons so the ICO can monitor compliance.</p></div>
+<div class="scen" id="flt"><button class="on" data-f="all">All</button><button data-f="Overdue">Overdue</button><button data-f="Due soon">Due in 3 days</button><button data-f="In progress">In progress</button><button data-f="Appeal">Appeals</button></div>
+<div class="card"><div class="tw"><table><thead><tr><th>Ref</th><th>Received</th><th>Authority</th><th>Subject</th><th>Officer</th><th>Days left</th><th>Status</th></tr></thead><tbody id="q"></tbody></table></div></div>
+<div class="grid2">
+<div class="card"><h2>Compliance by authority</h2><p class="note">Share answered within the limit (sample).</p><div class="chart" id="ch-ao"></div></div>
+<div class="card"><h2>Officer actions</h2><ul class="check"><li>Acknowledge automatically on receipt, with reference number.</li><li>Clarify, extend (with reason) or transfer to another authority.</li><li>Release in full, in part (exemption cited) or refuse (exemption cited).</li><li>Response letters from bilingual templates; redaction log kept.</li><li>Requester can appeal online; appeal opens an ICO case with the full file.</li></ul></div>
+</div>
+</section>
+
+<section class="page" id="data" data-page hidden>
+<div><div class="eyebrow">Data &amp; governance</div><h1>Secure, accessible and owned by the ICO</h1></div>
+<div class="grid2">
+<div class="card"><h2>Data held</h2><table><thead><tr><th>Record</th><th>Who sees it</th><th>Retention</th></tr></thead><tbody>
+<tr><td>Requester contact details</td><td>Handling officer, ICO case officer</td><td>[set by ICO policy]</td></tr>
+<tr><td>Request and response file</td><td>Authority, ICO on appeal</td><td>[set by ICO policy]</td></tr>
+<tr><td>Published responses (redacted)</td><td>Public</td><td>Permanent</td></tr>
+<tr><td>Audit log of every action</td><td>ICO administrators</td><td>[set by ICO policy]</td></tr>
+<tr><td>Statistics (no personal data)</td><td>Public dashboards</td><td>Permanent</td></tr></tbody></table></div>
+<div class="card"><h2>Controls</h2><ul class="check"><li>Role-based access per authority; MFA for staff accounts.</li><li>Encryption in transit (TLS 1.2+) and at rest; daily backups.</li><li>Hosting location chosen by the ICO (government data centre or approved cloud).</li><li>WCAG 2.1 AA; Thaana right-to-left layouts tested with screen readers.</li><li>Open, documented code and data model; full handover, no lock-in.</li><li>Migration of existing Mahoali records with reconciliation report.</li></ul></div>
+</div>
+</section>
+
+<section class="page" id="roadmap" data-page hidden>
+<div><div class="eyebrow">Delivery roadmap</div><h1>From discovery to handover</h1><p class="lead">Indicative phases; final dates are set with the ICO and UNDP at inception.</p></div>
+<div class="flow">
+<div class="step"><div class="n">1</div><h3>Inception &amp; discovery</h3><p>Stakeholder workshops, current site and Mahoali review, content and data inventory.</p><dl><dt>Weeks</dt><dd>1–3</dd><dt>Output</dt><dd>Inception report</dd></dl></div>
+<div class="step"><div class="n">2</div><h3>Design</h3><p>Information architecture, bilingual wireframes, visual design, workflow design.</p><dl><dt>Weeks</dt><dd>3–7</dd><dt>Output</dt><dd>Approved designs</dd></dl></div>
+<div class="step gate"><div class="n">◆</div><h3>Gate: design sign-off</h3><p>ICO and UNDP approve designs and workflows.</p></div>
+<div class="step"><div class="n">3</div><h3>Build &amp; migrate</h3><p>Website CMS, portal, workbench, dashboards; migration of content and records.</p><dl><dt>Weeks</dt><dd>7–16</dd><dt>Output</dt><dd>Beta platform</dd></dl></div>
+<div class="step"><div class="n">4</div><h3>Test &amp; train</h3><p>Accessibility, security and user acceptance testing; officer and admin training.</p><dl><dt>Weeks</dt><dd>15–19</dd><dt>Output</dt><dd>UAT sign-off</dd></dl></div>
+<div class="step"><div class="n">5</div><h3>Launch &amp; support</h3><p>Go-live, hypercare, handover of code and documentation, warranty support.</p><dl><dt>Weeks</dt><dd>20+</dd><dt>Output</dt><dd>Handover report</dd></dl></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><span>Agentic Rx LLC · info@agentic-rx.com · agentic-rx.com</span><span>Concept demonstration for RFP UNDP-MDV-00433 · illustrative sample data only</span></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>show(b.dataset.tab));
+function show(t){document.querySelectorAll('nav.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));document.querySelectorAll('[data-page]').forEach(p=>p.hidden=p.id!==t);if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);}
+const h=location.hash.slice(1); if(h&&document.getElementById(h))show(h);
+// month chart
+const M=[['Jan',180,150],['Feb',172,141],['Mar',205,170],['Apr',190,158],['May',214,172],['Jun',198,165],['Jul',221,176],['Aug',209,171],['Sep',196,160],['Oct',230,184],['Nov',212,170],['Dec',191,148]];
+(function(){const W=520,H=220,p=30,bw=(W-p*2)/M.length;let s=`<svg viewBox="0 0 ${W} ${H}">`;M.forEach((m,i)=>{const x=p+i*bw;const a=m[1]/240*(H-50),b=m[2]/240*(H-50);s+=`<rect x="${x+3}" y="${H-25-a}" width="${bw/2-3}" height="${a}" fill="var(--c1)"/><rect x="${x+bw/2}" y="${H-25-b}" width="${bw/2-3}" height="${b}" fill="var(--c2)"/><text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${m[0]}</text>`});$('#ch-month').innerHTML=s+'</svg>';})();
+const A=[['Ministry of Health',72],['Malé City Council',84],['Ministry of Education',91],['Maldives Customs Service',88],['Maldives Police Service',63],['Ministry of Finance',79]];
+(function(){const W=520,H=A.length*32+10;let s=`<svg viewBox="0 0 ${W} ${H}">`;A.forEach((a,i)=>{const y=8+i*32,w=a[1]/100*300;s+=`<text class="lab" x="0" y="${y+16}">${a[0]}</text><rect x="190" y="${y+3}" width="${w}" height="18" rx="3" fill="${a[1]<75?'var(--bad)':'var(--c1)'}"/><text x="${196+w}" y="${y+16}">${a[1]}%</text>`});$('#ch-ao').innerHTML=s+'</svg>';})();
+// website lang
+const T={en:{t:"Information Commissioner's Office",tasks:[['Make a request','File online in minutes'],['Appeal a decision','If you were refused or not answered'],['Know your rights','Plain-language guides'],['For information officers','Training and templates']],n:'Latest news and decisions',a:'Find a public authority',dir:'ltr'},dv:{t:'އިންފޮމޭޝަން ކޮމިޝަނަރުގެ އޮފީސް',tasks:[['މައުލޫމާތަށް އެދުން','(sample)'],['އިސްތިއުނާފު','(sample)'],['ހައްގުތައް','(sample)'],['މައުލޫމާތު އޮފިސަރުން','(sample)']],n:'ޚަބަރު (sample)',a:'ސަރުކާރު އިދާރާތައް (sample)',dir:'rtl'}};
+function lang(l){const d=T[l];$('#site').dir=d.dir;$('#s-title').textContent=d.t;$('#s-news-h').textContent=d.n;$('#s-ao-h').textContent=d.a;$('#s-tasks').innerHTML=d.tasks.map(x=>`<div class="tile"><span class="num" style="font-size:19px">${x[0]}</span><span class="sub">${x[1]}</span></div>`).join('');document.querySelectorAll('[data-lang]').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>lang(b.dataset.lang));lang('en');
+// tracking
+const R=[{r:'RTI-2026-02391',ao:'Ministry of Health',st:'In progress',due:'2026-12-22',tl:[['2026-12-01','Request received, acknowledgement sent'],['2026-12-03','Assigned to information officer'],['2026-12-10','Records located; review for exemptions']]},
+{r:'RTI-2026-02377',ao:'Malé City Council',st:'Released in part',due:'2026-12-12',tl:[['2026-11-21','Request received'],['2026-12-09','Released in part (personal data redacted)']]},
+{r:'RTI-2026-02310',ao:'Maldives Customs Service',st:'Overdue',due:'2026-12-08',tl:[['2026-11-17','Request received'],['2026-12-08','Deadline passed — requester may appeal to the ICO']]},
+{r:'RTI-2026-02288',ao:'Ministry of Education',st:'Released',due:'2026-12-02',tl:[['2026-11-11','Request received'],['2026-11-28','Released in full']]}];
+const pill=s=>`<span class="pill ${s==='Overdue'?'C':s.startsWith('Released')?'A':'B'}">${s}</span>`;
+$('#trk').innerHTML=R.map((x,i)=>`<tr style="cursor:pointer" data-i="${i}"><td class="nw"><a href="#portal">${x.r}</a></td><td>${x.ao}</td><td>${pill(x.st)}</td><td class="nw">${x.due}</td></tr>`).join('');
+function tl(i){const x=R[i];$('#tl').innerHTML=`<h3>${x.r} timeline</h3>`+x.tl.map(t=>`<div style="border-left:3px solid var(--gold);padding:4px 10px;margin:4px 0;font-size:14px"><b>${t[0]}</b> — ${t[1]}</div>`).join('');}
+document.querySelectorAll('#trk tr').forEach(r=>r.onclick=()=>tl(r.dataset.i));tl(0);
+$('#f').onsubmit=e=>{e.preventDefault();const ok=$('#f-ok');ok.hidden=false;ok.innerHTML=`<b>Request received (sample).</b> Reference RTI-2026-02419 to ${$('#f-ao').value}. You will get updates by email/SMS; the authority must respond within the statutory limit [to be configured].`;};
+// queue
+const Q=[['RTI-2026-02310','2026-11-17','Maldives Customs Service','Import duty exemptions list 2025','A. Shareef',-8,'Overdue'],['RTI-2026-02344','2026-11-24','Maldives Police Service','Traffic fine statistics by atoll','M. Naseem',-1,'Overdue'],['RTI-2026-02381','2026-11-26','Ministry of Health','Medicine stock-out reports, Q3','F. Rasheed',2,'Due soon'],['RTI-2026-02391','2026-12-01','Ministry of Health','Hospital waiting times 2025','F. Rasheed',6,'In progress'],['RTI-2026-02402','2026-12-04','Ministry of Finance','Budget execution by island council','H. Ibrahim',9,'In progress'],['RTI-2026-02405','2026-12-05','Malé City Council','Road works contracts 2026','S. Latheef',3,'Due soon'],['APP-2026-041','2026-11-30','ICO (appeal)','Appeal: refusal by Ministry of Finance','ICO case officer',14,'Appeal']];
+function q(f){$('#q').innerHTML=Q.filter(x=>f==='all'||x[6]===f).map(x=>`<tr><td class="nw">${x[0]}</td><td class="nw">${x[1]}</td><td>${x[2]}</td><td>${x[3]}</td><td class="nw">${x[4]}</td><td class="r ${x[5]<0?'neg':''}">${x[5]}</td><td>${pill(x[6])}</td></tr>`).join('');document.querySelectorAll('#flt button').forEach(b=>b.classList.toggle('on',b.dataset.f===f));}
+document.querySelectorAll('#flt button').forEach(b=>b.onclick=()=>q(b.dataset.f));q('all');
+</script>
+</body></html>
