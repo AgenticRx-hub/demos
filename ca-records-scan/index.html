@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public Works Records Scanning Demo</title>
+<meta name="description" content="Agentic Rx LLC demonstration for a California city Public Works Scanning and Digital Indexing Services RFP. Illustrative sample data.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0d2a46;--teal:#0e7c80;--gold:#b8954f;--goldsoft:#f4ecdb;--ground:#f3f6f8;--panel:#fff;--line:#d8e0e6;--ink:#13212e;--muted:#5b6b79;--bad:#b3342b;--badsoft:#f6dedb;--ok:#1d7a46;--oksoft:#dcf0e3;--warn:#9a6a00;--warnsoft:#f8ecd2;--serif:"Source Serif 4",Georgia,serif;--sans:"Public Sans","Segoe UI",Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.55 var(--sans)}
+header{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.hw{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.logo{display:flex;gap:12px;align-items:center}.badge{width:46px;height:46px;border-radius:8px;background:#fff;color:var(--navy);display:grid;place-items:center;font:700 19px Georgia,serif}.badge sub{color:var(--gold);font-size:10px}
+.nm{font:600 20px Georgia,serif;letter-spacing:3px}.tg{font-size:9px;letter-spacing:2px;color:#d8bf86}
+.rt{text-align:right;font-size:12px;line-height:1.5}.rt b{letter-spacing:.5px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nw{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw);display:flex;gap:4px;overflow-x:auto}
+nav a{padding:12px 12px;color:var(--muted);text-decoration:none;font-size:13.5px;white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--navy);border-color:var(--gold);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw) 60px}
+.note{background:var(--goldsoft);border:1px solid #e3cf9f;border-radius:6px;padding:9px 13px;font-size:13px;margin-bottom:16px}
+.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--gold);font-weight:600;text-transform:uppercase}
+h1{font:600 28px/1.15 var(--serif);margin:4px 0 6px}h2{font:600 18px var(--serif);margin:0 0 8px}
+.lede{color:var(--muted);max-width:70ch;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile .k{font-size:12px;color:var(--muted)}.tile .v{font:600 26px var(--serif)}.tile .s{font-size:12px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px;min-width:0}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}th{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:500}.ok{background:var(--oksoft);color:var(--ok)}.bad{background:var(--badsoft);color:var(--bad)}.warn{background:var(--warnsoft);color:var(--warn)}
+.bar{display:grid;grid-template-columns:120px 1fr 70px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.track{height:12px;background:#e8edf1;border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--teal)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:8px 0 8px 38px;position:relative;border-bottom:1px solid var(--line)}.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
+label{display:block;font-size:13px;color:var(--muted);margin:8px 0 3px}input,select{width:100%;font:15px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:6px}
+button{font:600 14px var(--sans);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;margin-top:12px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.node{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:6px;padding:8px 12px;font-size:13px}.arrow{color:var(--gold);font-weight:700}
+.gantt .row{display:grid;grid-template-columns:220px 1fr;gap:10px;align-items:center;font-size:13px;margin:6px 0}.gantt .t{position:relative;height:18px;background:#eef2f5;border-radius:4px}.gantt .b{position:absolute;top:0;height:18px;border-radius:4px;background:var(--teal)}
+@media(max-width:600px){.gantt .row{grid-template-columns:1fr}.bar{grid-template-columns:90px 1fr 60px}}
+</style>
+<style>.tag{font-size:11.5px;color:var(--muted)}.kv{display:grid;grid-template-columns:160px 1fr;gap:4px 12px;font-size:13.5px}.kv b{color:var(--muted);font-weight:500}.res{background:var(--oksoft);border:1px solid #b9dfc6;border-radius:6px;padding:10px 12px;margin-top:12px;font-size:14px}textarea{width:100%;font:14px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:6px;min-height:70px}footer{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw) 40px;font-size:12px;color:var(--muted)}</style>
+</head>
+<body>
+<header><div class="hw">
+ <div class="logo"><div class="badge">AR<sub>x</sub></div><div><div class="nm">AGENTIC RX LLC</div><div class="tg">HEALTHCARE SYSTEMS · DATA PLATFORMS · PUBLIC PORTALS</div></div></div>
+ <div class="rt"><b>SCANNING AND DIGITAL INDEXING</b><br>Prepared for the City Public Works Department<br>Scanning and Digital Indexing Services RFP [ref TO CONFIRM]</div>
+</div></header>
+<nav><div class="nw" id="tabs"></div></nav>
+<main>
+<div class="note"><b>Illustrative sample data.</b> Every box, property, file and count on these pages is invented to show how the project would run. Nothing here is City data.</div>
+<section id="overview" class="view">
+<div class="eyebrow">Conversion dashboard</div>
+<h1>Every box tracked from City shelf to ERMS</h1>
+<p class="lede">The City sees where each box is, what has been scanned, what passed quality control and what has been loaded into its electronic records management system.</p>
+<div class="tiles">
+<div class="tile"><div class="k">Boxes collected</div><div class="v">186</div><div class="s">of 240 (sample)</div></div>
+<div class="tile"><div class="k">Images captured</div><div class="v">412,880</div><div class="s">incl. 9,140 large-format</div></div>
+<div class="tile"><div class="k">QC pass rate</div><div class="v">99.6%</div><div class="s">rescans in 48 h</div></div>
+<div class="tile"><div class="k">Loaded to ERMS</div><div class="v">71%</div><div class="s">batch 14 of 20</div></div>
+</div>
+<div class="g2"><div class="panel"><h2>Boxes by stage</h2><div id="stage"></div></div>
+<div class="panel"><h2>Chain of custody</h2><div class="flow"><span class="node">City facility</span><span class="arrow">→</span><span class="node">Inventory and sealed transport</span><span class="arrow">→</span><span class="node">Prep</span><span class="arrow">→</span><span class="node">Scan</span><span class="arrow">→</span><span class="node">Index and QC</span><span class="arrow">→</span><span class="node">ERMS load</span><span class="arrow">→</span><span class="node">Return</span></div></div></div>
+</section>
+<section id="boxes" class="view" hidden>
+<div class="eyebrow">Secure collection and inventory</div>
+<h1>Box-level manifest, signed at every handover</h1>
+<p class="lede">Each box is barcoded at pickup, listed on a manifest signed by City staff, and tracked until it is returned or disposed of as the City directs.</p>
+<div class="panel scroll"><table id="bx"><tr><th>Box</th><th>Contents</th><th>Pages</th><th>Large format</th><th>Stage</th><th>Last handover</th></tr></table></div>
+</section>
+<section id="index" class="view" hidden>
+<div class="eyebrow">Indexing to the City's ERMS</div>
+<h1>Indexed the way City staff search</h1>
+<p class="lede">Index fields are agreed with the City and mapped to its ERMS before scanning starts. Every image is checked against the specification.</p>
+<div class="g2"><div class="panel"><h2>Sample index record</h2><div class="kv"><b>Document type</b><span>Improvement plan set</span><b>APN / parcel</b><span>123-456-07 (sample)</span><b>Street address</b><span>410 Sample Ave</span><b>Project / permit no.</b><span>PW-1998-0412</span><b>Date</b><span>1998-06-11</span><b>Sheets</b><span>14 (24 × 36 in)</span><b>Scan spec</b><span>300 dpi, 24-bit grayscale, PDF</span><b>Source box</b><span>PW-B0072</span></div></div>
+<div class="panel"><h2>Quality checks per image</h2><table id="qc"><tr><th>Check</th><th>Result</th></tr></table></div></div>
+</section>
+<section id="search" class="view" hidden>
+<div class="eyebrow">Retrieval test</div>
+<h1>Find a property file in seconds</h1>
+<p class="lede">A sample of the search the City's ERMS would support once the indexed PDFs are loaded.</p>
+<div class="g2"><div class="panel"><h2>Search (sample data)</h2><label for="qq">Address, parcel or permit</label><input id="qq" value="Sample Ave"><button id="srch" type="button" data-auto>Search</button></div>
+<div class="panel"><h2>Results</h2><div id="res"></div></div></div>
+</section>
+<section id="plan" class="view" hidden>
+<div class="eyebrow">Delivery plan</div>
+<h1>Pilot batch first, then production</h1>
+<p class="lede">Indicative; volumes and dates confirmed with the City after the box inventory.</p>
+<div class="panel gantt" id="gantt"></div><div class="panel"><h2>Security of records</h2><ul><li>Sealed, tracked transport; secure, access-controlled scanning facility [TO CONFIRM facility].</li><li>Staff background checks and confidentiality agreements.</li><li>Encrypted storage and transfer of images; deletion certificate after City acceptance.</li><li>Originals returned in original order, or disposed of only on the City's written instruction.</li></ul></div>
+</section>
+</main>
+<footer>Agentic Rx demonstration prepared for the City evaluation panel. agentic-rx.com · info@agentic-rx.com. Illustrative sample data only.</footer>
+<script>
+{
+const V=[["overview", "Project tracker"], ["boxes", "Box inventory"], ["index", "Indexing & QC"], ["search", "Find a record"], ["plan", "Schedule & security"]];
+const tabs=document.getElementById("tabs");
+tabs.innerHTML=V.map(([k,t])=>`<a href="#${k}">${t}</a>`).join("");
+function show(){const h=(location.hash||"#"+V[0][0]).slice(1);const ok=V.some(v=>v[0]===h)?h:V[0][0];document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!==ok);tabs.querySelectorAll("a").forEach(a=>a.getAttribute("href")==="#"+ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));window.scrollTo(0,0)}
+addEventListener("hashchange",show);show();
+function bars(id,d,suf){const e=document.getElementById(id);if(!e)return;const m=Math.max(...d.map(x=>x[1]));e.innerHTML=d.map(([n,v])=>`<div class="bar"><span>${n}</span><span class="track"><span class="fill" style="width:${v/m*100}%;display:block"></span></span><span>${v}${suf||""}</span></div>`).join("")}
+function gantt(id,G,tot,unit){document.getElementById(id).innerHTML='<p class="lede" style="font-size:12.5px">'+unit+'</p>'+G.map(([n,s,e])=>`<div class="row"><span>${n}</span><span class="t"><span class="b" style="left:${s/tot*100}%;width:${(e-s)/tot*100}%"></span></span></div>`).join("")}
+
+bars("stage",[["At City",54],["In transit",6],["Prep",12],["Scanning",18],["Index and QC",24],["Loaded and returned",126]]);
+const B=[["PW-B0071","Street improvement plans 1985-1990",1840,212,"Returned","2026-02-03 · City records clerk"],["PW-B0072","Improvement plans 1990-1999",1460,388,"Loaded to ERMS","2026-02-01 · QC lead"],["PW-B0118","Encroachment permits 2001-2004",2610,0,"Index and QC","2026-01-30 · Indexer"],["PW-B0140","Sewer as-builts",920,506,"Scanning","2026-01-29 · Scan operator"],["PW-B0203","Grading files 2008-2010",2240,64,"At City","Scheduled pickup 2026-02-06"]];
+const bt=document.getElementById("bx");B.forEach(r=>{const tr=document.createElement("tr");tr.innerHTML=`<td>${r[0]}</td><td>${r[1]}</td><td>${r[2].toLocaleString()}</td><td>${r[3]}</td><td><span class="pill ${r[4]=="At City"?"warn":"ok"}">${r[4]}</span></td><td>${r[5]}</td>`;bt.appendChild(tr)});
+const Q=[["Resolution 300 dpi actual capture","ok","Pass"],["Colour mode matches original (B/W and blueprints grayscale; colour sets 24-bit)","ok","Pass"],["Page count matches manifest","ok","Pass"],["Skew, crop and legibility","ok","Pass"],["Index fields complete and validated","warn","1 field to confirm"]];
+const qt=document.getElementById("qc");Q.forEach(r=>{const tr=document.createElement("tr");tr.innerHTML=`<td>${r[0]}</td><td><span class="pill ${r[1]}">${r[2]}</span></td>`;qt.appendChild(tr)});
+const R=[["Improvement plan set · 410 Sample Ave","PW-1998-0412","14 sheets"],["Encroachment permit · 418 Sample Ave","EP-2003-0091","3 pages"],["Grading file · 402 Sample Ave","GR-2009-0147","22 pages"]];
+document.getElementById("srch").onclick=()=>{const q=document.getElementById("qq").value.toLowerCase();const r=R.filter(x=>x.join(" ").toLowerCase().includes(q)||!q);document.getElementById("res").innerHTML=r.length?'<table><tr><th>Record</th><th>Permit</th><th>Size</th></tr>'+r.map(x=>`<tr><td>${x[0]}</td><td>${x[1]}</td><td>${x[2]}</td></tr>`).join("")+'</table>':'<p>No sample records match.</p>'};
+document.getElementById("srch").click();
+gantt("gantt",[["Kick-off, inventory and index design",0,2],["Pilot batch and City sign-off",2,4],["Production pickups and scanning",4,12],["Indexing, QC and ERMS loads",5,13],["Final returns and closeout",13,14]],14,"Weeks from notice to proceed (indicative).");
+
+}
+</script>
+</body>
+</html>
