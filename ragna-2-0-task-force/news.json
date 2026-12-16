@@ -1,12 +1,50 @@
 {
- "updated": "2026-12-16T08:39:52.584Z",
- "digest": "30 AMR headlines in the last two weeks; most about r&d (3), regulation (2), surveillance (2).",
+ "updated": "2026-12-16T21:10:26.070Z",
+ "digest": "30 AMR headlines in the last two weeks; most about r&d (4), regulation (3), surveillance (2).",
  "items": [
+  {
+   "title": "Functional genetic landscape of antibiotic sensitivity across the pneumococcal pangenome reveals conserved and lineage-specific vulnerabilities",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nRnpJMnZSN3M3dVR1b2tRMXZyQnh5SkhOR05ReHpkVG1vSTRJeUlQRm1PTzUzSjloZUlYU2JCTDhSMjlHS0Q3N2kzQUNuU3VXTDJpSWgyYkZ3UFJKcHR3?oc=5",
+   "source": "Nature",
+   "date": "2026-12-16T16:46:14.000Z",
+   "tags": []
+  },
+  {
+   "title": "Meet Zaynich, first FDA-approved antibiotic developed in India",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN21Vb20taUM4ODdJS1QwYmNFOVNOOFZuMERvNVp6R3dCOXVYX29Cb1hVTXpkVWljVzhLVlZac2E5QnJxYklTVnNsMmVnNnFFd0pidUlMSHZRcDV2Z3FaTFdNeTQwLTFDN1JIY2VXTXBqbFZlQS1BTHJqbl9WSUtNWkk0WG1zQTFSc25mbTRNRVlTVFZVaWlyMnlIQUE4ZWRuU1lHSVNnQTR0R1R0bkFDZ3FCdE5PMnZOT2cwN0pIeng?oc=5",
+   "source": "NewsBytes",
+   "date": "2026-12-16T13:02:00.000Z",
+   "tags": [
+    "Regulation",
+    "R&D"
+   ]
+  },
+  {
+   "title": "Kuwait CDC wraps up national workshop on outpatient antimicrobial IV therapy program",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmUzQlY3emZoRlhLWW01YnQtcEw0aHBNeC1YWjVXLTN6YUJiZVVlOEJrTHd2bHdoUTE2bzE0TGJZc1BHU3Z6LXFRYjBmTE5KMk9ZSG1zRW04T2h4Z0NCdmlkUDYxSldldTVOZVNHN1BQcDhvWUI5Y3hxR19JY24xQTl0eWp1cDFQeE9YS0tpVktnRldGMHVnWlpNdjlwTUxYZmowRHVnMWJKU09aVWVyLWRXZXBfcFRDalBtblFjNFN6My0tS01uZjRn0gHOAUFVX3lxTE9XNExTb3FGbXFXMWd2eWVyS2NTeWN2QjlFcmRfVUFOWmIyMXJPRDJXUEI3cFBDUHhIdUZBc19aenM5SElOVW9IN2QwaGZ6YkswSzZRTmpXeGhMR3ZGeHZ2QzN3LWNkdFp5aU9RNUhrZmxWeFZ4czZJWVFRQlRINm9CMnZ4dkMyY0hzS25rbnhZZ0k5WEl2b0dWd1ZYY1lIQUlhamxiQllvcjN5dXVINjVnNjAtU29LZlktOVJpUGQ3Y1lOTEZlSk5DSFRCSWRn?oc=5",
+   "source": "Kuwait Times",
+   "date": "2026-12-16T07:45:32.000Z",
+   "tags": []
+  },
   {
    "title": "Ethiopia Mandates Antimicrobial Resistance (AMR) Training for Health Worker Licensing",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWtIaGlUU0FQNkowWDBZZUQybmFjMVNHNDhNVnRBZExrTzJ5NVZSdlVubW40REVuMWRpbmdUZUk0S0k4VlNOTEUxRU9iSE5SS095cHMzRkFMeTV1TXNKWlJieW8zeVFnc1Q2bGs4dXRiTFU1WDg2ZDFwSVBMcWgzWmFjRllKYURuQ3d1NkJFZnd4dzFJOVJmTUsxTFpwVnVnQUh2RV9oUkFoRF9iVzVV?oc=5",
    "source": "ethiopiatoday.net",
    "date": "2026-12-16T07:43:50.000Z",
+   "tags": []
+  },
+  {
+   "title": "Responsible antibiotic use is vital to tackling drug resistance: Dr Adila Shaukat",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQLVQ3cVlhOEdZMW1aVTVhSHhhcTVzTmU0d0RYV1ctSFhVcE5NZk1OMmZFTnhRekdLdG5lZDFNeEtGN19VNzFjVUlvelFQLWd3eGd5TGl5dlM4dnlFaXY3RGdYVmJOUWJQQUFPelJrWjg4WVZyNFlJRXE0NXpZX0oyZ21yMXFYMW9ERzFFVzBJdkE2NXU0dTd5SzRpWF82c3B3ZURteWxhWFQtTkc0bFk5a01WcmtVUHQ1R18xandqU1J2N3p4Y1g5eWItZks?oc=5",
+   "source": "Qatar Tribune",
+   "date": "2026-12-16T05:46:33.000Z",
+   "tags": []
+  },
+  {
+   "title": "WHO sounds the alarm on antimicrobial resistance threat",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GRms1bWlEWVdfeWd0VnZOM09vMVF5UVRPbEZCamVjaXViRlNQeFpGc0ZfdzY4bm54NnFfdjFEdnJmeGF5Q2lZNGNiT0dKMHdXaUhFem5PWTRBdmoxU0hSVE44a293UdIBXEFVX3lxTE1WSjJaeU5KY0dHS3dOSXJxc19tVXM1UWswTUpuVnFWMVlTOTllRUF0azdfRjM5NWNfZnRwQTBlcm01QkJ2cjFiZUhWQ0prNTVwcS15TFcxbjZLaWhT?oc=5",
+   "source": "Modern Ghana",
+   "date": "2026-12-16T04:16:32.000Z",
    "tags": []
   },
   {
@@ -39,9 +77,9 @@
   },
   {
    "title": "Online scams, antimicrobial resistance, LTU project in focus at Dewan Negara",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHZidjZWZzRheXZFTWVCZUlzWWtqN1l4b2RtMFJiblJkVlJlODdBUmdUWjNNcXk5emFyMjd3WFV3YXA5d2NnSUY5SWV4Q2trUzhuNWpMSUpaZ0s5U1RJem1ubkhOcWZsNTcwSkcxTW5zR1RXYndtTzhiNW9aOXV0cU5HZDBoN2FPTlcxLVhPUFpoeVdNTE4zSnd1NUptdHZPWUhpT3FKS2ltb2czTjlxVWJUTzRGQQ?oc=5",
-   "source": "Newswav",
-   "date": "2026-12-16T01:26:57.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckhPS1NyQkk3UUg2VG5LVzBCSmtYSW4zQ1Y1Y2ZaYTdOdFFXeUhPcjVDVG9OQjlMOWt6NzhkcXJ2RmRFUzhCdWlhNE1mMVIzdzRaQUlldVRPUFNSdmJ5VkNVNkQwTTF3UU9nUFFxRFg4amRKY0c3ajNuOFJmOEFZVE5NWUZ1M2ozWGxGNGxtZS1CQ1hSNFRxd1BCUVlFS2JreEx6Mkx4bjRJTUt3bk53aUw0dXZtNmUxRUM0RjJBTS1ZQQ?oc=5",
+   "source": "The Star",
+   "date": "2026-12-16T00:31:00.000Z",
    "tags": []
   },
   {
@@ -58,6 +96,15 @@
    "date": "2026-12-15T19:06:52.000Z",
    "tags": [
     "R&D"
+   ]
+  },
+  {
+   "title": "Tinubu Orders Annual Reports On Antimicrobial Resistance, Backs Tougher Measures To Curb Drug Misuse",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclJkY3FPWXRkb29uRXUxdTY4YjZGVk14UWY1c2twaU00U2tySVZRMUpObU1USTlyR1UxeWxhTTBXdWtHcDZIM0NpRjZwTDJYR2hoa2Y5SW50TTVrdU5aY3RxcU92aTJiM2lFdUVFLWxPMVl4VW5BQlg4OXJ1eTBuZVVTcmhlWGxCVVItN1BVbXdhWU5FQlpNY3FqUUJQTW55R0ctbkI4STZuejFrYWYzdEdVajNKcUxxRHNoOFcwSQ?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-15T18:50:30.000Z",
+   "tags": [
+    "Surveillance"
    ]
   },
   {
@@ -82,6 +129,13 @@
    "tags": [
     "R&D"
    ]
+  },
+  {
+   "title": "Zaynich antibiotic launched in India for complex UTIs",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FZTc1Rk00V3hXaVgwekZMSE9VMmNMeExjVHBEU1NTamo3WjE0allITVpoUHM2RG5PLUZTOVF4YnpYVUViRTdfaU1kYW1QYVl6Ynl4M1ZjaExVQnZjZmt2RHU5NTJERkZMZ0RmYnBVSmVIeE5NUkI3WGpR?oc=5",
+   "source": "Urban Acres",
+   "date": "2026-12-15T13:29:37.000Z",
+   "tags": []
   },
   {
    "title": "Rethinking Antimicrobial Resistance: Clinical Reality, System Drivers, and Novel Therapeutics",
@@ -161,70 +215,17 @@
    "tags": []
   },
   {
+   "title": "North West London has England’s highest rate of resistant infections",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQUNKOTdVcjFpOFBLNXhpNURJLUVrNV82ZXRudmp6azhsR3N5N0dXWDBBUzdiVnBIbHRxU3VSTW8zQVB5emVLUVBMRFVYSmhXenNvUFREaEpvTGRPRWs2Y0xaU2p3Vzl1YmFVT1MzY0J3MzRmU1A4WXZkUGE3aGtQdmlGckpEYnItM0hwOGNEOVJxNzRSaDEwQg?oc=5",
+   "source": "HamHigh",
+   "date": "2026-12-15T01:04:11.000Z",
+   "tags": []
+  },
+  {
    "title": "Heavy-metal exposure acts as an ecological driver of emerging high-risk pathogens, facilitating antimicrobial resistance",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOEctM0FMbTVrbEZlam9mTUxzSjg0b1V6N1F6NHc2Z1dGRTJkb0o4eVJlVy1NRjlCMmxyU2dyeEdmXzVhOXE4SWRsWVp6M2JSc3FoM2FqZmJrOUNBeE1B?oc=5",
    "source": "Nature",
    "date": "2026-12-14T20:28:31.000Z",
-   "tags": []
-  },
-  {
-   "title": "Wockhardt launches Zaynich, India's first new antibiotic class in 40 years",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQalhQd3BOdk1YSktwajdvVUVTeFBLTnc3ckpZSlRheFJOUUVFeWJuZWVhd2NwUkRBcFU4dzdEV01zRkEteGdSWGdnZUtwVnJLa2JxOV9tUTZDYlY5ZHY0RW1Md1BjUHNTVHBORzVPVGNHcW5fSjFhYmRBaVR1Y21QckRlSnZKa0F5VmxyYlk2S2QzUkgwRTlZY2U3djNEdHdScVJpSG5MZzdMb2pKMG9NNElEdDRwemJtSFdzVVFfTGEwdGlBTWc?oc=5",
-   "source": "scanx.trade",
-   "date": "2026-12-14T18:44:44.000Z",
-   "tags": []
-  },
-  {
-   "title": "WHO sounds the alarm on antimicrobial resistance threat",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UcHRmcGd0eVlGS0R2M2hqTi1LN0FMbFA0YnNfSUE4M2xDbUp5bVRrTEVUbnpkSjRfX3FMYlRnOWNvaXpIMGdyZnBpelE2NERTc24yVEh2SXd5NjlOZEttblZXenROVnfSAVxBVV95cUxNVkoyWnlOSmNHR0t3TklycXNfbVVzNVFrME1KblZxVjFZUzk5ZUVBdGs3X0YzOTVjX2Z0cEEwZXJtNUJCdnIxYmVIVkNKazU1cHEteUxXMW42S2loUw?oc=5",
-   "source": "Modern Ghana",
-   "date": "2026-12-14T16:10:48.000Z",
-   "tags": []
-  },
-  {
-   "title": "Conference on antimicrobial resistance begins at VIT Chennai.",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjl0Q0NrRC0tMm1fZ2RIWEZPNEk1T09LTVVrTEpOb2cxYWtYTEE5WkxZdEMwQWdyemF5aDVGbm50ZzVrUXZZVVBtTG44MXk2b0pGa2J6NE1PWDB3XzdzYlhPajhaaHlWNTZDWEdMMmg1ZGVLRDB6Z183LUw4NXZrdV9KSlNrbVlnbW5mSUFUZHFnLTFTa1hGX1p5M083anh3NEtaZjBpMllhZjZERU1hQXZ4UU82V3MwMmpLcDNjWFpmT2_SAcoBQVVfeXFMT0xwVEIwQzExT1hJZzlwbVNTTU5QWXNYUTdYdEhsbVdIakdWM1prUGRPcDdHb1B0TEdVb1l5UXpHUVdYbTZCaV9pdEprUlZQNURFVlhxd2JsSFA5dWZEVHZBN3ROWGQxdFlqWUFDb3B1cW5zRTZzNmFTNXlHdWNKV2ZRbXJaLWs1YmtZTEJCdkZmSTY2dmlVVXdYci1zb1dkM3RxUDVXelZRZWstMk41cmpVN3RodGs1ZVc4OVlQeHRRMUpxRTNzT2xrQQ?oc=5",
-   "source": "The Hindu",
-   "date": "2026-12-14T15:24:23.000Z",
-   "tags": []
-  },
-  {
-   "title": "Addis Ababa Model Scenarios Favor Combined Resistance Interventions",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFkteDlCOF9DRENlbmRZZTJPeGRxWFc2a3J2cXpfaHZtMkRGcVFiZnk0SW9BaVg3U3U4MkxaYllMWkpMU2hVTl9SbmVkbVEtWHFnd09qRWRUelVrbzVubHZsX0JDajdnTkxaV211MGdGbkhlZjRMV0VRdV9uTUV5Z1FwOWVsZU9FUXA2WGJRT1NoUHM3Vk00?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-14T11:09:01.000Z",
-   "tags": []
-  },
-  {
-   "title": "International workshop tackles antimicrobial resistance with AI and big data",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2tySllDYXl6c0RvaWFPSE1LclFsV3AwSDRHeG8xMnhqZ1ZMc096Uy1wSHdyTFQzdzZrVFl3ZEZtcGZ4a1pxTXozWnI1VWpTbjhQdncwTWlIc0dGODF4LWhxZG9uTVhOZ2lTSFJGSHJPOFZaOFVKS0RLT1dZX0FkZFgxcklMaUpYWVItS3MyUU9zRG0zMV9KbGVHR0l2Q0VzUk4xa2Fjc2ZYTmtYc2hzVmYwcjFEdw?oc=5",
-   "source": "SGGP English Edition",
-   "date": "2026-12-14T11:06:25.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Independent scientific panel on antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnBRQjZqVVV6SHZJbURELVlsbkNoNDVUc2dLbVp5dTE3ckVTdGY1a3Jva09KcXhHUG1Bd0VHeTI4SlUwaU16eElhNXVDLXhheU1YZnp0UldiZ0s3UDRWSW1vSGc5LXVaWTBUdXVudlhoNWw1bzY5b01Vc25HSW9wQlBwc2pNRmxsY0ZyNEV4SGRNT19ETm1DN29GbHBGdnFCb0E?oc=5",
-   "source": "INSIGHTS IAS",
-   "date": "2026-12-14T10:37:54.000Z",
-   "tags": []
-  },
-  {
-   "title": "UN warns pollution and mining could fuel drug resistance in Africa",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenFBT3hLdGdkTVZVRkJScjAwWm1QaWRyd1NHZUVDN0ZiaUx1VlhNT0dhZzdlbEFKTGlTLWRFZ1lIejZkVzd4OU9zSERuZVpETmdqTFVOTzNOM0tSTGR6R19fNjZmQ3JGV0d0cDlwSEwyRm5KSFU5dkU5ZDlvLS1tWmV0ZGI3bWZ2WlBKRmxjekZSSHpPRU54Mmpocw?oc=5",
-   "source": "The Climate Watch",
-   "date": "2026-12-14T08:43:21.000Z",
-   "tags": [
-    "Policy"
-   ]
-  },
-  {
-   "title": "Substandard and falsified medical products",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2FOMWdYN3pVUUcxRE54d2xxa09HMU95YldZMTVsVVFDSzJ1dElFTE0tX2xFNWVuWWlpdk5WVHJUOTRYelducDhjblFfbC1JR002SW15QXRzM3BSR2h6aDJtUXBncHVxM2ZHU3Q1M00yTG8xU1c4bHJJWWtJbkY5WGdiaUEwdEdkZEZweTA3VDNhYUhVcmc?oc=5",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-12-14T08:00:00.000Z",
    "tags": []
   }
  ]
