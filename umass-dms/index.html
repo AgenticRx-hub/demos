@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMass Chan Document Management Demo</title>
+<meta name="description" content="Agentic Rx LLC demonstration of a document management solution for UMass Chan Medical School (RFI - Document Management Software Solution). Illustrative sample data.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0d2a46;--teal:#0e7c80;--gold:#b8954f;--goldsoft:#f4ecdb;--ground:#f3f6f8;--panel:#fff;--line:#d8e0e6;--ink:#13212e;--muted:#5b6b79;--bad:#b3342b;--badsoft:#f6dedb;--ok:#1d7a46;--oksoft:#dcf0e3;--warn:#9a6a00;--warnsoft:#f8ecd2;--serif:"Source Serif 4",Georgia,serif;--sans:"Public Sans","Segoe UI",Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.55 var(--sans)}
+header{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.hw{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.logo{display:flex;gap:12px;align-items:center}.badge{width:46px;height:46px;border-radius:8px;background:#fff;color:var(--navy);display:grid;place-items:center;font:700 19px Georgia,serif}.badge sub{color:var(--gold);font-size:10px}
+.nm{font:600 20px Georgia,serif;letter-spacing:3px}.tg{font-size:9px;letter-spacing:2px;color:#d8bf86}
+.rt{text-align:right;font-size:12px;line-height:1.5}.rt b{letter-spacing:.5px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nw{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw);display:flex;gap:4px;overflow-x:auto}
+nav a{padding:12px 12px;color:var(--muted);text-decoration:none;font-size:13.5px;white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--navy);border-color:var(--gold);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw) 60px}
+.note{background:var(--goldsoft);border:1px solid #e3cf9f;border-radius:6px;padding:9px 13px;font-size:13px;margin-bottom:16px}
+.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--gold);font-weight:600;text-transform:uppercase}
+h1{font:600 28px/1.15 var(--serif);margin:4px 0 6px}h2{font:600 18px var(--serif);margin:0 0 8px}
+.lede{color:var(--muted);max-width:70ch;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile .k{font-size:12px;color:var(--muted)}.tile .v{font:600 26px var(--serif)}.tile .s{font-size:12px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px;min-width:0}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}th{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:500}.ok{background:var(--oksoft);color:var(--ok)}.bad{background:var(--badsoft);color:var(--bad)}.warn{background:var(--warnsoft);color:var(--warn)}
+.bar{display:grid;grid-template-columns:120px 1fr 70px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.track{height:12px;background:#e8edf1;border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--teal)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:8px 0 8px 38px;position:relative;border-bottom:1px solid var(--line)}.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
+label{display:block;font-size:13px;color:var(--muted);margin:8px 0 3px}input,select{width:100%;font:15px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:6px}
+button{font:600 14px var(--sans);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;margin-top:12px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.node{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:6px;padding:8px 12px;font-size:13px}.arrow{color:var(--gold);font-weight:700}
+.gantt .row{display:grid;grid-template-columns:220px 1fr;gap:10px;align-items:center;font-size:13px;margin:6px 0}.gantt .t{position:relative;height:18px;background:#eef2f5;border-radius:4px}.gantt .b{position:absolute;top:0;height:18px;border-radius:4px;background:var(--teal)}
+@media(max-width:600px){.gantt .row{grid-template-columns:1fr}.bar{grid-template-columns:90px 1fr 60px}}
+</style>
+<style>.res{border-bottom:1px solid var(--line);padding:10px 0}.res b{font:600 15px var(--serif);color:var(--navy)}.res .m{font-size:12.5px;color:var(--muted)}mark{background:var(--goldsoft)}</style>
+</head>
+<body>
+<header><div class="hw">
+ <div class="logo"><div class="badge">AR<sub>x</sub></div><div><div class="nm">AGENTIC RX LLC</div><div class="tg">HEALTHCARE SYSTEMS · RECORDS DIGITISATION · WORKFLOW</div></div></div>
+ <div class="rt"><b>DOCUMENT MANAGEMENT SOLUTION</b><br>Prepared for UMass Chan Medical School<br>RFI: Document Management Software Solution</div>
+</div></header>
+<nav aria-label="Demo sections"><div class="nw" id="tabs"></div></nav>
+<main>
+<div class="note" role="note"><b>Illustrative sample data.</b> Every document, department, person and count here is invented to show how the solution would work. Nothing here is UMass data.</div>
+
+<section id="overview" class="view">
+ <div class="eyebrow">Records dashboard</div>
+ <h1>Every document captured, classified, governed and findable</h1>
+ <p class="lede">One repository for departmental documents, with retention rules applied automatically and access controlled by role.</p>
+ <div class="tiles">
+  <div class="tile"><div class="k">Documents under management</div><div class="v">2.4M</div><div class="s">+18,200 this month</div></div>
+  <div class="tile"><div class="k">Auto-classified on capture</div><div class="v">94%</div><div class="s">rest to review queue</div></div>
+  <div class="tile"><div class="k">Due for disposition</div><div class="v">6,912</div><div class="s">awaiting records officer</div></div>
+  <div class="tile"><div class="k">Avg. approval cycle</div><div class="v">1.8 days</div><div class="s">was 6.5 on paper</div></div>
+ </div>
+ <div class="g2">
+  <div class="panel"><h2>Documents by department (sample)</h2><div id="dept"></div></div>
+  <div class="panel"><h2>Capture channels</h2><div class="flow"><span class="node">Scanners / MFPs</span><span class="arrow">→</span><span class="node">Email &amp; upload</span><span class="arrow">→</span><span class="node">OCR + classification</span><span class="arrow">→</span><span class="node">Review queue</span><span class="arrow">→</span><span class="node">Repository</span></div><p class="lede" style="margin-top:10px;font-size:13px">Sensitive items (PHI, student records, HR) are flagged on capture and restricted automatically.</p></div>
+ </div>
+</section>
+
+<section id="search" class="view" hidden>
+ <div class="eyebrow">Search</div>
+ <h1>Full-text search that respects permissions</h1>
+ <p class="lede">Staff see only what their role allows. Try a search on the sample library.</p>
+ <div class="panel"><label for="q">Search documents</label><input id="q" value="IRB"><div id="results" aria-live="polite" style="margin-top:10px"></div></div>
+</section>
+
+<section id="workflow" class="view" hidden>
+ <div class="eyebrow">Workflow and e-signature</div>
+ <h1>Routing and approvals without paper</h1>
+ <p class="lede">Forms and documents route to the right approvers, with deadlines, reminders and a full audit trail.</p>
+ <div class="panel scroll"><table id="wf"><thead><tr><th>Item</th><th>Department</th><th>Step</th><th>Waiting on</th><th>Age</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="gov" class="view" hidden>
+ <div class="eyebrow">Retention, security and integration</div>
+ <h1>Governance built in</h1>
+ <div class="g2">
+  <div class="panel"><h2>Retention schedule (sample rules)</h2><table><thead><tr><th>Record series</th><th>Retain</th><th>Then</th></tr></thead><tbody id="rs"></tbody></table></div>
+  <div class="panel"><h2>Security and integration</h2><ul><li>SSO with the University identity provider; MFA; role- and attribute-based access.</li><li>HIPAA and FERPA safeguards: PHI tagging, access logging, legal hold.</li><li>Encryption in transit and at rest; audit trail on every view, edit and export.</li><li>Connectors and APIs for the University's ERP, student and clinical systems [to confirm against the RFI].</li><li>Migration tooling for existing repositories with checksum verification.</li></ul></div>
+ </div>
+</section>
+
+<section id="roadmap" class="view" hidden>
+ <div class="eyebrow">Delivery plan</div>
+ <h1>Pilot department in 12 weeks, then phased rollout</h1>
+ <div class="panel gantt" id="gantt"></div>
+</section>
+</main>
+<script>
+{
+const V=[["overview","Dashboard"],["search","Search"],["workflow","Workflow"],["gov","Retention & security"],["roadmap","Delivery roadmap"]];
+const tabs=document.getElementById("tabs");
+tabs.innerHTML=V.map(([k,t])=>`<a href="#${k}">${t}</a>`).join("");
+function show(){const h=(location.hash||"#overview").slice(1);const ok=V.some(v=>v[0]===h)?h:"overview";document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!==ok);tabs.querySelectorAll("a").forEach(a=>a.getAttribute("href")==="#"+ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+addEventListener("hashchange",show);show();
+function td(tr,t,cls){const c=document.createElement("td");if(cls){const s=document.createElement("span");s.className="pill "+cls;s.textContent=t;c.appendChild(s)}else c.textContent=t;tr.appendChild(c)}
+const D=[["Research administration",620],["Human resources",480],["Finance",410],["Academic affairs",350],["Facilities",210]];
+document.getElementById("dept").innerHTML=D.map(([n,v])=>`<div class="bar"><span>${n}</span><span class="track"><span class="fill" style="width:${v/620*100}%;display:block"></span></span><span>${v}k</span></div>`).join("");
+const L=[["IRB approval letter - Study 2026-0412 (sample)","Research administration","Restricted: research staff"],["IRB continuing review form (sample)","Research administration","Restricted: research staff"],["Purchase order PO-77120 (sample)","Finance","Finance roles"],["Faculty appointment letter (sample)","Academic affairs","Restricted: HR + dean"],["Building access policy v3 (sample)","Facilities","All staff"],["Grant budget justification R01 (sample)","Research administration","Research staff"]];
+function run(){const q=document.getElementById("q").value.trim().toLowerCase();const out=document.getElementById("results");out.textContent="";const hits=L.filter(x=>!q||x.join(" ").toLowerCase().includes(q));if(!hits.length){out.textContent="No results in the sample library.";return}hits.forEach(h=>{const d=document.createElement("div");d.className="res";const b=document.createElement("b");b.textContent=h[0];const m=document.createElement("div");m.className="m";m.textContent=h[1]+" · access: "+h[2];d.appendChild(b);d.appendChild(m);out.appendChild(d)})}
+document.getElementById("q").addEventListener("input",run);run();
+[["Contract review - vendor agreement (sample)","Procurement","Legal review","Office of General Counsel","2 days"],["Travel reimbursement (sample)","Finance","Manager approval","Dept. manager","1 day"],["New hire I-9 packet (sample)","Human resources","Verification","HR specialist","4 days"],["Protocol amendment (sample)","Research administration","IRB chair signature","IRB chair","6 days"]].forEach(r=>{const tr=document.createElement("tr");td(tr,r[0]);td(tr,r[1]);td(tr,r[2]);td(tr,r[3]);td(tr,r[4],parseInt(r[4])>3?"bad":"ok");document.querySelector("#wf tbody").appendChild(tr)});
+[["Purchase orders (sample)","7 years","Destroy"],["Personnel files (sample)","Term + 7 years","Destroy"],["IRB records (sample)","3 years after study close","Review"],["Board minutes (sample)","Permanent","Archive"]].forEach(r=>{const tr=document.createElement("tr");td(tr,r[0]);td(tr,r[1]);td(tr,r[2]);document.getElementById("rs").appendChild(tr)});
+const G=[["Discovery and requirements",0,3],["Configure repository, roles, retention",2,7],["Integrations and SSO",4,9],["Pilot department live",9,12],["Migration of legacy content",10,20],["Phased rollout and training",12,26]];
+document.getElementById("gantt").innerHTML='<p class="lede" style="font-size:12.5px">Weeks from contract signature (indicative).</p>'+G.map(([n,s,e])=>`<div class="row"><span>${n}</span><span class="t"><span class="b" style="left:${s/26*100}%;width:${(e-s)/26*100}%"></span></span></div>`).join("");
+}
+</script>
+</body>
+</html>
