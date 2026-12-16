@@ -1,0 +1,193 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HPHA accessibility concept</title><meta name="robots" content="noindex">
+<meta name="description" content="Agentic Rx LLC concept of a WCAG 2.1 AA audit, remediation and monitoring workflow for the Hawaii Public Housing Authority website. Illustrative sample data.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: navy letterhead with gold rule, sticky section tabs, one centred column of panels. Single light theme by design for print and screenshot fidelity. */
+:root {
+  --navy: #0d2a46; --navy-2: #173c60; --teal: #0e7c80; --gold: #b8954f; --gold-soft: #f4ecdb;
+  --ground: #f3f6f8; --panel: #ffffff; --line: #d8e0e6; --ink: #13212e; --muted: #5b6b79;
+  --bad: #b3342b; --bad-soft: #f6dedb; --ok: #1d7a46; --ok-soft: #dcf0e3; --warn: #9a6a00; --warn-soft: #f8ecd2;
+  --c1: #0e7c80; --c2: #d08a1e; --c3: #5a6fb3; --c4: #9aa7b3; --c5: #7a4f8f;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1140px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--navy); color: #fff; border-bottom: 5px solid var(--gold); }
+.band .wrap { padding-block: 22px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.mark { width: 60px; height: 60px; border-radius: 12px; background: #fff; padding: 5px; object-fit: contain; }
+.brand-name { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: .14em; }
+.brand-tag { font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-top: 2px; }
+.prep { margin-left: auto; font-size: 13px; color: #c9d6e2; text-align: right; }
+.prep b { color: #fff; font-weight: 600; letter-spacing: .04em; }
+nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.tabs .wrap { display: flex; gap: 4px; overflow-x: auto; padding-block: 0; }
+nav.tabs button { font: inherit; font-size: 14px; font-weight: 500; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 14px 14px 11px; cursor: pointer; white-space: nowrap; }
+nav.tabs button[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--gold); }
+nav.tabs button:hover { color: var(--navy); }
+main.wrap { padding-block: 28px 44px; }
+section.page { display: flex; flex-direction: column; gap: 20px; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; margin: 0; color: var(--navy); text-wrap: balance; }
+h2 { margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); }
+h3 { margin: 0 0 4px; font-size: 15px; color: var(--navy); }
+.lead { margin: 6px 0 0; max-width: 72ch; font-size: 16px; }
+.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.banner { border: 1px solid #e7cf9c; background: #fdf6e6; border-radius: 8px; padding: 10px 14px; font-size: 13px; color: #5c4a1c; margin: 0; }
+.banner b { color: var(--warn); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+.tile, .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.tile { padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; }
+.tile .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.tile .num { font-family: var(--serif); font-size: 29px; font-variant-numeric: tabular-nums; color: var(--navy); }
+.tile .num.bad { color: var(--bad); } .tile .num.good { color: var(--ok); }
+.tile .sub { font-size: 13px; color: var(--muted); }
+.card { padding: 20px 22px; }
+.card .note { margin: 4px 0 14px; font-size: 13px; color: var(--muted); max-width: 78ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 14px; }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding: 8px 10px; border-bottom: 2px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.nw { white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tfoot td { font-weight: 600; border-top: 2px solid var(--line); }
+.r { text-align: right; }
+.neg { color: var(--bad); font-weight: 600; } .pos { color: var(--ok); font-weight: 600; }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.pill.High, .pill.A { background: var(--ok-soft); color: var(--ok); } .pill.Medium, .pill.B { background: var(--warn-soft); color: var(--warn); } .pill.Low, .pill.C { background: var(--bad-soft); color: var(--bad); } .pill.D { background: var(--bad); color: #fff; }
+.pill.api { background: #e3edf7; color: var(--navy-2); } .pill.noapi { background: #eef0f2; color: var(--muted); }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+.chart .lab { fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(13,42,70,.14); border-radius: 8px; padding: 6px 10px; font-size: 12px; white-space: nowrap; z-index: 3; }
+.tip .t { color: var(--muted); }
+/* workflow */
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 12px; counter-reset: step; }
+.step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 16px 18px; border-top: 4px solid var(--teal); }
+.step .n { font-family: var(--serif); font-size: 26px; color: var(--gold); line-height: 1; }
+.step h3 { margin-top: 6px; }
+.step p { margin: 4px 0 8px; font-size: 14px; }
+.step dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 12.5px; }
+.step dt { color: var(--muted); } .step dd { margin: 0; }
+.gate { border-top-color: var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--panel) 60%); }
+/* simulator */
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px 24px; margin-bottom: 16px; }
+.ctl label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: var(--navy); }
+.ctl label output { font-variant-numeric: tabular-nums; color: var(--teal); }
+.ctl input[type=range] { width: 100%; accent-color: var(--teal); }
+.ctl small { color: var(--muted); font-size: 12px; }
+.scen { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.scen button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--navy); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.scen button:hover, .scen button.on { border-color: var(--teal); background: #e6f3f3; }
+/* heatmap */
+.heat td.g { text-align: center; }
+.check { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.check li { display: flex; gap: 10px; font-size: 14px; }
+.check li::before { content: ""; flex: none; width: 16px; height: 16px; margin-top: 3px; border-radius: 4px; background: var(--teal); -webkit-mask: radial-gradient(circle, #000 0, #000 100%); }
+footer { border-top: 1px solid var(--line); background: var(--panel); }
+footer .wrap { padding-block: 18px 22px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+a { color: var(--teal); }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { section.page { animation: fade .25s ease-out; } @keyframes fade { from { opacity: .4; } to { opacity: 1; } } }
+
+.sev{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.sev.Critical{background:var(--bad);color:#fff}.sev.Serious{background:var(--bad-soft);color:var(--bad)}
+.sev.Moderate{background:var(--warn-soft);color:var(--warn)}.sev.Minor{background:#eef0f2;color:var(--muted)}
+.st{font-size:12px;font-weight:600}.st.Fixed{color:var(--ok)}.st.Open{color:var(--bad)}.st.Verify{color:var(--warn)}.st.Progress{color:var(--navy-2)}
+.bar{height:10px;border-radius:6px;background:#e7ecf0;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ba pre{white-space:pre-wrap;font-size:12.5px;background:#f6f8fa;border:1px solid var(--line);border-radius:8px;padding:10px;margin:0}
+.ba .before{border-left:4px solid var(--bad)}.ba .after{border-left:4px solid var(--ok)}
+.site{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.site header{background:#123b5e;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.site header a{color:#fff}.site .skip{position:absolute;left:-999px}.site .skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:6px}
+.site nav a{color:#fff;margin-right:14px;font-size:14px;text-decoration:underline}
+.site .hero{padding:18px;background:#eaf3f6}.site .body{padding:18px;display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.lang button{font:inherit;font-size:12px;border:1px solid #fff;background:transparent;color:#fff;border-radius:6px;padding:3px 8px;margin-left:4px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:#123b5e}
+.callout{border:2px solid var(--teal);border-radius:8px;padding:12px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.flow span{background:var(--gold-soft);border:1px solid #e3d3ad;border-radius:8px;padding:6px 10px;font-size:13px}
+.flow b{color:var(--gold)}
+select{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px}
+@media(max-width:700px){.ba,.site .body{grid-template-columns:1fr}}
+</style></head><body>
+<header class="band"><div class="wrap"><div class="brand"><img class="mark" src="data:image/png;base64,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" alt="Agentic Rx logo"><div><div class="brand-name">AGENTIC RX LLC</div><div class="brand-tag">Accessible digital services</div></div></div>
+<div class="prep">Prepared for <b>Hawaii Public Housing Authority</b><br>Website ADA Accessibility (solicitation no. to confirm)</div></div></header>
+<nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
+<button role="tab" data-t="ov" aria-selected="true">Overview</button><button role="tab" data-t="au" aria-selected="false">Accessibility audit</button>
+<button role="tab" data-t="tr" aria-selected="false">Remediation tracker</button><button role="tab" data-t="pv" aria-selected="false">Accessible page preview</button>
+<button role="tab" data-t="mo" aria-selected="false">Monitoring</button><button role="tab" data-t="dg" aria-selected="false">Data &amp; governance</button>
+<button role="tab" data-t="rm" aria-selected="false">Delivery roadmap</button></div></nav>
+<main class="wrap">
+<section class="page" id="ov"><p class='banner'><b>Illustrative sample data.</b> Concept prepared by Agentic Rx LLC for discussion. Page names, findings, counts and content are invented and are not an audit of HPHA's real website.</p>
+<div><div class="eyebrow">Overview</div><h1>One place to find, fix and keep fixing accessibility barriers on hpha.hawaii.gov</h1>
+<p class="lead">Applicants, tenants and landlords use HPHA's site to apply for housing, check waitlists and download forms. This concept shows how we would audit the site against WCAG 2.1 AA, fix what blocks people first, remediate the PDF library and keep the site compliant after launch.</p></div>
+<div class="tiles"><div class="tile"><span class="lbl">Pages audited</span><span class="num">312</span><span class="sub">plus 1,140 documents</span></div>
+<div class="tile"><span class="lbl">Issues found</span><span class="num bad">121</span><span class="sub">on 8 priority page groups</span></div>
+<div class="tile"><span class="lbl">Critical / serious open</span><span class="num bad">4</span><span class="sub">target: 0 by week 8</span></div>
+<div class="tile"><span class="lbl">Pages passing automated checks</span><span class="num good">96%</span><span class="sub">from 61% at baseline</span></div></div>
+<div class="card"><h2>How the work flows</h2><p class="note">Every issue moves through the same five steps, with the evidence kept for HPHA's records.</p>
+<div class="flow"><span>Scan + manual test</span><b>&rarr;</b><span>Prioritise by user impact</span><b>&rarr;</b><span>Fix in CMS / document</span><b>&rarr;</b><span>Verify with screen reader</span><b>&rarr;</b><span>Report + monitor</span></div></div>
+</section>
+<section class="page" id="au" hidden><p class='banner'><b>Illustrative sample data.</b> Concept prepared by Agentic Rx LLC for discussion. Page names, findings, counts and content are invented and are not an audit of HPHA's real website.</p>
+<div><div class="eyebrow">Accessibility audit</div><h1>Baseline audit by page group</h1><p class="lead">Automated scans (axe, WAVE) plus manual keyboard, zoom and screen-reader testing (NVDA, JAWS, VoiceOver). Severity reflects how badly a barrier stops someone completing a task.</p></div>
+<div class="card"><h2>Issues by page group and severity</h2><div class="tw"><table><thead><tr><th>Page group</th><th>Path</th><th class=r>Total</th><th class=r>Critical</th><th class=r>Serious</th><th class=r>Moderate</th><th class=r>Minor</th></tr></thead><tbody><tr><td>Home</td><td class=nw>/</td><td class=r>14</td><td class=r>1</td><td class=r>4</td><td class=r>6</td><td class=r>3</td></tr><tr><td>Apply for Public Housing</td><td class=nw>/apply</td><td class=r>11</td><td class=r>2</td><td class=r>5</td><td class=r>3</td><td class=r>1</td></tr><tr><td>Section 8 / Housing Choice Voucher</td><td class=nw>/section8</td><td class=r>9</td><td class=r>1</td><td class=r>3</td><td class=r>4</td><td class=r>1</td></tr><tr><td>Waitlist status</td><td class=nw>/waitlist</td><td class=r>8</td><td class=r>2</td><td class=r>3</td><td class=r>2</td><td class=r>1</td></tr><tr><td>Forms and documents (PDF library)</td><td class=nw>/forms</td><td class=r>46</td><td class=r>9</td><td class=r>18</td><td class=r>15</td><td class=r>4</td></tr><tr><td>Board meetings and minutes</td><td class=nw>/board</td><td class=r>21</td><td class=r>3</td><td class=r>8</td><td class=r>7</td><td class=r>3</td></tr><tr><td>Procurement and contracts</td><td class=nw>/procurement</td><td class=r>7</td><td class=r>0</td><td class=r>2</td><td class=r>4</td><td class=r>1</td></tr><tr><td>Contact and reasonable accommodation</td><td class=nw>/contact</td><td class=r>5</td><td class=r>1</td><td class=r>2</td><td class=r>1</td><td class=r>1</td></tr></tbody>
+<tfoot><tr><td>All</td><td></td><td class=r>121</td><td class=r>19</td><td class=r>45</td><td class=r>42</td><td class=r>15</td></tr></tfoot></table></div></div>
+<div class="grid2"><div class="card"><h2>Most common failures</h2><table><tbody><tr><td>1.1.1 Missing or poor alt text</td><td class=r>31</td></tr><tr><td>PDF untagged / no reading order</td><td class=r>27</td></tr><tr><td>1.4.3 Colour contrast</td><td class=r>18</td></tr><tr><td>1.3.1 Tables and headings</td><td class=r>16</td></tr><tr><td>3.3.2 Form labels</td><td class=r>11</td></tr></tbody></table></div>
+<div class="card"><h2>Document library</h2><p class="note">Each file gets one decision.</p><table><tbody><tr><td>Archive (outdated, not needed)</td><td class=r>410</td></tr><tr><td>Convert to accessible HTML page</td><td class=r>95</td></tr><tr><td>Remediate to PDF/UA</td><td class=r>590</td></tr><tr><td>Already conformant</td><td class=r>45</td></tr></tbody></table></div></div>
+</section>
+<section class="page" id="tr" hidden><p class='banner'><b>Illustrative sample data.</b> Concept prepared by Agentic Rx LLC for discussion. Page names, findings, counts and content are invented and are not an audit of HPHA's real website.</p>
+<div><div class="eyebrow">Remediation tracker</div><h1>Every issue, its owner and its status</h1></div>
+<div class="card"><h2>Findings log</h2><p class="note">Filter by status. Criteria refer to WCAG 2.1 success criteria or PDF/UA.</p>
+<label>Status <select id="flt"><option value="">All</option><option value="Open">Open</option><option value="Progress">In progress</option><option value="Verify">Ready to verify</option><option value="Fixed">Fixed</option></select></label>
+<div class="tw"><table><thead><tr><th>ID</th><th>Severity</th><th>Criterion</th><th>Page</th><th>Finding</th><th>Status</th></tr></thead><tbody id="fbody"><tr data-st='Open'><td class=nw>F-001</td><td><span class='sev Critical'>Critical</span></td><td>1.1.1 Non-text content</td><td class=nw>/apply</td><td>Apply-online button is an image with no alt text</td><td><span class='st Open'>Open</span></td></tr><tr data-st='Progress'><td class=nw>F-002</td><td><span class='sev Critical'>Critical</span></td><td>2.1.1 Keyboard</td><td class=nw>/waitlist</td><td>Waitlist lookup form cannot be submitted with keyboard only</td><td><span class='st Progress'>In progress</span></td></tr><tr data-st='Fixed'><td class=nw>F-003</td><td><span class='sev Serious'>Serious</span></td><td>1.4.3 Contrast (minimum)</td><td class=nw>/</td><td>Grey footer text 2.9:1 against white</td><td><span class='st Fixed'>Fixed</span></td></tr><tr data-st='Progress'><td class=nw>F-004</td><td><span class='sev Serious'>Serious</span></td><td>PDF/UA - tags</td><td class=nw>/forms</td><td>Application packet PDF is untagged (scanned image)</td><td><span class='st Progress'>In progress</span></td></tr><tr data-st='Verify'><td class=nw>F-005</td><td><span class='sev Serious'>Serious</span></td><td>1.3.1 Info and relationships</td><td class=nw>/board</td><td>Meeting table has no header cells</td><td><span class='st Verify'>Ready to verify</span></td></tr><tr data-st='Open'><td class=nw>F-006</td><td><span class='sev Serious'>Serious</span></td><td>3.3.2 Labels or instructions</td><td class=nw>/contact</td><td>Accommodation request form fields lack labels</td><td><span class='st Open'>Open</span></td></tr><tr data-st='Fixed'><td class=nw>F-007</td><td><span class='sev Moderate'>Moderate</span></td><td>2.4.4 Link purpose</td><td class=nw>/section8</td><td>Six 'click here' links</td><td><span class='st Fixed'>Fixed</span></td></tr><tr data-st='Verify'><td class=nw>F-008</td><td><span class='sev Moderate'>Moderate</span></td><td>1.2.2 Captions</td><td class=nw>/</td><td>Welcome video has auto-captions only, not reviewed</td><td><span class='st Verify'>Ready to verify</span></td></tr><tr data-st='Open'><td class=nw>F-009</td><td><span class='sev Moderate'>Moderate</span></td><td>3.1.2 Language of parts</td><td class=nw>/</td><td>Translated notices not marked with lang attribute</td><td><span class='st Open'>Open</span></td></tr><tr data-st='Fixed'><td class=nw>F-010</td><td><span class='sev Minor'>Minor</span></td><td>2.4.2 Page titled</td><td class=nw>/procurement</td><td>Duplicate page titles across 4 pages</td><td><span class='st Fixed'>Fixed</span></td></tr></tbody></table></div></div>
+<div class="card"><h2>Before and after: F-001 apply-online button</h2><div class="ba"><pre class="before">&lt;a href="/apply"&gt;
+  &lt;img src="apply-btn.png"&gt;
+&lt;/a&gt;
+Screen reader: "link, apply-btn dot png"</pre><pre class="after">&lt;a href="/apply" class="btn"&gt;
+  Apply for public housing online
+&lt;/a&gt;
+Screen reader: "link, Apply for public housing online"</pre></div></div>
+</section>
+<section class="page" id="pv" hidden><p class='banner'><b>Illustrative sample data.</b> Concept prepared by Agentic Rx LLC for discussion. Page names, findings, counts and content are invented and are not an audit of HPHA's real website.</p>
+<div><div class="eyebrow">Accessible page preview</div><h1>What a remediated page looks like</h1><p class="lead">Sample page built to WCAG 2.1 AA: skip link, real headings, labelled form, sufficient contrast, plain language and a language switcher. Try it with the keyboard.</p></div>
+<div class="site"><a class="skip" href="#sitemain">Skip to main content</a><header><div><b>Hawaii Public Housing Authority</b> <span style="font-size:12px">(sample)</span></div>
+<div class="lang" role="group" aria-label="Language"><button aria-pressed="true" data-l="en">English</button><button aria-pressed="false" data-l="haw">&#699;Olelo Hawai&#699;i</button><button aria-pressed="false" data-l="ilo">Ilokano</button><button aria-pressed="false" data-l="chk">Chuukese</button></div>
+<nav aria-label="Main"><a href="#sitemain">Apply</a><a href="#sitemain">Section 8</a><a href="#sitemain">Waitlists</a><a href="#sitemain">Forms</a><a href="#sitemain">Contact</a></nav></header>
+<div class="hero"><h2 id="pvh" style="font-size:20px">Check your waitlist status</h2><p id="pvp" style="margin:4px 0 0">Enter your application number to see your place on the public housing waitlist.</p></div>
+<div class="body" id="sitemain"><form onsubmit="event.preventDefault();document.getElementById('res').textContent='Sample result: Application A-000123 is on the Oahu family waitlist. Position 1,204 of 6,850 (sample).'">
+<label for="app">Application number</label><br><input id="app" name="app" required aria-describedby="apph" style="font:inherit;padding:6px;margin:4px 0;border:1px solid #6b7a88;border-radius:6px"><br><small id="apph">Found on your confirmation letter, for example A-000123.</small><br><br>
+<button style="font:inherit;background:#123b5e;color:#fff;border:0;border-radius:6px;padding:8px 14px">Check status</button><p id="res" role="status" aria-live="polite"></p></form>
+<aside class="callout"><h3>Need help?</h3><p style="margin:0;font-size:14px">Request a reasonable accommodation or an interpreter at no cost. Call (808) 000-0000 (sample) or use the accessible request form.</p></aside></div></div>
+<p class="note" style="font-size:13px">Language buttons show placeholder text only; translations would be done by qualified translators, not machine output.</p>
+</section>
+<section class="page" id="mo" hidden><p class='banner'><b>Illustrative sample data.</b> Concept prepared by Agentic Rx LLC for discussion. Page names, findings, counts and content are invented and are not an audit of HPHA's real website.</p>
+<div><div class="eyebrow">Monitoring</div><h1>Staying compliant after the fix</h1></div>
+<div class="card chart"><h2>Pages passing automated WCAG 2.1 AA checks</h2><p class="note">Weekly scan across all public pages.</p><svg viewBox='0 0 620 200' role='img' aria-label='Pages passing automated WCAG 2.1 AA checks by week, rising from 61% to 96%'><line x1='40' x2='600' y1='170' y2='170' stroke='#d8e0e6'/><text x='34' y='174' text-anchor='end'>50%</text><line x1='40' x2='600' y1='95' y2='95' stroke='#d8e0e6'/><text x='34' y='99' text-anchor='end'>75%</text><line x1='40' x2='600' y1='20' y2='20' stroke='#d8e0e6'/><text x='34' y='24' text-anchor='end'>100%</text><polyline points='40,137 102,128 164,110 227,92 289,77 351,65 413,53 476,44 538,38 600,32' fill='none' stroke='#0e7c80' stroke-width='2.5'/><circle cx='40' cy='137' r='3.5' fill='#0e7c80'><title>Wk 1: 61%</title></circle><circle cx='102' cy='128' r='3.5' fill='#0e7c80'><title>Wk 2: 64%</title></circle><circle cx='164' cy='110' r='3.5' fill='#0e7c80'><title>Wk 3: 70%</title></circle><circle cx='227' cy='92' r='3.5' fill='#0e7c80'><title>Wk 4: 76%</title></circle><circle cx='289' cy='77' r='3.5' fill='#0e7c80'><title>Wk 5: 81%</title></circle><circle cx='351' cy='65' r='3.5' fill='#0e7c80'><title>Wk 6: 85%</title></circle><circle cx='413' cy='53' r='3.5' fill='#0e7c80'><title>Wk 7: 89%</title></circle><circle cx='476' cy='44' r='3.5' fill='#0e7c80'><title>Wk 8: 92%</title></circle><circle cx='538' cy='38' r='3.5' fill='#0e7c80'><title>Wk 9: 94%</title></circle><circle cx='600' cy='32' r='3.5' fill='#0e7c80'><title>Wk 10: 96%</title></circle><text x='40' y='190' text-anchor='middle'>Wk 1</text><text x='102' y='190' text-anchor='middle'>Wk 2</text><text x='164' y='190' text-anchor='middle'>Wk 3</text><text x='227' y='190' text-anchor='middle'>Wk 4</text><text x='289' y='190' text-anchor='middle'>Wk 5</text><text x='351' y='190' text-anchor='middle'>Wk 6</text><text x='413' y='190' text-anchor='middle'>Wk 7</text><text x='476' y='190' text-anchor='middle'>Wk 8</text><text x='538' y='190' text-anchor='middle'>Wk 9</text><text x='600' y='190' text-anchor='middle'>Wk 10</text></svg></div>
+<div class="grid2"><div class="card"><h2>Monthly report contents</h2><ul><li>New issues found by scan, by page owner</li><li>Documents uploaded without passing checks</li><li>Accessibility feedback received and response times</li><li>Status of open items against target dates</li></ul></div>
+<div class="card"><h2>Publishing guardrail</h2><p class="note">New PDFs are checked on upload; untagged files are held for the editor to fix before they go live.</p><div class="bar" aria-label="92% of uploads passing first time"><i style="width:92%"></i></div><p style="font-size:13px">92% of sample uploads passed first time this month.</p></div></div>
+</section>
+<section class="page" id="dg" hidden><p class='banner'><b>Illustrative sample data.</b> Concept prepared by Agentic Rx LLC for discussion. Page names, findings, counts and content are invented and are not an audit of HPHA's real website.</p>
+<div><div class="eyebrow">Data &amp; governance</div><h1>What we touch, and how it is protected</h1></div>
+<div class="grid2"><div class="card"><h2>Data handled</h2><ul><li>Public web pages and published documents only</li><li>No applicant or tenant personal data needed for the audit</li><li>Test accounts on forms; no real submissions</li><li>CMS access by named, least-privilege accounts with MFA</li></ul></div>
+<div class="card"><h2>Standards and evidence</h2><ul><li>WCAG 2.1 Level AA (ADA Title II web rule)</li><li>Section 508 where federal (HUD) funding applies</li><li>PDF/UA (ISO 14289) for documents</li><li>Accessibility Conformance Report (VPAT 2.5 format) and public accessibility statement</li></ul></div></div>
+</section>
+<section class="page" id="rm" hidden><p class='banner'><b>Illustrative sample data.</b> Concept prepared by Agentic Rx LLC for discussion. Page names, findings, counts and content are invented and are not an audit of HPHA's real website.</p>
+<div><div class="eyebrow">Delivery roadmap</div><h1>Fourteen weeks from kick-off to monitored compliance</h1></div>
+<div class="card"><div class="tw"><table><thead><tr><th>Phase</th><th>When</th><th>What HPHA gets</th></tr></thead><tbody><tr><td><b>1. Discovery and baseline audit</b></td><td class=nw>Weeks 1-3</td><td>Inventory of pages and documents; automated + manual WCAG 2.1 AA audit; priority list agreed with HPHA</td></tr><tr><td><b>2. Priority remediation</b></td><td class=nw>Weeks 3-8</td><td>Fix critical/serious issues on high-traffic and transactional pages (apply, waitlist, Section 8, contact)</td></tr><tr><td><b>3. Document remediation</b></td><td class=nw>Weeks 4-12</td><td>Archive, convert to HTML or remediate PDFs to PDF/UA; forms first</td></tr><tr><td><b>4. Verification and ACR</b></td><td class=nw>Weeks 10-13</td><td>Screen-reader and keyboard testing; Accessibility Conformance Report; accessibility statement and feedback route</td></tr><tr><td><b>5. Training and monitoring</b></td><td class=nw>Weeks 12-14, then ongoing</td><td>Editor training; monthly scans; quarterly report; support desk</td></tr></tbody></table></div></div>
+<p class="note" style="font-size:13px">Agentic Rx LLC &middot; info@agentic-rx.com &middot; agentic-rx.com</p>
+</section></main>
+<script>
+document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('nav.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('section.page').forEach(s=>s.hidden=s.id!==b.dataset.t);history.replaceState(null,'','#'+b.dataset.t);}));
+const h=location.hash.slice(1);if(h){const b=document.querySelector('nav.tabs button[data-t="'+h+'"]');if(b)b.click();}
+document.getElementById('flt').addEventListener('change',e=>{const v=e.target.value;document.querySelectorAll('#fbody tr').forEach(r=>r.hidden=v&&r.dataset.st!==v);});
+const T={en:['Check your waitlist status','Enter your application number to see your place on the public housing waitlist.'],haw:['[Hawaiian translation placeholder]','[Hawaiian translation placeholder]'],ilo:['[Ilokano translation placeholder]','[Ilokano translation placeholder]'],chk:['[Chuukese translation placeholder]','[Chuukese translation placeholder]']};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.lang button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('pvh').textContent=T[b.dataset.l][0];document.getElementById('pvp').textContent=T[b.dataset.l][1];document.querySelector('.site').lang=b.dataset.l==='en'?'en':b.dataset.l;}));
+</script></body></html>
