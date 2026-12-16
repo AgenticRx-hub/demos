@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNHCR digital delivery demo</title>
+<meta name="description" content="Agentic Rx LLC concept demonstration for UNHCR_RFP_3565. Illustrative sample data.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: navy letterhead with gold rule, sticky section tabs, one centred column of panels. Single light theme by design for print and screenshot fidelity. */
+:root {
+  --navy: #0d2a46; --navy-2: #173c60; --teal: #0e7c80; --gold: #b8954f; --gold-soft: #f4ecdb;
+  --ground: #f3f6f8; --panel: #ffffff; --line: #d8e0e6; --ink: #13212e; --muted: #5b6b79;
+  --bad: #b3342b; --bad-soft: #f6dedb; --ok: #1d7a46; --ok-soft: #dcf0e3; --warn: #9a6a00; --warn-soft: #f8ecd2;
+  --c1: #0e7c80; --c2: #d08a1e; --c3: #5a6fb3; --c4: #9aa7b3; --c5: #7a4f8f;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1140px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--navy); color: #fff; border-bottom: 5px solid var(--gold); }
+.band .wrap { padding-block: 22px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.mark { width: 60px; height: 60px; border-radius: 12px; background: #fff; padding: 5px; object-fit: contain; }
+.brand-name { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: .14em; }
+.brand-tag { font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-top: 2px; }
+.prep { margin-left: auto; font-size: 13px; color: #c9d6e2; text-align: right; }
+.prep b { color: #fff; font-weight: 600; letter-spacing: .04em; }
+nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.tabs .wrap { display: flex; gap: 4px; overflow-x: auto; padding-block: 0; }
+nav.tabs button { font: inherit; font-size: 14px; font-weight: 500; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 14px 14px 11px; cursor: pointer; white-space: nowrap; }
+nav.tabs button[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--gold); }
+nav.tabs button:hover { color: var(--navy); }
+main.wrap { padding-block: 28px 44px; }
+section.page { display: flex; flex-direction: column; gap: 20px; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; margin: 0; color: var(--navy); text-wrap: balance; }
+h2 { margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); }
+h3 { margin: 0 0 4px; font-size: 15px; color: var(--navy); }
+.lead { margin: 6px 0 0; max-width: 72ch; font-size: 16px; }
+.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.banner { border: 1px solid #e7cf9c; background: #fdf6e6; border-radius: 8px; padding: 10px 14px; font-size: 13px; color: #5c4a1c; margin: 0; }
+.banner b { color: var(--warn); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+.tile, .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.tile { padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; }
+.tile .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.tile .num { font-family: var(--serif); font-size: 29px; font-variant-numeric: tabular-nums; color: var(--navy); }
+.tile .num.bad { color: var(--bad); } .tile .num.good { color: var(--ok); }
+.tile .sub { font-size: 13px; color: var(--muted); }
+.card { padding: 20px 22px; }
+.card .note { margin: 4px 0 14px; font-size: 13px; color: var(--muted); max-width: 78ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 14px; }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding: 8px 10px; border-bottom: 2px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.nw { white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tfoot td { font-weight: 600; border-top: 2px solid var(--line); }
+.r { text-align: right; }
+.neg { color: var(--bad); font-weight: 600; } .pos { color: var(--ok); font-weight: 600; }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.pill.High, .pill.A { background: var(--ok-soft); color: var(--ok); } .pill.Medium, .pill.B { background: var(--warn-soft); color: var(--warn); } .pill.Low, .pill.C { background: var(--bad-soft); color: var(--bad); } .pill.D { background: var(--bad); color: #fff; }
+.pill.api { background: #e3edf7; color: var(--navy-2); } .pill.noapi { background: #eef0f2; color: var(--muted); }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+.chart .lab { fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(13,42,70,.14); border-radius: 8px; padding: 6px 10px; font-size: 12px; white-space: nowrap; z-index: 3; }
+.tip .t { color: var(--muted); }
+/* workflow */
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 12px; counter-reset: step; }
+.step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 16px 18px; border-top: 4px solid var(--teal); }
+.step .n { font-family: var(--serif); font-size: 26px; color: var(--gold); line-height: 1; }
+.step h3 { margin-top: 6px; }
+.step p { margin: 4px 0 8px; font-size: 14px; }
+.step dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 12.5px; }
+.step dt { color: var(--muted); } .step dd { margin: 0; }
+.gate { border-top-color: var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--panel) 60%); }
+/* simulator */
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px 24px; margin-bottom: 16px; }
+.ctl label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: var(--navy); }
+.ctl label output { font-variant-numeric: tabular-nums; color: var(--teal); }
+.ctl input[type=range] { width: 100%; accent-color: var(--teal); }
+.ctl small { color: var(--muted); font-size: 12px; }
+.scen { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.scen button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--navy); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.scen button:hover, .scen button.on { border-color: var(--teal); background: #e6f3f3; }
+/* heatmap */
+.heat td.g { text-align: center; }
+.check { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.check li { display: flex; gap: 10px; font-size: 14px; }
+.check li::before { content: ""; flex: none; width: 16px; height: 16px; margin-top: 3px; border-radius: 4px; background: var(--teal); -webkit-mask: radial-gradient(circle, #000 0, #000 100%); }
+footer { border-top: 1px solid var(--line); background: var(--panel); }
+footer .wrap { padding-block: 18px 22px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+a { color: var(--teal); }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { section.page { animation: fade .25s ease-out; } @keyframes fade { from { opacity: .4; } to { opacity: 1; } } }
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark" style="display:flex;align-items:center;justify-content:center;font:700 22px Georgia,serif;color:#0d2a46">AR<span style="font-size:12px;color:#b8954f;margin-top:10px">x</span></div>
+      <div><div class="brand-name">AGENTIC RX LLC</div><div class="brand-tag">Digital product development · Integration · Data</div></div>
+    </div>
+    <div class="prep"><b>Prepared for UNHCR - RFP Ref UNHCR_RFP_3565</b><br>Digital Product Development and Technology Services (Frame Agreement)<br>Concept demonstration · December 2026</div>
+  </div>
+</header>
+<nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
+  <button role="tab" data-t="overview">Overview</button>
+  <button role="tab" data-t="drupal">Lot 1 · Drupal delivery</button>
+  <button role="tab" data-t="integration">Lot 4 · Integration monitor</button>
+  <button role="tab" data-t="utm">Lot 5 · UTM campaign tool</button>
+  <button role="tab" data-t="experiments">Lot 3 · Experiments</button>
+  <button role="tab" data-t="governance">Data &amp; governance</button>
+  <button role="tab" data-t="roadmap">Delivery roadmap</button>
+</div></nav>
+<main class="wrap">
+
+<section class="page" id="overview">
+  <p class="banner"><b>Illustrative sample data.</b> Every figure, ticket, campaign and system name on this page is invented to show how the service would work. Nothing here is UNHCR data.</p>
+  <div><div class="eyebrow">Overview</div><h1>One senior team, one backlog, measurable releases</h1>
+  <p class="lead">How Agentic Rx would run call-off work under the frame agreement: Drupal continuous delivery and support (Lot 1), cloud and API integration (Lot 4), a governed UTM campaign tool (Lot 5) and, optionally, conversion experiments (Lot 3). Each tab is a working screen with sample data.</p></div>
+  <div class="tiles">
+    <div class="tile"><span class="lbl">Open call-off orders</span><span class="num">6</span><span class="sub">3 Lot 1 · 2 Lot 4 · 1 Lot 5</span></div>
+    <div class="tile"><span class="lbl">Sprint 14 completion</span><span class="num good">92%</span><span class="sub">23 of 25 story points accepted</span></div>
+    <div class="tile"><span class="lbl">P1/P2 SLA met (90 days)</span><span class="num good">100%</span><span class="sub">2 P1, 9 P2 incidents</span></div>
+    <div class="tile"><span class="lbl">WCAG 2.1 AA issues open</span><span class="num bad">7</span><span class="sub">down from 41 at baseline audit</span></div>
+  </div>
+  <div class="card"><h2>How a call-off order flows</h2><p class="note">Every request follows the same path, so UNHCR always knows the scope, hours and acceptance criteria before work starts.</p>
+  <div class="flow">
+    <div class="step"><div class="n">1</div><h3>Request</h3><p>Product owner raises a need through the shared backlog.</p><dl><dt>Owner</dt><dd>UNHCR</dd></dl></div>
+    <div class="step"><div class="n">2</div><h3>Scope &amp; estimate</h3><p>Statement of work with hours by role, timeline and acceptance criteria.</p><dl><dt>Target</dt><dd>5 working days</dd></dl></div>
+    <div class="step gate"><div class="n">3</div><h3>Approval gate</h3><p>UNHCR issues the call-off order; nothing is billed before it.</p><dl><dt>Owner</dt><dd>UNHCR</dd></dl></div>
+    <div class="step"><div class="n">4</div><h3>Sprint delivery</h3><p>Two-week sprints, peer review, automated tests, accessibility checks.</p><dl><dt>Owner</dt><dd>Agentic Rx</dd></dl></div>
+    <div class="step gate"><div class="n">5</div><h3>Acceptance</h3><p>Sprint review and UAT against the agreed criteria; release notes issued.</p><dl><dt>Owner</dt><dd>Joint</dd></dl></div>
+  </div></div>
+</section>
+
+<section class="page" id="drupal" hidden>
+  <p class="banner"><b>Illustrative sample data.</b> Tickets, releases and metrics are invented.</p>
+  <div><div class="eyebrow">Lot 1 · Drupal development and support</div><h1>Product backlog and release board</h1>
+  <p class="lead">A shared backlog with clear status, a release train every two weeks and a support desk with severity-based response targets.</p></div>
+  <div class="card"><h2>Sprint 14 board</h2><p class="note">Filter by type to see development stories, support tickets or security patches.</p>
+    <div class="scen" id="ftype"><button class="on" data-f="all">All</button><button data-f="Story">Stories</button><button data-f="Support">Support</button><button data-f="Security">Security</button></div>
+    <div class="tw"><table><thead><tr><th>ID</th><th>Item</th><th>Type</th><th>Priority</th><th>Status</th><th class="r">Points / SLA</th></tr></thead><tbody id="board"></tbody></table></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h2>Release history</h2><p class="note">Every release has notes, a rollback plan and passing tests.</p>
+      <div class="tw"><table><thead><tr><th>Release</th><th>Date</th><th>Contents</th><th class="r">Tests</th></tr></thead><tbody>
+      <tr><td>R-2026.24</td><td class="nw">2026-12-09</td><td>Donation landing component, Arabic RTL fixes</td><td class="r pos">412/412</td></tr>
+      <tr><td>R-2026.23</td><td class="nw">2026-11-25</td><td>Drupal core security update, image CDN rules</td><td class="r pos">408/408</td></tr>
+      <tr><td>R-2026.22</td><td class="nw">2026-11-11</td><td>News listing performance, editorial workflow step</td><td class="r pos">401/401</td></tr>
+      </tbody></table></div></div>
+    <div class="card"><h2>Core Web Vitals (sample pages)</h2><p class="note">Largest Contentful Paint, seconds; target under 2.5 s.</p>
+      <div class="chart" id="lcp"></div></div>
+  </div>
+  <div class="card"><h2>Support service levels</h2><div class="tw"><table><thead><tr><th>Severity</th><th>Example</th><th>Response</th><th>Workaround / fix</th></tr></thead><tbody>
+    <tr><td><span class="pill D">P1</span></td><td>Main site down or donation flow broken</td><td>1 hour, 24/7</td><td>4 hours</td></tr>
+    <tr><td><span class="pill C">P2</span></td><td>Key feature degraded for many users</td><td>4 hours</td><td>1 working day</td></tr>
+    <tr><td><span class="pill B">P3</span></td><td>Minor defect, workaround exists</td><td>Next working day</td><td>Next release</td></tr>
+  </tbody></table></div><p class="note">Targets shown are our proposed defaults; final values follow the RFP service levels.</p></div>
+</section>
+
+<section class="page" id="integration" hidden>
+  <p class="banner"><b>Illustrative sample data.</b> Systems, volumes and errors are invented.</p>
+  <div><div class="eyebrow">Lot 4 · Cloud, API and system integration</div><h1>Integration health monitor</h1>
+  <p class="lead">Every integration is logged, retry-safe and monitored. Staff see at a glance what moved, what failed and what was retried.</p></div>
+  <div class="tiles">
+    <div class="tile"><span class="lbl">Messages (24 h)</span><span class="num">48,210</span><span class="sub">across 5 integrations</span></div>
+    <div class="tile"><span class="lbl">Success rate</span><span class="num good">99.94%</span><span class="sub">29 retried, 0 lost</span></div>
+    <div class="tile"><span class="lbl">API p95 latency</span><span class="num">212 ms</span><span class="sub">gateway, all routes</span></div>
+  </div>
+  <div class="card"><h2>Integrations</h2><div class="tw"><table><thead><tr><th>Integration</th><th>Pattern</th><th>Last run</th><th class="r">24 h volume</th><th class="r">Errors</th><th>Status</th></tr></thead><tbody>
+    <tr><td>Website forms → CRM (sample)</td><td>Event queue</td><td>2 min ago</td><td class="r">6,420</td><td class="r">0</td><td><span class="pill High">Healthy</span></td></tr>
+    <tr><td>Donations → finance export</td><td>Scheduled ETL</td><td>01:00 UTC</td><td class="r">3,115</td><td class="r">0</td><td><span class="pill High">Healthy</span></td></tr>
+    <tr><td>Campaign links → analytics</td><td>REST API</td><td>5 min ago</td><td class="r">37,900</td><td class="r">29 (retried)</td><td><span class="pill Medium">Watch</span></td></tr>
+    <tr><td>Staff SSO (OIDC)</td><td>Identity</td><td>live</td><td class="r">640</td><td class="r">0</td><td><span class="pill High">Healthy</span></td></tr>
+    <tr><td>Content API for partner apps</td><td>Read API</td><td>live</td><td class="r">135</td><td class="r">0</td><td><span class="pill High">Healthy</span></td></tr>
+  </tbody></table></div></div>
+</section>
+
+<section class="page" id="utm" hidden>
+  <p class="banner"><b>Illustrative sample data.</b> Campaigns, offices and links are invented. Try the builder: it validates as you type.</p>
+  <div><div class="eyebrow">Lot 5 · UTM campaign tool</div><h1>Build a correctly tagged campaign link</h1>
+  <p class="lead">Controlled vocabularies keep every country office and team tagging the same way, so campaign reports add up.</p></div>
+  <div class="grid2">
+  <div class="card"><h2>Link builder</h2>
+    <div class="controls" style="grid-template-columns:1fr">
+      <div class="ctl"><label for="u-url">Destination URL</label><input id="u-url" style="width:100%;padding:8px" value="https://www.example.org/emergency-appeal"></div>
+      <div class="ctl"><label for="u-src">Source</label><select id="u-src" style="width:100%;padding:8px"><option>newsletter</option><option>facebook</option><option>instagram</option><option>linkedin</option><option>partner-site</option></select></div>
+      <div class="ctl"><label for="u-med">Medium</label><select id="u-med" style="width:100%;padding:8px"><option>email</option><option>social-organic</option><option>social-paid</option><option>referral</option><option>display</option></select></div>
+      <div class="ctl"><label for="u-off">Office / team</label><select id="u-off" style="width:100%;padding:8px"><option>hq-comms</option><option>office-a</option><option>office-b</option><option>private-sector</option></select></div>
+      <div class="ctl"><label for="u-camp">Campaign name <small>(lowercase, hyphens, yyyy-mm prefix)</small></label><input id="u-camp" style="width:100%;padding:8px" value="2026-12-winter-appeal"></div>
+    </div>
+    <p id="u-msg" class="note"></p>
+    <div style="background:#f3f6f8;border:1px solid var(--line);border-radius:8px;padding:10px;font-family:monospace;font-size:12.5px;word-break:break-all" id="u-out"></div>
+    <div class="scen" style="margin-top:12px"><button id="u-add">Save to registry</button></div>
+  </div>
+  <div class="card"><h2>Campaign registry</h2><p class="note">Searchable history with owner and date; exports to CSV and analytics.</p>
+    <div class="tw"><table><thead><tr><th>Campaign</th><th>Source / medium</th><th>Office</th><th class="r">Clicks</th></tr></thead><tbody id="reg"></tbody></table></div></div>
+  </div>
+</section>
+
+<section class="page" id="experiments" hidden>
+  <p class="banner"><b>Illustrative sample data.</b> Experiments and results are invented.</p>
+  <div><div class="eyebrow">Lot 3 · Conversion optimisation (optional)</div><h1>Experiment dashboard</h1>
+  <p class="lead">A prioritised experiment backlog, pre-registered hypotheses and results called only when they reach significance.</p></div>
+  <div class="card"><h2>Running and completed tests</h2><div class="tw"><table><thead><tr><th>Test</th><th>Hypothesis</th><th class="r">Visitors</th><th class="r">Control</th><th class="r">Variant</th><th>Result</th></tr></thead><tbody>
+    <tr><td>EXP-07</td><td>Shorter donation form raises completion</td><td class="r">18,400</td><td class="r">3.1%</td><td class="r">3.6%</td><td><span class="pill High">Win · 97% conf.</span></td></tr>
+    <tr><td>EXP-08</td><td>Monthly-giving default increases recurring gifts</td><td class="r">9,950</td><td class="r">22%</td><td class="r">24%</td><td><span class="pill Medium">Running</span></td></tr>
+    <tr><td>EXP-06</td><td>Hero image vs. video on appeal page</td><td class="r">21,300</td><td class="r">2.8%</td><td class="r">2.7%</td><td><span class="pill C">No difference</span></td></tr>
+  </tbody></table></div><p class="note">Tests use privacy-compliant analytics; no personal data is used to target variants.</p></div>
+  <div class="card"><h2>Conversion by step (sample funnel)</h2><div class="chart" id="funnel"></div></div>
+</section>
+
+<section class="page" id="governance" hidden>
+  <p class="banner"><b>Illustrative sample data.</b> Controls are our proposed defaults, to be aligned with UNHCR policy.</p>
+  <div><div class="eyebrow">Data &amp; governance</div><h1>Data protection and security by design</h1>
+  <p class="lead">UNHCR handles data about some of the world's most vulnerable people. Every feature is built on least privilege, data minimisation and full audit trails.</p></div>
+  <div class="grid2">
+  <div class="card"><h2>Controls on every call-off</h2><ul class="check">
+    <li>Data-protection impact check for any feature touching personal data</li>
+    <li>Encryption in transit (TLS 1.2+) and at rest; secrets in a vault</li>
+    <li>SSO with MFA; role-based access; quarterly access review</li>
+    <li>OWASP Top 10 controls, dependency and container scanning in CI</li>
+    <li>No production personal data in test environments (anonymised only)</li>
+    <li>Security incidents reported to UNHCR within 24 hours</li>
+    <li>WCAG 2.1 AA, multilingual and right-to-left layouts by default</li>
+  </ul></div>
+  <div class="card"><h2>Who can do what</h2><div class="tw"><table><thead><tr><th>Role</th><th>Content</th><th>Code / deploy</th><th>Personal data</th></tr></thead><tbody>
+    <tr><td>UNHCR product owner</td><td>Approve</td><td>Approve releases</td><td>As UNHCR policy</td></tr>
+    <tr><td>Agentic Rx developer</td><td>Edit (staging)</td><td>Merge after review</td><td>None by default</td></tr>
+    <tr><td>Agentic Rx support lead</td><td>Edit</td><td>Hotfix with approval</td><td>Logged, need-to-know</td></tr>
+    <tr><td>Country-office editor</td><td>Edit own section</td><td>None</td><td>None</td></tr>
+  </tbody></table></div></div>
+  </div>
+</section>
+
+<section class="page" id="roadmap" hidden>
+  <p class="banner"><b>Illustrative sample data.</b> Dates are indicative and follow the first call-off order.</p>
+  <div><div class="eyebrow">Delivery roadmap</div><h1>From signature to steady state</h1></div>
+  <div class="flow">
+    <div class="step"><div class="n">W1</div><h3>Onboarding</h3><p>Contacts, security and data-protection briefing, access to repositories, SLAs and reporting agreed.</p></div>
+    <div class="step"><div class="n">W2</div><h3>Discovery &amp; baseline</h3><p>Platform, integration and campaign review; accessibility, performance and security baseline audit.</p></div>
+    <div class="step gate"><div class="n">W3-4</div><h3>First sprints</h3><p>Support desk live, monitoring in place, first call-off delivered and accepted.</p></div>
+    <div class="step"><div class="n">W5-10</div><h3>Lot 5 MVP</h3><p>UTM tool requirements, build, UAT, launch and training for office users (if called off).</p></div>
+    <div class="step gate"><div class="n">Ongoing</div><h3>Steady state</h3><p>Two-week sprints, monthly service reports, quarterly review with UNHCR.</p></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Agentic Rx LLC · info@agentic-rx.com · agentic-rx.com</span><span>Concept demonstration for UNHCR_RFP_3565 · Illustrative sample data only</span></div></footer>
+<script>
+const tabs=[...document.querySelectorAll('nav.tabs button')];
+function show(t){if(!document.getElementById(t))t='overview';document.querySelectorAll('section.page').forEach(s=>s.hidden=s.id!==t);tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));}
+tabs.forEach(b=>b.onclick=()=>{history.replaceState(null,'','#'+b.dataset.t);show(b.dataset.t)});
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1)||'overview');
+const items=[['UN-412','Reusable "appeal" hero component with RTL support','Story','High','Accepted','5'],['UN-415','Editorial approval step for country pages','Story','High','In review','8'],['UN-418','Image CDN and lazy-loading rules','Story','Medium','Accepted','3'],['SUP-221','Search results missing new stories','Support','P2','Resolved','3 h / 4 h'],['SUP-224','Broken link on partner page','Support','P3','Resolved','1 d'],['SEC-031','Drupal core security advisory applied','Security','High','Deployed','36 h / 48 h'],['UN-420','Form error messages read by screen readers','Story','High','In progress','5']];
+function board(f){document.getElementById('board').innerHTML=items.filter(i=>f==='all'||i[2]===f).map(i=>`<tr><td>${i[0]}</td><td>${i[1]}</td><td>${i[2]}</td><td><span class="pill ${i[3]==='High'||i[3]==='P2'?'A':'B'}">${i[3]}</span></td><td>${i[4]}</td><td class="r">${i[5]}</td></tr>`).join('');}
+board('all');document.querySelectorAll('#ftype button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ftype button').forEach(x=>x.classList.remove('on'));b.classList.add('on');board(b.dataset.f)});
+function bars(el,data,max,unit,target){const w=560,bh=30,h=data.length*(bh+10)+10;let s=`<svg viewBox="0 0 ${w} ${h}" role="img">`;data.forEach((d,i)=>{const y=10+i*(bh+10),bw=(w-200)*d[1]/max;s+=`<text x="0" y="${y+bh/2+4}" class="lab">${d[0]}</text><rect x="150" y="${y}" width="${bw}" height="${bh}" rx="4" fill="${target&&d[1]>target?'#b3342b':'#0e7c80'}"/><text x="${155+bw}" y="${y+bh/2+4}">${d[1]}${unit}</text>`});if(target){const x=150+(w-200)*target/max;s+=`<line x1="${x}" x2="${x}" y1="0" y2="${h}" stroke="#b8954f" stroke-dasharray="4"/>`}document.getElementById(el).innerHTML=s+'</svg>';}
+bars('lcp',[['Home',1.8],['Appeal page',2.1],['News listing',2.9],['Country page',1.6],['Donate',1.4]],3.5,' s',2.5);
+bars('funnel',[['Landing',100],['Form started',38],['Details done',24],['Payment',17],['Thank-you',15]],100,'%');
+const reg=[['2026-12-winter-appeal','newsletter / email','hq-comms',4210],['2026-11-giving-tuesday','facebook / social-paid','private-sector',8930],['2026-11-field-stories','linkedin / social-organic','office-a',1240]];
+function drawReg(){document.getElementById('reg').innerHTML=reg.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="r">${r[3].toLocaleString()}</td></tr>`).join('')}drawReg();
+const ids=['u-url','u-src','u-med','u-off','u-camp'];
+function build(){const v=Object.fromEntries(ids.map(i=>[i,document.getElementById(i).value.trim()]));const ok=/^\d{4}-\d{2}-[a-z0-9-]+$/.test(v['u-camp'])&&/^https:\/\//.test(v['u-url']);const m=document.getElementById('u-msg');m.textContent=ok?'Valid: naming convention and HTTPS destination confirmed.':'Check: campaign must look like 2026-12-name (lowercase, hyphens) and the URL must start with https://';m.style.color=ok?'#1d7a46':'#b3342b';document.getElementById('u-out').textContent=v['u-url']+'?utm_source='+v['u-src']+'&utm_medium='+v['u-med']+'&utm_campaign='+encodeURIComponent(v['u-camp'])+'&utm_content='+v['u-off'];return ok&&v}
+ids.forEach(i=>document.getElementById(i).addEventListener('input',build));build();
+document.getElementById('u-add').onclick=()=>{const v=build();if(v){reg.unshift([v['u-camp'],v['u-src']+' / '+v['u-med'],v['u-off'],0]);drawReg()}};
+</script>
+</body>
+</html>
