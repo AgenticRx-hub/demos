@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saint Lucia Sea Moss Traceability Demo</title>
+<meta name="description" content="Agentic Rx Inc. demonstration for the CRFM Sea Moss Traceability Demonstration System in Saint Lucia. Illustrative sample data.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0d2a46;--teal:#0e7c80;--gold:#b8954f;--goldsoft:#f4ecdb;--ground:#f3f6f8;--panel:#fff;--line:#d8e0e6;--ink:#13212e;--muted:#5b6b79;--bad:#b3342b;--badsoft:#f6dedb;--ok:#1d7a46;--oksoft:#dcf0e3;--warn:#9a6a00;--warnsoft:#f8ecd2;--serif:"Source Serif 4",Georgia,serif;--sans:"Public Sans","Segoe UI",Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font:15px/1.55 var(--sans)}
+header{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.hw{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.logo{display:flex;gap:12px;align-items:center}.badge{width:46px;height:46px;border-radius:8px;background:#fff;color:var(--navy);display:grid;place-items:center;font:700 19px Georgia,serif}.badge sub{color:var(--gold);font-size:10px}
+.nm{font:600 20px Georgia,serif;letter-spacing:3px}.tg{font-size:9px;letter-spacing:2px;color:#d8bf86}
+.rt{text-align:right;font-size:12px;line-height:1.5}.rt b{letter-spacing:.5px}
+nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nw{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw);display:flex;gap:4px;overflow-x:auto}
+nav a{padding:12px 12px;color:var(--muted);text-decoration:none;font-size:13.5px;white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current=page]{color:var(--navy);border-color:var(--gold);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:18px max(16px,4vw) 60px}
+.note{background:var(--goldsoft);border:1px solid #e3cf9f;border-radius:6px;padding:9px 13px;font-size:13px;margin-bottom:16px}
+.eyebrow{font-size:11px;letter-spacing:1.5px;color:var(--gold);font-weight:600;text-transform:uppercase}
+h1{font:600 28px/1.15 var(--serif);margin:4px 0 6px}h2{font:600 18px var(--serif);margin:0 0 8px}
+.lede{color:var(--muted);max-width:70ch;margin:0 0 16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:16px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}.tile .k{font-size:12px;color:var(--muted)}.tile .v{font:600 26px var(--serif)}.tile .s{font-size:12px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px;min-width:0}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}th{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:500}.ok{background:var(--oksoft);color:var(--ok)}.bad{background:var(--badsoft);color:var(--bad)}.warn{background:var(--warnsoft);color:var(--warn)}
+.bar{display:grid;grid-template-columns:120px 1fr 70px;gap:8px;align-items:center;font-size:13px;margin:6px 0}.track{height:12px;background:#e8edf1;border-radius:4px;overflow:hidden}.fill{height:100%;background:var(--teal)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}.steps li{counter-increment:s;padding:8px 0 8px 38px;position:relative;border-bottom:1px solid var(--line)}.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px}
+label{display:block;font-size:13px;color:var(--muted);margin:8px 0 3px}input,select{width:100%;font:15px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:6px}
+button{font:600 14px var(--sans);background:var(--navy);color:#fff;border:0;border-radius:6px;padding:10px 16px;cursor:pointer;margin-top:12px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.node{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:6px;padding:8px 12px;font-size:13px}.arrow{color:var(--gold);font-weight:700}
+.gantt .row{display:grid;grid-template-columns:220px 1fr;gap:10px;align-items:center;font-size:13px;margin:6px 0}.gantt .t{position:relative;height:18px;background:#eef2f5;border-radius:4px}.gantt .b{position:absolute;top:0;height:18px;border-radius:4px;background:var(--teal)}
+@media(max-width:600px){.gantt .row{grid-template-columns:1fr}.bar{grid-template-columns:90px 1fr 60px}}
+</style>
+<style>.tag{font-size:11.5px;color:var(--muted)}.kv{display:grid;grid-template-columns:160px 1fr;gap:4px 12px;font-size:13.5px}.kv b{color:var(--muted);font-weight:500}.res{background:var(--oksoft);border:1px solid #b9dfc6;border-radius:6px;padding:10px 12px;margin-top:12px;font-size:14px}textarea{width:100%;font:14px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:6px;min-height:70px}footer{max-width:1100px;margin:0 auto;padding:0 max(16px,4vw) 40px;font-size:12px;color:var(--muted)}</style>
+</head>
+<body>
+<header><div class="hw">
+ <div class="logo"><div class="badge">AR<sub>x</sub></div><div><div class="nm">AGENTIC RX INC.</div><div class="tg">HEALTHCARE SYSTEMS · DATA PLATFORMS · PUBLIC PORTALS</div></div></div>
+ <div class="rt"><b>SEA MOSS TRACEABILITY DEMONSTRATION</b><br>Prepared for the Caribbean Regional Fisheries Mechanism (CRFM)<br>RFP - Sea Moss Traceability, Saint Lucia</div>
+</div></header>
+<nav><div class="nw" id="tabs"></div></nav>
+<main>
+<div class="note"><b>Illustrative sample data.</b> Every farmer, site, lot, buyer and test result on these pages is invented to show how the system would work. Nothing here is CRFM or Saint Lucia data.</div>
+<section id="overview" class="view">
+<div class="eyebrow">Pilot dashboard</div>
+<h1>Every bag of sea moss, from farm line to buyer</h1>
+<p class="lede">Farmers and collectors record each harvest on a phone, even offline. Each lot gets a code and QR label that follows it through drying, processing and sale.</p>
+<div class="tiles">
+<div class="tile"><div class="k">Registered farmers (pilot)</div><div class="v">38</div><div class="s">4 communities</div></div>
+<div class="tile"><div class="k">Lots traced this quarter</div><div class="v">412</div><div class="s">2,960 kg dried</div></div>
+<div class="tile"><div class="k">Lots with complete records</div><div class="v">94%</div><div class="s">target 90%</div></div>
+<div class="tile"><div class="k">Buyer scans of QR labels</div><div class="v">1,176</div><div class="s">local and export</div></div>
+</div>
+<div class="g2"><div class="panel"><h2>Dried weight by community (kg, sample)</h2><div id="comm"></div></div>
+<div class="panel"><h2>Chain of custody</h2><div class="flow"><span class="node">Farm line</span><span class="arrow">→</span><span class="node">Harvest lot</span><span class="arrow">→</span><span class="node">Drying and washing</span><span class="arrow">→</span><span class="node">Processor (gel, dried)</span><span class="arrow">→</span><span class="node">Buyer / export</span></div><p class="lede" style="margin-top:12px">One step back, one step forward at every handover, as in standard food traceability practice.</p></div></div>
+</section>
+<section id="trace" class="view" hidden>
+<div class="eyebrow">Lot lookup</div>
+<h1>Scan or type a lot code</h1>
+<p class="lede">Anyone with the QR label sees the public story; officers see the full record.</p>
+<div class="g2"><div class="panel"><h2>Look up a lot</h2><label for="lot">Lot code</label><select id="lot"><option value="0">SLU-DEN-24118 (dried, export)</option><option value="1">SLU-PRA-24131 (gel, local)</option><option value="2">SLU-CAN-24140 (held - test pending)</option></select><button id="go" type="button" data-auto>Trace</button></div>
+<div class="panel"><h2>Lot history</h2><div id="hist"></div></div></div>
+</section>
+<section id="capture" class="view" hidden>
+<div class="eyebrow">Mobile capture for farmers and collectors</div>
+<h1>Record a harvest in under a minute</h1>
+<p class="lede">Large buttons, plain language, works offline and syncs when signal returns. GPS and photo are optional.</p>
+<div class="g2"><div class="panel"><h2>New harvest (sample form)</h2>
+<label for="fm">Farmer</label><select id="fm"><option>F-012 · Community A, line 3</option><option>F-027 · Community B, line 1</option></select>
+<label for="sp">Species</label><select id="sp"><option>Gracilaria spp.</option><option>Eucheuma spp.</option></select>
+<label for="wt">Wet weight (kg)</label><input id="wt" inputmode="decimal" value="42">
+<label for="hd">Harvest date</label><input id="hd" value="2026-12-14">
+<button id="save" type="button">Save and print label</button><div id="saved"></div></div>
+<div class="panel"><h2>Designed for the pilot sites</h2><ol class="steps"><li>Android phone app and a simple web form; SMS fallback for confirmations.</li><li>Offline-first: records queue on the phone and sync later.</li><li>Low-cost thermal or pre-printed QR labels for bags.</li><li>Training in community sessions with printed quick guides.</li></ol></div></div>
+</section>
+<section id="quality" class="view" hidden>
+<div class="eyebrow">Food safety and market access</div>
+<h1>Quality checks travel with the lot</h1>
+<p class="lede">Drying, washing and test results are attached to the lot, so buyers and regulators see them without extra paperwork.</p>
+<div class="panel scroll"><h2>Recent quality records (sample)</h2><table id="qa"><tr><th>Lot</th><th>Moisture after drying</th><th>Foreign matter</th><th>Lab test</th><th>Status</th></tr></table></div>
+<div class="panel"><p class="lede" style="margin:0">Thresholds shown are placeholders; the pilot uses the limits agreed with the national competent authority and buyers.</p></div>
+</section>
+<section id="data" class="view" hidden>
+<div class="eyebrow">Ownership and protection</div>
+<h1>Farmers' data stays theirs and Saint Lucia's</h1>
+<p class="lede">Hosted where the Government and CRFM choose, with open formats so the system can be scaled or handed over.</p>
+<div class="g2"><div class="panel"><h2>Controls</h2><ul><li>Consent recorded for every farmer; public QR view shows no personal details.</li><li>Role-based access: farmer, collector, processor, fisheries officer, CRFM.</li><li>Open, documented data model (GS1-compatible lot codes) and CSV/API export.</li><li>Backups, audit trail and encryption in transit and at rest.</li></ul></div>
+<div class="panel"><h2>Who sees what</h2><table><tr><th>Role</th><th>Can see</th></tr><tr><td>Farmer</td><td>Own harvests and sales</td></tr><tr><td>Processor / buyer</td><td>Lots they received; quality records</td></tr><tr><td>Fisheries officer</td><td>All pilot lots; reports</td></tr><tr><td>Public (QR)</td><td>Origin community, dates, quality status</td></tr></table></div></div>
+</section>
+<section id="roadmap" class="view" hidden>
+<div class="eyebrow">Design, pilot, evaluate</div>
+<h1>Design, pilot and evaluate</h1>
+<p class="lede">Indicative plan; aligned to the CRFM terms of reference on award.</p>
+<div class="panel gantt" id="gantt"></div><div class="panel"><h2>Evaluation measures</h2><ul><li>Share of lots with complete records; time to trace a lot one step back and forward.</li><li>Cost per kg traced; farmer and buyer satisfaction.</li><li>Readiness to scale to other species and Member States.</li></ul></div>
+</section>
+</main>
+<footer>Agentic Rx demonstration prepared for the CRFM evaluation panel. agentic-rx.com · info@agentic-rx.com. Illustrative sample data only.</footer>
+<script>
+{
+const V=[["overview", "Overview"], ["trace", "Trace a lot"], ["capture", "Field capture"], ["quality", "Quality & compliance"], ["data", "Data & governance"], ["roadmap", "Pilot & evaluation"]];
+const tabs=document.getElementById("tabs");
+tabs.innerHTML=V.map(([k,t])=>`<a href="#${k}">${t}</a>`).join("");
+function show(){const h=(location.hash||"#"+V[0][0]).slice(1);const ok=V.some(v=>v[0]===h)?h:V[0][0];document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!==ok);tabs.querySelectorAll("a").forEach(a=>a.getAttribute("href")==="#"+ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));window.scrollTo(0,0)}
+addEventListener("hashchange",show);show();
+function bars(id,d,suf){const e=document.getElementById(id);if(!e)return;const m=Math.max(...d.map(x=>x[1]));e.innerHTML=d.map(([n,v])=>`<div class="bar"><span>${n}</span><span class="track"><span class="fill" style="width:${v/m*100}%;display:block"></span></span><span>${v}${suf||""}</span></div>`).join("")}
+function gantt(id,G,tot,unit){document.getElementById(id).innerHTML='<p class="lede" style="font-size:12.5px">'+unit+'</p>'+G.map(([n,s,e])=>`<div class="row"><span>${n}</span><span class="t"><span class="b" style="left:${s/tot*100}%;width:${(e-s)/tot*100}%"></span></span></div>`).join("")}
+
+bars("comm",[["Community A",1120],["Community B",860],["Community C",610],["Community D",370]]);
+const H=[[["2026-12-02","Harvest","F-012, Community A, line 3 · 42 kg wet"],["2026-12-02","Washing","Fresh water rinse ×3 · collector C-04"],["2026-12-06","Drying","Sun-dried 4 days · 6.1 kg dry · moisture 18%"],["2026-12-09","Processor","Received by P-02 · bagged, QR label printed"],["2026-12-12","Buyer","Export buyer B-11 · 2 bags · lab test passed"]],[["2026-12-05","Harvest","F-027, Community B, line 1 · 30 kg wet"],["2026-12-06","Washing","Rinsed ×3"],["2026-12-08","Processor","Gel batch G-77 (sample) · 48 jars"],["2026-12-10","Buyer","Local retailer R-05 · 24 jars"]],[["2026-12-08","Harvest","F-031, Community C · 25 kg wet"],["2026-12-12","Drying","Moisture 24% · above placeholder limit"],["2026-12-13","Hold","Re-drying and lab test requested by officer"]]];
+document.getElementById("go").onclick=()=>{const h=H[+document.getElementById("lot").value];document.getElementById("hist").innerHTML='<ol class="steps">'+h.map(r=>`<li><b>${r[1]}</b> · ${r[0]}<br><span class="tag">${r[2]}</span></li>`).join("")+'</ol>'};
+document.getElementById("go").click();
+document.getElementById("save").onclick=()=>{const w=+document.getElementById("wt").value||0;document.getElementById("saved").innerHTML=`<div class="res"><b>Saved offline (sample).</b> Lot SLU-DEN-24152 · ${w} kg wet. Label queued; record will sync when signal returns.</div>`};
+const Q=[["SLU-DEN-24118","18%","None seen","Passed","ok","Released"],["SLU-PRA-24131","n/a (gel)","None seen","Passed","ok","Released"],["SLU-CAN-24140","24%","Shell fragments","Pending","warn","On hold"],["SLU-MIC-24122","17%","None seen","Not required","ok","Released"]];
+const qt=document.getElementById("qa");Q.forEach(r=>{const tr=document.createElement("tr");tr.innerHTML=`<td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td><span class="pill ${r[4]}">${r[5]}</span></td>`;qt.appendChild(tr)});
+gantt("gantt",[["Inception and stakeholder mapping",0,1],["System design with farmers and buyers",1,2],["Build and field test",2,4],["Pilot operation (4 communities)",4,7],["Evaluation and scale-up plan",7,8]],8,"Months from contract signature (indicative).");
+
+}
+</script>
+</body>
+</html>
