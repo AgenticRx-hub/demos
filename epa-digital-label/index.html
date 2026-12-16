@@ -1,0 +1,239 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EPA digital label pilot - Agentic Rx demonstration</title><style>
+/* Layout: navy letterhead with gold rule, sticky section tabs, one centred column of panels. Single light theme by design for print and screenshot fidelity. */
+:root {
+  --navy: #0d2a46; --navy-2: #173c60; --teal: #0e7c80; --gold: #b8954f; --gold-soft: #f4ecdb;
+  --ground: #f3f6f8; --panel: #ffffff; --line: #d8e0e6; --ink: #13212e; --muted: #5b6b79;
+  --bad: #b3342b; --bad-soft: #f6dedb; --ok: #1d7a46; --ok-soft: #dcf0e3; --warn: #9a6a00; --warn-soft: #f8ecd2;
+  --c1: #0e7c80; --c2: #d08a1e; --c3: #5a6fb3; --c4: #9aa7b3; --c5: #7a4f8f;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1140px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--navy); color: #fff; border-bottom: 5px solid var(--gold); }
+.band .wrap { padding-block: 22px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.mark { width: 60px; height: 60px; border-radius: 12px; background: #fff; padding: 5px; object-fit: contain; }
+.brand-name { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: .14em; }
+.brand-tag { font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-top: 2px; }
+.prep { margin-left: auto; font-size: 13px; color: #c9d6e2; text-align: right; }
+.prep b { color: #fff; font-weight: 600; letter-spacing: .04em; }
+nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.tabs .wrap { display: flex; gap: 4px; overflow-x: auto; padding-block: 0; }
+nav.tabs button { font: inherit; font-size: 14px; font-weight: 500; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 14px 14px 11px; cursor: pointer; white-space: nowrap; }
+nav.tabs button[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--gold); }
+nav.tabs button:hover { color: var(--navy); }
+main.wrap { padding-block: 28px 44px; }
+section.page { display: flex; flex-direction: column; gap: 20px; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; margin: 0; color: var(--navy); text-wrap: balance; }
+h2 { margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); }
+h3 { margin: 0 0 4px; font-size: 15px; color: var(--navy); }
+.lead { margin: 6px 0 0; max-width: 72ch; font-size: 16px; }
+.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.banner { border: 1px solid #e7cf9c; background: #fdf6e6; border-radius: 8px; padding: 10px 14px; font-size: 13px; color: #5c4a1c; margin: 0; }
+.banner b { color: var(--warn); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+.tile, .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.tile { padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; }
+.tile .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.tile .num { font-family: var(--serif); font-size: 29px; font-variant-numeric: tabular-nums; color: var(--navy); }
+.tile .num.bad { color: var(--bad); } .tile .num.good { color: var(--ok); }
+.tile .sub { font-size: 13px; color: var(--muted); }
+.card { padding: 20px 22px; }
+.card .note { margin: 4px 0 14px; font-size: 13px; color: var(--muted); max-width: 78ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 14px; }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding: 8px 10px; border-bottom: 2px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.nw { white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tfoot td { font-weight: 600; border-top: 2px solid var(--line); }
+.r { text-align: right; }
+.neg { color: var(--bad); font-weight: 600; } .pos { color: var(--ok); font-weight: 600; }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.pill.High, .pill.A { background: var(--ok-soft); color: var(--ok); } .pill.Medium, .pill.B { background: var(--warn-soft); color: var(--warn); } .pill.Low, .pill.C { background: var(--bad-soft); color: var(--bad); } .pill.D { background: var(--bad); color: #fff; }
+.pill.api { background: #e3edf7; color: var(--navy-2); } .pill.noapi { background: #eef0f2; color: var(--muted); }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+.chart .lab { fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(13,42,70,.14); border-radius: 8px; padding: 6px 10px; font-size: 12px; white-space: nowrap; z-index: 3; }
+.tip .t { color: var(--muted); }
+/* workflow */
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 12px; counter-reset: step; }
+.step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 16px 18px; border-top: 4px solid var(--teal); }
+.step .n { font-family: var(--serif); font-size: 26px; color: var(--gold); line-height: 1; }
+.step h3 { margin-top: 6px; }
+.step p { margin: 4px 0 8px; font-size: 14px; }
+.step dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 12.5px; }
+.step dt { color: var(--muted); } .step dd { margin: 0; }
+.gate { border-top-color: var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--panel) 60%); }
+/* simulator */
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px 24px; margin-bottom: 16px; }
+.ctl label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: var(--navy); }
+.ctl label output { font-variant-numeric: tabular-nums; color: var(--teal); }
+.ctl input[type=range] { width: 100%; accent-color: var(--teal); }
+.ctl small { color: var(--muted); font-size: 12px; }
+.scen { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.scen button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--navy); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.scen button:hover, .scen button.on { border-color: var(--teal); background: #e6f3f3; }
+/* heatmap */
+.heat td.g { text-align: center; }
+.check { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.check li { display: flex; gap: 10px; font-size: 14px; }
+.check li::before { content: ""; flex: none; width: 16px; height: 16px; margin-top: 3px; border-radius: 4px; background: var(--teal); -webkit-mask: radial-gradient(circle, #000 0, #000 100%); }
+footer { border-top: 1px solid var(--line); background: var(--panel); }
+footer .wrap { padding-block: 18px 22px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+a { color: var(--teal); }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { section.page { animation: fade .25s ease-out; } @keyframes fade { from { opacity: .4; } to { opacity: 1; } } }
+</style></head><body>
+<header class="band"><div class="wrap"><div class="brand"><img class="mark" src="data:image/png;base64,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" alt="Agentic Rx logo"><div><div class="brand-name">AGENTIC RX LLC</div><div class="brand-tag">Digital services · Data platforms · Health IT</div></div></div>
+<div class="prep"><b>Prepared for U.S. EPA Office of Pesticide Programs</b><br>Solicitation 68HERW27Q0020 · Digital Pesticide Labeling Platform Pilot</div></div></header>
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap" role="tablist">
+    <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button role="tab" data-tab="author" aria-selected="false">Registrant label authoring</button>
+    <button role="tab" data-tab="review" aria-selected="false">EPA reviewer workbench</button>
+    <button role="tab" data-tab="lookup" aria-selected="false">Public label lookup</button>
+    <button role="tab" data-tab="data" aria-selected="false">Data &amp; governance</button>
+    <button role="tab" data-tab="roadmap" aria-selected="false">Pilot roadmap</button>
+  </div>
+</nav>
+<main class="wrap">
+  <p class="banner"><b>Illustrative sample data.</b> Every product, registrant, registration number, rate and label statement on these pages is invented to show how the pilot platform would work. Nothing here is an EPA-accepted label or EPA data, and none of it is use guidance.</p>
+  <div style="height:20px"></div>
+
+  <section class="page" id="overview" data-page>
+    <div><div class="eyebrow">Pilot at a glance</div><h1>From PDF labels to structured, versioned, searchable label data</h1>
+    <p class="lead">The pilot captures label content as structured data at the point of authoring, gives EPA reviewers a side-by-side workbench to compare and accept versions, and publishes the accepted label to the public and to other systems through an open API. Approved label text is never rewritten: structure is added around it.</p></div>
+    <div class="tiles">
+      <div class="tile"><span class="lbl">Pilot labels loaded</span><span class="num">48</span><span class="sub">sample set across 6 product types</span></div>
+      <div class="tile"><span class="lbl">Structured fields per label</span><span class="num">112</span><span class="sub">median, incl. use directions</span></div>
+      <div class="tile"><span class="lbl">Validation pass rate</span><span class="num good">94%</span><span class="sub">first submission, after rules</span></div>
+      <div class="tile"><span class="lbl">Median review time</span><span class="num">2.1 d</span><span class="sub">target set in discovery</span></div>
+    </div>
+    <div class="flow">
+      <div class="step"><div class="n">1</div><h3>Author</h3><p>Registrant fills structured sections (identity, ingredients, precautions, directions by site/pest). Rules check completeness as they type.</p></div>
+      <div class="step"><div class="n">2</div><h3>Submit</h3><p>Package is versioned and hashed; changes from the last accepted version are computed field by field.</p></div>
+      <div class="step gate"><div class="n">3</div><h3>Review and accept</h3><p>EPA reviewer compares versions, comments by field, accepts or returns. Nothing publishes without acceptance.</p></div>
+      <div class="step"><div class="n">4</div><h3>Publish</h3><p>Accepted label goes to the public lookup and the API (JSON), with a link to the stamped PDF of record.</p></div>
+    </div>
+    <div class="card"><h2>Recent pilot activity</h2><p class="note">Sample queue of label submissions in the pilot environment.</p>
+      <div class="tw"><table><thead><tr><th>Submission</th><th>Product (sample)</th><th>Type</th><th>Status</th><th class="r">Fields changed</th><th>Updated</th></tr></thead><tbody id="act"></tbody></table></div></div>
+  </section>
+
+  <section class="page" id="author" data-page hidden>
+    <div><div class="eyebrow">Registrant view</div><h1>Structured label authoring with live validation</h1><p class="lead">Each label section is a form with controlled vocabularies (sites, pests, PPE, signal words). The right-hand panel shows validation results as the registrant edits. Try changing the values.</p></div>
+    <div class="grid2">
+      <div class="card"><h2>Sample label: BrightField 2EC Herbicide (invented)</h2>
+        <div class="controls" style="grid-template-columns:1fr 1fr">
+          <div class="ctl"><label for="f-reg">EPA Reg. No. (sample)</label><input id="f-reg" value="99999-101" style="width:100%;padding:6px"></div>
+          <div class="ctl"><label for="f-sig">Signal word</label><select id="f-sig" style="width:100%;padding:6px"><option>CAUTION</option><option>WARNING</option><option>DANGER</option><option value="">(none)</option></select></div>
+          <div class="ctl"><label for="f-ai">Active ingredient %</label><input id="f-ai" type="number" value="24.5" step="0.1" style="width:100%;padding:6px"></div>
+          <div class="ctl"><label for="f-inert">Other ingredients %</label><input id="f-inert" type="number" value="75.5" step="0.1" style="width:100%;padding:6px"></div>
+          <div class="ctl"><label for="f-rei">Restricted-entry interval (h)</label><input id="f-rei" type="number" value="12" style="width:100%;padding:6px"></div>
+          <div class="ctl"><label for="f-ppe">PPE statement present</label><select id="f-ppe" style="width:100%;padding:6px"><option value="1">Yes</option><option value="0">No</option></select></div>
+        </div>
+        <h3>Directions for use (sample rows)</h3>
+        <div class="tw"><table><thead><tr><th>Site</th><th>Pest</th><th class="r">Max rate / acre</th><th class="r">PHI (days)</th></tr></thead><tbody id="dir"></tbody></table></div>
+      </div>
+      <div class="card"><h2>Validation results</h2><p class="note">Rules are written with EPA during discovery; these are examples.</p><ul id="val" style="list-style:none;padding:0;margin:0;display:grid;gap:8px"></ul>
+        <h3 style="margin-top:16px">Submission readiness</h3><div id="ready" class="tile" style="margin-top:6px"></div></div>
+    </div>
+  </section>
+
+  <section class="page" id="review" data-page hidden>
+    <div><div class="eyebrow">EPA reviewer view</div><h1>Compare versions field by field, then accept or return</h1><p class="lead">The workbench shows only what changed since the last accepted version, with the source text beside the structured value. Reviewer decisions and comments are kept in the audit trail.</p></div>
+    <div class="card"><h2>Submission SUB-0142 - BrightField 2EC (sample) - amendment v3 vs accepted v2</h2>
+      <div class="tw"><table><thead><tr><th>Section</th><th>Field</th><th>Accepted v2</th><th>Proposed v3</th><th>Decision</th></tr></thead><tbody id="diff"></tbody></table></div>
+      <div class="scen" style="margin-top:14px"><button id="acc-all">Accept all reviewed fields</button><button id="ret">Return to registrant with comments</button></div>
+      <p class="banner" id="dec" style="background:#eef6f6;border-color:#bfe0e0;color:#0d2a46">No decision recorded yet.</p>
+    </div>
+    <div class="card"><h2>Reviewer queue (sample)</h2><div class="tw"><table><thead><tr><th>Submission</th><th>Product</th><th>Reviewer</th><th class="r">Days in queue</th><th>Priority</th></tr></thead><tbody id="queue"></tbody></table></div></div>
+  </section>
+
+  <section class="page" id="lookup" data-page hidden>
+    <div><div class="eyebrow">Public and machine view</div><h1>Find the directions that apply, and the same data as JSON</h1><p class="lead">Applicators, states and the public search by product, registration number, site or pest. Every result links to the label of record. Developers get the same accepted data through a versioned API.</p></div>
+    <div class="card"><div class="controls"><div class="ctl"><label for="q">Search sample labels</label><input id="q" placeholder="e.g. corn, aphids, 99999" style="width:100%;padding:8px"></div></div>
+      <div class="tw"><table><thead><tr><th>Product (sample)</th><th>Reg. No.</th><th>Type</th><th>Sites</th><th>Signal word</th><th>Version</th></tr></thead><tbody id="res"></tbody></table></div></div>
+    <div class="card"><h2>API preview: GET /api/v1/labels/<span id="apiid">99999-101</span></h2><p class="note">Click a row above to change the record. Schema and field names will be agreed with EPA in discovery.</p>
+      <pre id="json" style="background:#0d2a46;color:#e6eef5;padding:14px;border-radius:8px;overflow:auto;font-size:12.5px;max-height:340px"></pre></div>
+  </section>
+
+  <section class="page" id="data" data-page hidden>
+    <div><div class="eyebrow">Data &amp; governance</div><h1>Accepted text stays authoritative; structure is traceable</h1></div>
+    <div class="grid2">
+      <div class="card"><h2>Core data model (pilot)</h2><div class="tw"><table><thead><tr><th>Entity</th><th>Key fields</th></tr></thead><tbody>
+        <tr><td>Product</td><td>Reg. no., name, registrant, type, signal word</td></tr>
+        <tr><td>Ingredient</td><td>Active/other, chemical identifier, percent</td></tr>
+        <tr><td>Precaution</td><td>Hazard class, statement text, PPE codes</td></tr>
+        <tr><td>Use direction</td><td>Site, pest, rate, units, intervals, restrictions</td></tr>
+        <tr><td>Label version</td><td>Version no., status, accepted date, hash, PDF of record</td></tr>
+        <tr><td>Review event</td><td>Field, reviewer, decision, comment, timestamp</td></tr></tbody></table></div></div>
+      <div class="card"><h2>Controls</h2><ul class="check">
+        <li>Hosted in a FedRAMP-authorised cloud or an EPA-designated environment; NIST SP 800-53 controls at the agreed baseline.</li>
+        <li>Role-based access: registrant, EPA reviewer, EPA admin, public. MFA for all non-public roles.</li>
+        <li>Every published record links to the accepted label of record and carries a version and hash.</li>
+        <li>Full audit trail of edits, reviews and publications; nothing publishes without EPA acceptance.</li>
+        <li>Section 508 / WCAG 2.1 AA conformance tested with assistive technology.</li>
+        <li>All data, code and documentation owned by the Government and handed over at pilot end.</li></ul></div>
+    </div>
+  </section>
+
+  <section class="page" id="roadmap" data-page hidden>
+    <div><div class="eyebrow">Pilot roadmap</div><h1>Indicative pilot plan with decision gates</h1><p class="lead">Durations are adjusted to the period of performance in the solicitation.</p></div>
+    <div class="flow">
+      <div class="step"><div class="n">1</div><h3>Discovery and design</h3><p>Weeks 1-4. Stakeholders, pilot label set, data model v1, security/hosting path.</p></div>
+      <div class="step gate"><div class="n">G1</div><h3>Gate: design accepted</h3><p>EPA accepts data dictionary and pilot scope.</p></div>
+      <div class="step"><div class="n">2</div><h3>Build</h3><p>Weeks 5-14. Authoring, validation, reviewer workbench, public lookup, API.</p></div>
+      <div class="step"><div class="n">3</div><h3>Load and user testing</h3><p>Weeks 15-20. Pilot labels loaded; registrant, reviewer and public user sessions.</p></div>
+      <div class="step gate"><div class="n">G2</div><h3>Gate: pilot go-live</h3><p>Accuracy, 508 and security checks passed.</p></div>
+      <div class="step"><div class="n">4</div><h3>Operate and evaluate</h3><p>Weeks 21-26. Metrics, findings, scale-up roadmap, handover.</p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>Agentic Rx LLC · info@agentic-rx.com · +1 (415) 654-2333 · agentic-rx.com</span><span>Concept demonstration with invented sample data - not an EPA system.</span></div></footer>
+<script>
+const LABELS=[
+ {reg:"99999-101",name:"BrightField 2EC Herbicide",type:"Herbicide",sites:["Corn","Soybean"],pests:["Broadleaf weeds"],sig:"CAUTION",ver:"v2"},
+ {reg:"99999-214",name:"OrchardGuard WP Fungicide",type:"Fungicide",sites:["Apple","Pear"],pests:["Scab","Powdery mildew"],sig:"WARNING",ver:"v5"},
+ {reg:"99999-330",name:"AphiClear SC Insecticide",type:"Insecticide",sites:["Corn","Cotton"],pests:["Aphids","Thrips"],sig:"CAUTION",ver:"v1"},
+ {reg:"99999-412",name:"HomeShield Ready-to-Use",type:"Insecticide (residential)",sites:["Indoor","Perimeter"],pests:["Ants","Cockroaches"],sig:"CAUTION",ver:"v3"},
+ {reg:"99999-508",name:"AquaSafe Pool Sanitizer",type:"Antimicrobial",sites:["Swimming pools"],pests:["Bacteria","Algae"],sig:"DANGER",ver:"v2"},
+ {reg:"99999-615",name:"TurfPro G Granular",type:"Herbicide",sites:["Turf"],pests:["Crabgrass"],sig:"CAUTION",ver:"v4"}];
+const ACT=[["SUB-0142","BrightField 2EC Herbicide","Amendment","In review",6,"2026-12-14"],["SUB-0139","AphiClear SC Insecticide","New label","Validation failed",0,"2026-12-13"],["SUB-0137","OrchardGuard WP Fungicide","Amendment","Accepted",3,"2026-12-11"],["SUB-0133","AquaSafe Pool Sanitizer","Notification","Published",1,"2026-12-09"],["SUB-0130","TurfPro G Granular","Amendment","Returned",4,"2026-12-08"]];
+const pill=s=>{const c={"Accepted":"High","Published":"High","In review":"Medium","Returned":"Low","Validation failed":"Low"}[s]||"B";return `<span class="pill ${c}">${s}</span>`};
+document.getElementById('act').innerHTML=ACT.map(r=>`<tr><td class="nw">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${pill(r[3])}</td><td class="r">${r[4]}</td><td class="nw">${r[5]}</td></tr>`).join('');
+const DIR=[["Corn","Broadleaf weeds","1.5 pt",60],["Soybean","Broadleaf weeds","1.0 pt",45]];
+document.getElementById('dir').innerHTML=DIR.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="r">${r[2]}</td><td class="r">${r[3]}</td></tr>`).join('');
+function validate(){const g=id=>document.getElementById(id).value;const ai=+g('f-ai'),oi=+g('f-inert');
+ const rules=[[/^\d{3,6}-\d{1,5}$/.test(g('f-reg')),"Registration number format is valid"],[g('f-sig')!=="","Signal word is present"],[Math.abs(ai+oi-100)<0.05,"Active + other ingredients total 100% (now "+(ai+oi).toFixed(1)+"%)"],[+g('f-rei')>0,"Restricted-entry interval stated"],[g('f-ppe')==="1","PPE statement present"],[true,"Every use direction has site, pest, rate and PHI"]];
+ document.getElementById('val').innerHTML=rules.map(r=>`<li style="color:${r[0]?'var(--ok)':'var(--bad)'}">${r[0]?'&#10003;':'&#10007;'} ${r[1]}</li>`).join('');
+ const n=rules.filter(r=>!r[0]).length;document.getElementById('ready').innerHTML=n?`<span class="num bad">${n} issue${n>1?'s':''}</span><span class="sub">fix before submitting to EPA</span>`:`<span class="num good">Ready</span><span class="sub">package can be submitted for EPA review</span>`;}
+['f-reg','f-sig','f-ai','f-inert','f-rei','f-ppe'].forEach(i=>document.getElementById(i).addEventListener('input',validate));validate();
+const DIFF=[["Directions","Corn - max rate / acre","1.5 pt","2.0 pt"],["Directions","Soybean - PHI (days)","45","30"],["Precautions","PPE","Long sleeves, gloves","Long sleeves, chemical-resistant gloves, eyewear"],["Directions","New site","-","Sorghum - broadleaf weeds - 1.0 pt - PHI 60"],["Storage","Disposal statement","Text v2","Text v3 (wording change)"],["Identity","Product name","BrightField 2EC","BrightField 2EC"]];
+document.getElementById('diff').innerHTML=DIFF.filter(r=>r[2]!==r[3]).map((r,i)=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td style="background:#f6dedb55">${r[2]}</td><td style="background:#dcf0e399">${r[3]}</td><td><select data-i="${i}"><option>Pending</option><option>Accept</option><option>Return</option></select></td></tr>`).join('');
+const dec=document.getElementById('dec');
+document.getElementById('acc-all').onclick=()=>{document.querySelectorAll('#diff select').forEach(s=>s.value='Accept');dec.textContent='Decision (sample): all 5 changed fields accepted by Reviewer A on 2026-12-16; version v3 queued for publication with audit entry.';};
+document.getElementById('ret').onclick=()=>{dec.textContent='Decision (sample): returned to registrant with field-level comments; registrant notified; version v2 stays published.';};
+const Q=[["SUB-0142","BrightField 2EC Herbicide","Reviewer A",3,"Medium"],["SUB-0141","HomeShield Ready-to-Use","Reviewer B",1,"Low"],["SUB-0139","AphiClear SC Insecticide","Unassigned",0,"High"]];
+document.getElementById('queue').innerHTML=Q.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="r">${r[3]}</td><td><span class="pill ${{High:'Low',Medium:'Medium',Low:'High'}[r[4]]}">${r[4]}</span></td></tr>`).join('');
+function showJSON(l){document.getElementById('apiid').textContent=l.reg;document.getElementById('json').textContent=JSON.stringify({registration_number:l.reg,product_name:l.name,product_type:l.type,signal_word:l.sig,label_version:l.ver,status:"accepted",accepted_date:"2026-11-30",label_of_record_pdf:"https://example.invalid/labels/"+l.reg+"/"+l.ver+".pdf",use_directions:l.sites.flatMap(s=>l.pests.map(p=>({site:s,pest:p,max_rate:{value:1.0,unit:"pt/acre"},phi_days:45,rei_hours:12}))),ppe:["long-sleeved shirt","chemical-resistant gloves"],_note:"Illustrative sample data - not an EPA record"},null,2);}
+function search(){const q=document.getElementById('q').value.toLowerCase();const r=LABELS.filter(l=>!q||JSON.stringify(l).toLowerCase().includes(q));
+ document.getElementById('res').innerHTML=r.map(l=>`<tr style="cursor:pointer" data-reg="${l.reg}"><td><a href="#lookup">${l.name}</a></td><td class="nw">${l.reg}</td><td>${l.type}</td><td>${l.sites.join(', ')}</td><td>${l.sig}</td><td>${l.ver}</td></tr>`).join('')||'<tr><td colspan="6">No sample labels match.</td></tr>';
+ document.querySelectorAll('#res tr[data-reg]').forEach(tr=>tr.onclick=e=>{e.preventDefault();showJSON(LABELS.find(l=>l.reg===tr.dataset.reg));});}
+document.getElementById('q').addEventListener('input',search);search();showJSON(LABELS[0]);
+const tabs=[...document.querySelectorAll('nav.tabs button')];
+function go(id){if(!document.getElementById(id))id='overview';tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===id));document.querySelectorAll('[data-page]').forEach(p=>p.hidden=p.id!==id);}
+tabs.forEach(b=>b.onclick=()=>{history.replaceState(null,'','#'+b.dataset.tab);go(b.dataset.tab);});
+window.addEventListener('hashchange',()=>go(location.hash.slice(1)));go(location.hash.slice(1)||'overview');
+</script>
+</body></html>
