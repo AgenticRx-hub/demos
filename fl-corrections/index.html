@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Corrections Case Management Demo</title>
+<meta name="description" content="Agentic Rx LLC working demonstration of a web-based misdemeanor community corrections case management system. Illustrative sample data.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: navy letterhead with gold rule, sticky section tabs, one centred column of panels. Single light theme by design for print and screenshot fidelity. */
+:root {
+  --navy: #0d2a46; --navy-2: #173c60; --teal: #0e7c80; --gold: #b8954f; --gold-soft: #f4ecdb;
+  --ground: #f3f6f8; --panel: #ffffff; --line: #d8e0e6; --ink: #13212e; --muted: #5b6b79;
+  --bad: #b3342b; --bad-soft: #f6dedb; --ok: #1d7a46; --ok-soft: #dcf0e3; --warn: #9a6a00; --warn-soft: #f8ecd2;
+  --c1: #0e7c80; --c2: #d08a1e; --c3: #5a6fb3; --c4: #9aa7b3; --c5: #7a4f8f;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Public Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1140px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.band { background: var(--navy); color: #fff; border-bottom: 5px solid var(--gold); }
+.band .wrap { padding-block: 22px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 32px; }
+.brand { display: flex; align-items: center; gap: 16px; }
+.mark { width: 60px; height: 60px; border-radius: 12px; background: #fff; padding: 5px; object-fit: contain; }
+.brand-name { font-family: var(--serif); font-weight: 600; font-size: 24px; letter-spacing: .14em; }
+.brand-tag { font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-top: 2px; }
+.prep { margin-left: auto; font-size: 13px; color: #c9d6e2; text-align: right; }
+.prep b { color: #fff; font-weight: 600; letter-spacing: .04em; }
+nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.tabs .wrap { display: flex; gap: 4px; overflow-x: auto; padding-block: 0; }
+nav.tabs button { font: inherit; font-size: 14px; font-weight: 500; color: var(--muted); background: none; border: 0; border-bottom: 3px solid transparent; padding: 14px 14px 11px; cursor: pointer; white-space: nowrap; }
+nav.tabs button[aria-selected="true"] { color: var(--navy); border-bottom-color: var(--gold); }
+nav.tabs button:hover { color: var(--navy); }
+main.wrap { padding-block: 28px 44px; }
+section.page { display: flex; flex-direction: column; gap: 20px; }
+h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; margin: 0; color: var(--navy); text-wrap: balance; }
+h2 { margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); }
+h3 { margin: 0 0 4px; font-size: 15px; color: var(--navy); }
+.lead { margin: 6px 0 0; max-width: 72ch; font-size: 16px; }
+.eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+.banner { border: 1px solid #e7cf9c; background: #fdf6e6; border-radius: 8px; padding: 10px 14px; font-size: 13px; color: #5c4a1c; margin: 0; }
+.banner b { color: var(--warn); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 14px; }
+.tile, .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; min-width: 0; }
+.tile { padding: 16px 18px; display: flex; flex-direction: column; gap: 2px; }
+.tile .lbl { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.tile .num { font-family: var(--serif); font-size: 29px; font-variant-numeric: tabular-nums; color: var(--navy); }
+.tile .num.bad { color: var(--bad); } .tile .num.good { color: var(--ok); }
+.tile .sub { font-size: 13px; color: var(--muted); }
+.card { padding: 20px 22px; }
+.card .note { margin: 4px 0 14px; font-size: 13px; color: var(--muted); max-width: 78ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 14px; }
+.tw { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; padding: 8px 10px; border-bottom: 2px solid var(--line); white-space: nowrap; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.nw { white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+tfoot td { font-weight: 600; border-top: 2px solid var(--line); }
+.r { text-align: right; }
+.neg { color: var(--bad); font-weight: 600; } .pos { color: var(--ok); font-weight: 600; }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.pill.High, .pill.A { background: var(--ok-soft); color: var(--ok); } .pill.Medium, .pill.B { background: var(--warn-soft); color: var(--warn); } .pill.Low, .pill.C { background: var(--bad-soft); color: var(--bad); } .pill.D { background: var(--bad); color: #fff; }
+.pill.api { background: #e3edf7; color: var(--navy-2); } .pill.noapi { background: #eef0f2; color: var(--muted); }
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; }
+.chart text { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+.chart .lab { fill: var(--ink); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); margin-top: 10px; }
+.legend i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 20px rgba(13,42,70,.14); border-radius: 8px; padding: 6px 10px; font-size: 12px; white-space: nowrap; z-index: 3; }
+.tip .t { color: var(--muted); }
+/* workflow */
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 12px; counter-reset: step; }
+.step { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 16px 18px; border-top: 4px solid var(--teal); }
+.step .n { font-family: var(--serif); font-size: 26px; color: var(--gold); line-height: 1; }
+.step h3 { margin-top: 6px; }
+.step p { margin: 4px 0 8px; font-size: 14px; }
+.step dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 12.5px; }
+.step dt { color: var(--muted); } .step dd { margin: 0; }
+.gate { border-top-color: var(--gold); background: linear-gradient(180deg, var(--gold-soft), var(--panel) 60%); }
+/* simulator */
+.controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px 24px; margin-bottom: 16px; }
+.ctl label { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: var(--navy); }
+.ctl label output { font-variant-numeric: tabular-nums; color: var(--teal); }
+.ctl input[type=range] { width: 100%; accent-color: var(--teal); }
+.ctl small { color: var(--muted); font-size: 12px; }
+.scen { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.scen button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--panel); color: var(--navy); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+.scen button:hover, .scen button.on { border-color: var(--teal); background: #e6f3f3; }
+/* heatmap */
+.heat td.g { text-align: center; }
+.check { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.check li { display: flex; gap: 10px; font-size: 14px; }
+.check li::before { content: ""; flex: none; width: 16px; height: 16px; margin-top: 3px; border-radius: 4px; background: var(--teal); -webkit-mask: radial-gradient(circle, #000 0, #000 100%); }
+footer { border-top: 1px solid var(--line); background: var(--panel); }
+footer .wrap { padding-block: 18px 22px; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+a { color: var(--teal); }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { section.page { animation: fade .25s ease-out; } @keyframes fade { from { opacity: .4; } to { opacity: 1; } } }
+
+.bar{height:10px;border-radius:5px;background:#e6ecf1;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal)}
+.bar i.over{background:var(--bad)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--gold-soft)}
+.tl li{padding:6px 0 10px 16px;position:relative}.tl li:before{content:"";position:absolute;left:-7px;top:12px;width:11px;height:11px;border-radius:50%;background:var(--gold)}
+.tl .when{font-size:12px;color:var(--muted)}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.form label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px}
+.form input,.form select,.form textarea{font:inherit;font-size:14px;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:#fff}
+.btn{font:inherit;font-size:14px;font-weight:600;background:var(--navy);color:#fff;border:0;border-radius:6px;padding:9px 16px;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.sig{border:1px dashed var(--line);border-radius:8px;height:70px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-family:'Brush Script MT',cursive;font-size:26px}
+.phase{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;margin:6px 0}
+.gantt{position:relative;height:22px;background:#eef2f5;border-radius:4px}.gantt i{position:absolute;top:0;height:100%;border-radius:4px;background:var(--teal)}
+.gantt i.g{background:var(--gold)}
+.toast{position:fixed;bottom:18px;right:18px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;display:none}
+footer{font-size:12px;color:var(--muted);padding:20px 0 40px}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <div class="brand"><img class="mark" src="data:image/png;base64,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" alt="Agentic Rx logo"><div><div class="brand-name">AGENTIC RX LLC</div><div class="brand-tag">Healthcare Systems · Technology Services</div></div></div>
+ <div class="prep"><b>COMMUNITY CORRECTIONS CASE MANAGEMENT</b><br>Prepared for Florida Community Corrections (buyer TBC)<br>RFPMart SW-121973 · working demonstration</div>
+</div></header>
+<nav class="tabs" aria-label="Sections"><div class="wrap" role="tablist">
+ <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+ <button role="tab" data-tab="caseload" aria-selected="false">Caseload &amp; supervision</button>
+ <button role="tab" data-tab="fees" aria-selected="false">Fees, payments &amp; restitution</button>
+ <button role="tab" data-tab="field" aria-selected="false">Field &amp; notifications</button>
+ <button role="tab" data-tab="programs" aria-selected="false">Programs</button>
+ <button role="tab" data-tab="data" aria-selected="false">Data &amp; governance</button>
+ <button role="tab" data-tab="roadmap" aria-selected="false">Delivery roadmap</button>
+</div></nav>
+<main class="wrap">
+
+<section class="page" data-page="overview">
+ <p class='banner'><b>Illustrative sample data.</b> Every name, case number, amount and date on this page is invented for demonstration. Nothing here is drawn from any Florida agency's records. The buyer's own workflows, fee schedules and court rules would be configured during discovery.</p>
+ <div><div class="eyebrow">Overview</div><h1>One record for every misdemeanor client, from pre-trial release to case closure</h1>
+ <p class="lead">Officers, supervisors and accounting staff work from the same case file: supervision notes, fees and restitution, community service hours, monitoring alerts and scanned documents. The system runs 24/7 in a browser and on a phone in the field.</p></div>
+ <div class="tiles">
+  <div class="tile"><span class="lbl">Active supervision cases</span><span class="num">1,284</span><span class="sub">across 6 programs</span></div>
+  <div class="tile"><span class="lbl">Officers over caseload target</span><span class="num bad">2</span><span class="sub">auto-balancing suggests 9 moves</span></div>
+  <div class="tile"><span class="lbl">Fees collected this month</span><span class="num good">$46,310</span><span class="sub">82% of amount assessed</span></div>
+  <div class="tile"><span class="lbl">Reminders sent (7 days)</span><span class="num">2,147</span><span class="sub">SMS 1,690 · email 457</span></div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h2>Cases by program</h2><p class="note">Accounting, Check Diversion, Community Service, Misdemeanor Probation, Pre-Trial Diversion and Pre-Trial Release, as listed in the solicitation.</p>
+   <div class="tw"><table><thead><tr><th>Program</th><th class="r">Active</th><th class="r">New (30d)</th><th class="r">Closed (30d)</th></tr></thead><tbody>
+   <tr><td>Misdemeanor probation</td><td class="r">612</td><td class="r">71</td><td class="r">64</td></tr>
+   <tr><td>Pre-trial release</td><td class="r">298</td><td class="r">88</td><td class="r">80</td></tr>
+   <tr><td>Pre-trial diversion</td><td class="r">164</td><td class="r">22</td><td class="r">19</td></tr>
+   <tr><td>Community service</td><td class="r">121</td><td class="r">30</td><td class="r">27</td></tr>
+   <tr><td>Check diversion</td><td class="r">57</td><td class="r">9</td><td class="r">11</td></tr>
+   <tr><td>Electronic monitoring</td><td class="r">32</td><td class="r">6</td><td class="r">5</td></tr></tbody>
+   <tfoot><tr><td>Total</td><td class="r">1,284</td><td class="r">226</td><td class="r">206</td></tr></tfoot></table></div></div>
+  <div class="card"><h2>Today's work queue</h2><p class="note">What a supervisor sees at 8 a.m.</p>
+   <div class="tw"><table><thead><tr><th>Item</th><th class="r">Count</th></tr></thead><tbody>
+   <tr><td>Office reports due today</td><td class="r">43</td></tr><tr><td>Missed check-ins (needs follow-up)</td><td class="r">7</td></tr>
+   <tr><td>Electronic monitoring alerts open</td><td class="r">3</td></tr><tr><td>Payments to post from kiosk/online</td><td class="r">26</td></tr>
+   <tr><td>Documents awaiting e-signature</td><td class="r">12</td></tr><tr><td>Unassigned new cases</td><td class="r">5</td></tr></tbody></table></div></div>
+ </div>
+</section>
+
+<section class="page" data-page="caseload" hidden>
+ <p class='banner'><b>Illustrative sample data.</b> Every name, case number, amount and date on this page is invented for demonstration. Nothing here is drawn from any Florida agency's records. The buyer's own workflows, fee schedules and court rules would be configured during discovery.</p>
+ <div><div class="eyebrow">Caseload &amp; supervision</div><h1>Automated assignment and workload balancing</h1>
+ <p class="lead">New cases are assigned by rule (program, risk level, court, geography) and the supervisor can rebalance with one click. Every move is logged.</p></div>
+ <div class="grid2">
+  <div class="card"><h2>Officer caseloads vs target</h2><div class="tw"><table><thead><tr><th>Officer</th><th class="r">Cases</th><th class="r">Target</th><th>Load</th><th class="r">%</th></tr></thead><tbody id="cl"><tr><td class='nw'>Officer A. Reyes</td><td class='r'>68</td><td class='r'>70</td><td style='min-width:160px'><div class='bar'><i class='' style='width:97%'></i></div></td><td class='r'>97%</td></tr><tr><td class='nw'>Officer B. Delacroix</td><td class='r'>74</td><td class='r'>70</td><td style='min-width:160px'><div class='bar'><i class='over' style='width:100%'></i></div></td><td class='r'>106%</td></tr><tr><td class='nw'>Officer C. Whitfield</td><td class='r'>52</td><td class='r'>70</td><td style='min-width:160px'><div class='bar'><i class='' style='width:74%'></i></div></td><td class='r'>74%</td></tr><tr><td class='nw'>Officer D. Nakamura</td><td class='r'>61</td><td class='r'>70</td><td style='min-width:160px'><div class='bar'><i class='' style='width:87%'></i></div></td><td class='r'>87%</td></tr><tr><td class='nw'>Officer E. Okafor</td><td class='r'>79</td><td class='r'>70</td><td style='min-width:160px'><div class='bar'><i class='over' style='width:100%'></i></div></td><td class='r'>113%</td></tr><tr><td class='nw'>Officer F. Lindqvist</td><td class='r'>45</td><td class='r'>70</td><td style='min-width:160px'><div class='bar'><i class='' style='width:64%'></i></div></td><td class='r'>64%</td></tr></tbody></table></div>
+   <p style="margin-top:12px"><button class="btn" id="balance">Suggest rebalancing</button></p><p class="note" id="balmsg"></p></div>
+  <div class="card"><h2>Case notes and supervision history</h2><p class="note">Case MP-2026-04417 · J. Sample-Doe (fictional) · Misdemeanor probation, 12 months</p>
+   <ul class="tl" id="notes">
+    <li><div class="when">2026-12-09 · Officer C. Whitfield · Office visit</div>Reported as scheduled. Employment verified. Community service log reviewed (18 of 40 hours).</li>
+    <li><div class="when">2026-11-25 · System · Payment posted</div>$50.00 cost-of-supervision payment received online. Balance $150.00.</li>
+    <li><div class="when">2026-11-18 · Officer C. Whitfield · Field contact</div>Home visit, mobile report filed with photo and GPS stamp.</li>
+    <li><div class="when">2026-11-02 · System · Auto-assigned</div>Assigned to Officer C. Whitfield by rule: Program = probation, Zone = North.</li>
+   </ul>
+   <div class="form" style="margin-top:8px"><label>Add a case note<textarea id="nt" rows="2" placeholder="Type a note..."></textarea></label></div>
+   <p><button class="btn ghost" id="addnote">Save note</button></p></div>
+ </div>
+ <div class="card"><h2>Assigned cases</h2><div class="tw"><table><thead><tr><th>Case</th><th>Client</th><th>Program</th><th>Officer</th><th>Next event</th><th>Status</th></tr></thead><tbody><tr><td class='nw'>MP-2026-04417</td><td>J. Sample-Doe</td><td>Misdemeanor probation</td><td>Officer C. Whitfield</td><td>Report due 12-22</td><td><span class='pill Medium'>Watch</span></td></tr><tr><td class='nw'>PTR-2026-01192</td><td>R. Example</td><td>Pre-trial release</td><td>Officer F. Lindqvist</td><td>Court date 01-08</td><td><span class='pill High'>On track</span></td></tr><tr><td class='nw'>PTD-2026-00388</td><td>M. Testcase</td><td>Pre-trial diversion</td><td>Officer D. Nakamura</td><td>Class 12-19</td><td><span class='pill High'>On track</span></td></tr><tr><td class='nw'>CD-2026-00215</td><td>K. Placeholder</td><td>Check diversion</td><td>Officer A. Reyes</td><td>Restitution 2 of 4</td><td><span class='pill Medium'>Watch</span></td></tr><tr><td class='nw'>CS-2026-00961</td><td>T. Fictional</td><td>Community service</td><td>Officer C. Whitfield</td><td>18 of 40 hrs</td><td><span class='pill Low'>Action</span></td></tr><tr><td class='nw'>EM-2026-00074</td><td>L. Demo</td><td>Electronic monitoring</td><td>Officer F. Lindqvist</td><td>Zone alert 06:12</td><td><span class='pill Low'>Action</span></td></tr></tbody></table></div></div>
+</section>
+
+<section class="page" data-page="fees" hidden>
+ <p class='banner'><b>Illustrative sample data.</b> Every name, case number, amount and date on this page is invented for demonstration. Nothing here is drawn from any Florida agency's records. The buyer's own workflows, fee schedules and court rules would be configured during discovery.</p>
+ <div><div class="eyebrow">Fees, payments &amp; restitution</div><h1>Assess, collect, post and disburse in one ledger</h1>
+ <p class="lead">Fee schedules are configured per program and court order. Payments from the counter, online or kiosk post to the client ledger; restitution is tracked to each victim payee and disbursed on schedule.</p></div>
+ <div class="grid2">
+  <div class="card"><h2>Fee assessment · case CD-2026-00215</h2><div class="tw"><table><thead><tr><th>Item</th><th class="r">Assessed</th><th class="r">Paid</th><th class="r">Balance</th></tr></thead><tbody>
+   <tr><td>Program fee (check diversion)</td><td class="r">$150.00</td><td class="r">$150.00</td><td class="r">$0.00</td></tr>
+   <tr><td>Cost of supervision</td><td class="r">$200.00</td><td class="r">$100.00</td><td class="r">$100.00</td></tr>
+   <tr><td>Restitution (payee: Sample Grocery Co.)</td><td class="r">$420.00</td><td class="r">$210.00</td><td class="r">$210.00</td></tr></tbody>
+   <tfoot><tr><td>Total</td><td class="r">$770.00</td><td class="r">$460.00</td><td class="r" id="bal">$310.00</td></tr></tfoot></table></div></div>
+  <div class="card"><h2>Post a payment</h2><div class="form">
+   <label>Amount (USD)<input id="amt" type="number" value="50"></label>
+   <label>Method<select><option>Card (online)</option><option>Cash (counter)</option><option>Money order</option></select></label>
+   <label>Apply to<select id="apply"><option>Restitution first (court order)</option><option>Oldest balance first</option></select></label></div>
+   <p style="margin-top:12px"><button class="btn" id="post">Post payment and print receipt</button></p><p class="note" id="postmsg">Receipt number and audit entry are created automatically.</p></div>
+ </div>
+ <div class="card"><h2>Restitution disbursement queue</h2><div class="tw"><table><thead><tr><th>Payee (fictional)</th><th>Case</th><th class="r">Collected</th><th class="r">Disbursed</th><th>Next run</th></tr></thead><tbody>
+  <tr><td>Sample Grocery Co.</td><td>CD-2026-00215</td><td class="r">$210.00</td><td class="r">$160.00</td><td>2026-12-31</td></tr>
+  <tr><td>Example Hardware LLC</td><td>CD-2026-00198</td><td class="r">$95.00</td><td class="r">$95.00</td><td>Paid in full</td></tr>
+  <tr><td>Victim payee #0042 (name protected)</td><td>MP-2026-03981</td><td class="r">$340.00</td><td class="r">$300.00</td><td>2026-12-31</td></tr></tbody></table></div></div>
+</section>
+
+<section class="page" data-page="field" hidden>
+ <p class='banner'><b>Illustrative sample data.</b> Every name, case number, amount and date on this page is invented for demonstration. Nothing here is drawn from any Florida agency's records. The buyer's own workflows, fee schedules and court rules would be configured during discovery.</p>
+ <div><div class="eyebrow">Field &amp; notifications</div><h1>Mobile field reporting, reminders and signed documents</h1>
+ <p class="lead">Officers file field contacts from a phone. Clients get SMS and email reminders for reporting dates, court dates and payments. Forms are signed on screen and stored with the case.</p></div>
+ <div class="grid2">
+  <div class="card"><h2>Mobile field report</h2><div class="form">
+   <label>Case<select><option>MP-2026-04417 · J. Sample-Doe</option><option>PTR-2026-01192 · R. Example</option></select></label>
+   <label>Contact type<select><option>Home visit</option><option>Employment verification</option><option>Collateral contact</option></select></label>
+   <label>Outcome<select><option>Contact made</option><option>No one home</option><option>Refused</option></select></label>
+   <label>Location<input value="GPS 27.95, -82.46 (auto)" readonly></label></div>
+   <div class="form" style="margin-top:10px"><label>Narrative<textarea rows="2">Client present, residence verified, no concerns.</textarea></label></div>
+   <p style="margin-top:12px"><button class="btn" id="file">File report (works offline, syncs later)</button></p></div>
+  <div class="card"><h2>Reminder queue (next 24 hours)</h2><div class="tw"><table><thead><tr><th>Send at</th><th>Channel</th><th>Client</th><th>Message</th></tr></thead><tbody>
+   <tr><td class="nw">07:30</td><td><span class="pill api">SMS</span></td><td>R. Example</td><td>Court date 01-08 at 9:00, Courtroom 3B (sample)</td></tr>
+   <tr><td class="nw">08:00</td><td><span class="pill api">SMS</span></td><td>M. Testcase</td><td>Diversion class tomorrow 6 p.m.</td></tr>
+   <tr><td class="nw">09:00</td><td><span class="pill noapi">Email</span></td><td>K. Placeholder</td><td>Payment of $50 due 12-20</td></tr>
+   <tr><td class="nw">12:00</td><td><span class="pill api">SMS</span></td><td>J. Sample-Doe</td><td>Office report 12-22, reply C to confirm</td></tr></tbody></table></div>
+   <p class="note">Opt-in, quiet hours and message templates are set by the agency. Replies are logged on the case.</p></div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h2>Digital signature</h2><p class="note">Conditions of supervision · J. Sample-Doe · signed on officer tablet</p><div class="sig">J. Sample-Doe</div><p class="note">Signed 2026-11-02 10:14 · hash and timestamp stored · PDF filed to Documents.</p></div>
+  <div class="card"><h2>Scanned document storage</h2><div class="tw"><table><thead><tr><th>Document</th><th>Type</th><th>Added</th></tr></thead><tbody>
+   <tr><td>Court order MP-2026-04417.pdf</td><td>Court order</td><td>2026-11-01</td></tr><tr><td>Conditions of supervision (signed).pdf</td><td>Signed form</td><td>2026-11-02</td></tr>
+   <tr><td>Community service log Nov.pdf</td><td>Scanned log</td><td>2026-12-01</td></tr><tr><td>Pay stub (redacted).jpg</td><td>Verification</td><td>2026-12-09</td></tr></tbody></table></div></div>
+ </div>
+</section>
+
+<section class="page" data-page="programs" hidden>
+ <p class='banner'><b>Illustrative sample data.</b> Every name, case number, amount and date on this page is invented for demonstration. Nothing here is drawn from any Florida agency's records. The buyer's own workflows, fee schedules and court rules would be configured during discovery.</p>
+ <div><div class="eyebrow">Programs</div><h1>Community service, diversion, specialty court and monitoring</h1>
+ <p class="lead">Each program has its own intake, conditions, milestones and completion rules, all on the same client record.</p></div>
+ <div class="grid2">
+  <div class="card"><h2>Community service hours</h2><div class="tw"><table><thead><tr><th>Client</th><th>Site (fictional)</th><th class="r">Ordered</th><th class="r">Done</th><th>Progress</th></tr></thead><tbody>
+   <tr><td>T. Fictional</td><td>Sample Food Bank</td><td class="r">40</td><td class="r">18</td><td style="min-width:120px"><div class="bar"><i style="width:45%"></i></div></td></tr>
+   <tr><td>J. Sample-Doe</td><td>Example Parks Dept.</td><td class="r">40</td><td class="r">18</td><td><div class="bar"><i style="width:45%"></i></div></td></tr>
+   <tr><td>P. Mockup</td><td>Demo Animal Shelter</td><td class="r">25</td><td class="r">25</td><td><div class="bar"><i style="width:100%"></i></div></td></tr></tbody></table></div></div>
+  <div class="card"><h2>Diversion and specialty court milestones</h2><div class="tw"><table><thead><tr><th>Program</th><th>Client</th><th>Milestone</th><th>Status</th></tr></thead><tbody>
+   <tr><td>Pre-trial diversion</td><td>M. Testcase</td><td>Class 3 of 6</td><td><span class="pill High">On track</span></td></tr>
+   <tr><td>Check diversion</td><td>K. Placeholder</td><td>Restitution 2 of 4</td><td><span class="pill Medium">Watch</span></td></tr>
+   <tr><td>Specialty court (sample: DUI)</td><td>S. Specimen</td><td>Status hearing 01-12</td><td><span class="pill High">On track</span></td></tr></tbody></table></div></div>
+ </div>
+ <div class="card"><h2>Electronic monitoring alerts</h2><p class="note">Alerts arrive from the monitoring vendor's feed (interface to be confirmed) and open a task for the assigned officer.</p>
+  <div class="tw"><table><thead><tr><th>Time</th><th>Client</th><th>Alert</th><th>Assigned</th><th>Action</th></tr></thead><tbody id="em">
+   <tr><td class="nw">06:12</td><td>L. Demo</td><td>Exclusion zone entered</td><td>Officer F. Lindqvist</td><td><button class="btn ghost ack">Acknowledge</button></td></tr>
+   <tr><td class="nw">02:40</td><td>L. Demo</td><td>Device low battery</td><td>Officer F. Lindqvist</td><td><button class="btn ghost ack">Acknowledge</button></td></tr>
+   <tr><td class="nw">Yesterday</td><td>Q. Trialrun</td><td>Curfew late arrival (14 min)</td><td>Officer E. Okafor</td><td><button class="btn ghost ack">Acknowledge</button></td></tr></tbody></table></div></div>
+</section>
+
+<section class="page" data-page="data" hidden>
+ <p class='banner'><b>Illustrative sample data.</b> Every name, case number, amount and date on this page is invented for demonstration. Nothing here is drawn from any Florida agency's records. The buyer's own workflows, fee schedules and court rules would be configured during discovery.</p>
+ <div><div class="eyebrow">Data &amp; governance</div><h1>Secure by design: MFA, encryption and a full audit trail</h1>
+ <p class="lead">Controls are designed to align with the FBI CJIS Security Policy where criminal justice information is held. Alignment is an approach to be validated with the agency, not a certification claim.</p></div>
+ <div class="grid2">
+  <div class="card"><h2>Control summary</h2><div class="tw"><table><thead><tr><th>Area</th><th>How it works</th></tr></thead><tbody>
+   <tr><td>Multi-factor authentication</td><td>Required for every staff login; agency SSO supported</td></tr>
+   <tr><td>Encryption</td><td>TLS 1.2+ in transit; AES-256 at rest, including documents</td></tr>
+   <tr><td>Role-based access</td><td>Officer, supervisor, accounting, read-only court liaison, administrator</td></tr>
+   <tr><td>Hosting</td><td>US-based government cloud region [to be confirmed with agency]</td></tr>
+   <tr><td>Records retention</td><td>Configured to the agency's Florida retention schedules</td></tr>
+   <tr><td>Data ownership</td><td>All data and configurations belong to the agency; export at any time</td></tr></tbody></table></div></div>
+  <div class="card"><h2>Audit log (sample)</h2><div class="tw"><table id="audit"><thead><tr><th>Time</th><th>User</th><th>Action</th></tr></thead><tbody>
+   <tr><td class="nw">09:02</td><td>a.reyes</td><td>Viewed case CD-2026-00215</td></tr>
+   <tr><td class="nw">08:57</td><td>acct.clerk2</td><td>Posted payment R-118204 ($50.00)</td></tr>
+   <tr><td class="nw">08:41</td><td>supervisor.1</td><td>Reassigned PTR-2026-01177 to F. Lindqvist</td></tr>
+   <tr><td class="nw">08:30</td><td>system</td><td>Sent 212 SMS reminders</td></tr></tbody></table></div></div>
+ </div>
+</section>
+
+<section class="page" data-page="roadmap" hidden>
+ <p class='banner'><b>Illustrative sample data.</b> Every name, case number, amount and date on this page is invented for demonstration. Nothing here is drawn from any Florida agency's records. The buyer's own workflows, fee schedules and court rules would be configured during discovery.</p>
+ <div><div class="eyebrow">Delivery roadmap</div><h1>Live in phases, with a decision gate at each step</h1>
+ <p class="lead">Indicative 9-month plan from contract start. Durations are confirmed after discovery and depend on the legacy data and interfaces.</p></div>
+ <div class="card">
+  <div class="phase"><b>1. Discovery</b><div class="gantt"><i style="left:0;width:12%"></i></div></div>
+  <div class="phase"><b>2. Configure core</b><div class="gantt"><i style="left:10%;width:28%"></i></div></div>
+  <div class="phase"><b>3. Fees &amp; payments</b><div class="gantt"><i style="left:28%;width:22%"></i></div></div>
+  <div class="phase"><b>4. Mobile &amp; alerts</b><div class="gantt"><i style="left:36%;width:22%"></i></div></div>
+  <div class="phase"><b>5. Data migration</b><div class="gantt"><i class="g" style="left:22%;width:44%"></i></div></div>
+  <div class="phase"><b>6. Training &amp; UAT</b><div class="gantt"><i style="left:60%;width:18%"></i></div></div>
+  <div class="phase"><b>7. Go-live &amp; hypercare</b><div class="gantt"><i class="g" style="left:76%;width:24%"></i></div></div>
+  <p class="note">Month 0 to month 9. Gold bars carry the most risk and are tracked weekly with the agency.</p>
+ </div>
+</section>
+<footer>Agentic Rx LLC · info@agentic-rx.com · agentic-rx.com · Working demonstration with invented data, prepared for evaluation only.</footer>
+</main>
+<div class="toast" id="toast"></div>
+<script>
+const tabs=document.querySelectorAll('nav.tabs button'),pages=document.querySelectorAll('section.page');
+function show(t){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===t));pages.forEach(p=>p.hidden=p.dataset.page!==t);try{history.replaceState(null,'','#'+t)}catch(e){}window.scrollTo(0,0)}
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.tab)));
+const h=location.hash.slice(1);if(h&&document.querySelector('[data-page="'+h+'"]'))show(h);
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2600)}
+document.getElementById('balance').onclick=()=>{document.getElementById('balmsg').textContent='Suggested: move 5 cases from E. Okafor and 4 from B. Delacroix to F. Lindqvist and C. Whitfield (same zone and program). All officers then sit at 61-70 cases. Supervisor approval required.';};
+document.getElementById('addnote').onclick=()=>{const v=document.getElementById('nt').value.trim();if(!v)return;const li=document.createElement('li');li.innerHTML='<div class="when">Just now · You · Note</div>';li.appendChild(document.createTextNode(v));document.getElementById('notes').prepend(li);document.getElementById('nt').value='';toast('Note saved and added to the audit log')};
+let bal=310;document.getElementById('post').onclick=()=>{const a=Math.max(0,parseFloat(document.getElementById('amt').value)||0);bal=Math.max(0,bal-a);document.getElementById('bal').textContent='$'+bal.toFixed(2);document.getElementById('postmsg').textContent='Posted $'+a.toFixed(2)+' (receipt R-'+(118205+Math.floor(Math.random()*90))+'). Applied: '+document.getElementById('apply').value+'.'};
+document.getElementById('file').onclick=()=>toast('Field report filed to case and timeline');
+document.querySelectorAll('.ack').forEach(b=>b.onclick=()=>{b.textContent='Acknowledged';b.disabled=true});
+</script>
+</body></html>
