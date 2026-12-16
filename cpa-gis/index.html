@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPA GIS support demo</title>
+<meta name="description" content="Agentic Rx LLC demonstration of the GIS software support services proposed for Clean Power Alliance of Southern California. Illustrative sample data.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0d2a46;--navy-2:#173c60;--teal:#0e7c80;--gold:#b8954f;--gold-soft:#f4ecdb;--ground:#f3f6f8;--panel:#fff;--line:#d8e0e6;--ink:#13212e;--muted:#5b6b79;--bad:#b3342b;--bad-soft:#f6dedb;--ok:#1d7a46;--ok-soft:#dcf0e3;--warn:#9a6a00;--warn-soft:#f8ecd2;--serif:"Source Serif 4",Georgia,serif;--sans:"Public Sans","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}
+.wrap{max-width:1140px;margin-inline:auto;padding-inline:16px}
+.band{background:var(--navy);color:#fff;border-bottom:5px solid var(--gold)}
+.band .wrap{padding-block:22px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px}
+.brand{display:flex;align-items:center;gap:16px}
+.mark{width:58px;height:58px;border-radius:12px;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;font:700 24px Georgia,serif}
+.mark span{color:var(--gold);font-size:14px;margin-top:14px}
+.brand-name{font-family:var(--serif);font-weight:600;font-size:24px;letter-spacing:.14em}
+.brand-tag{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:2px}
+.prep{margin-left:auto;font-size:13px;color:#c9d6e2;text-align:right}.prep b{color:#fff;font-weight:600}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+nav.tabs .wrap{display:flex;gap:4px;overflow-x:auto}
+nav.tabs button{font:inherit;font-size:14px;font-weight:500;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:14px 14px 11px;cursor:pointer;white-space:nowrap}
+nav.tabs button[aria-selected=true]{color:var(--navy);border-bottom-color:var(--gold)}
+main.wrap{padding-block:26px 44px}
+section.page{display:flex;flex-direction:column;gap:18px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,34px);line-height:1.15;margin:0;color:var(--navy)}
+h2{margin:0;font-size:17px;font-weight:600;color:var(--navy)}
+.lead{margin:6px 0 0;max-width:76ch;font-size:16px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.banner{border:1px solid #e7cf9c;background:#fdf6e6;border-radius:8px;padding:10px 14px;font-size:13px;color:#5c4a1c;margin:0}.banner b{color:var(--warn)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}
+.tile,.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;min-width:0}
+.tile{padding:16px 18px}.tile .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.tile .num{font-family:var(--serif);font-size:29px;color:var(--navy);font-variant-numeric:tabular-nums}.tile .num.good{color:var(--ok)}.tile .num.bad{color:var(--bad)}
+.tile .sub{font-size:13px;color:var(--muted)}
+.card{padding:20px 22px}.card .note{margin:4px 0 14px;font-size:13px;color:var(--muted);max-width:80ch}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:14px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;padding:8px 10px;border-bottom:2px solid var(--line);white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}.r{text-align:right}
+.pill{display:inline-block;padding:1px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.ok{background:var(--ok-soft);color:var(--ok)}.warn{background:var(--warn-soft);color:var(--warn)}.bad{background:var(--bad-soft);color:var(--bad)}.info{background:#e3edf7;color:var(--navy-2)}
+.mapwrap{display:grid;grid-template-columns:250px 1fr;gap:14px}@media(max-width:760px){.mapwrap{grid-template-columns:1fr}}
+.layers label{display:flex;gap:8px;align-items:center;padding:6px 0;font-size:14px;cursor:pointer}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.map svg{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px;background:#eaf1f5}
+select,input[type=search]{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;width:100%;background:#fff}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.step{border:1px solid var(--line);border-radius:8px;padding:12px;background:#fbfcfd;font-size:13px}.step b{display:block;color:var(--navy);font-size:14px}
+.bar{height:10px;background:#e6ecf0;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--teal)}
+.gantt td.g{padding:0;position:relative;min-width:420px}.gantt .gb{position:absolute;top:9px;height:14px;border-radius:4px;background:var(--teal)}.gantt .gb.p{background:var(--gold)}
+footer{font-size:12px;color:var(--muted);padding:20px 0 40px}
+button.act{font:inherit;font-size:14px;background:var(--navy);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <div class="brand"><div class="mark">AR<span>x</span></div><div><div class="brand-name">AGENTIC RX LLC</div><div class="brand-tag">GIS · Data · Public web applications</div></div></div>
+ <div class="prep"><b>Prepared for Clean Power Alliance of Southern California</b><br>RFP: GIS Software Support Services · Working demonstration</div>
+</div></header>
+<nav class="tabs" aria-label="Demo sections"><div class="wrap" role="tablist">
+ <button role="tab" data-t="overview" aria-selected="true">Overview</button>
+ <button role="tab" data-t="map">Public map app</button>
+ <button role="tab" data-t="data">Recurring data products</button>
+ <button role="tab" data-t="rfo">RFO screening</button>
+ <button role="tab" data-t="gov">Data &amp; governance</button>
+ <button role="tab" data-t="road">Delivery roadmap</button>
+</div></nav>
+<main class="wrap">
+
+<section class="page" id="overview">
+ <p class="banner"><b>Illustrative sample data.</b> Every account, address, site and count on this page is invented for demonstration. No CPA customer data is used.</p>
+ <div><div class="eyebrow">Overview</div><h1>One GIS service for CPA: the public map, the weekly lists and the RFO clock</h1>
+ <p class="lead">This demo shows how Agentic Rx would run CPA's ArcGIS Online estate from March 2027: an accessible public map app rebuilt in Experience Builder, scripted weekly DAC-GT and CSGT geocoding with a QA/QC sheet on every delivery, and RFO footprint screening inside ten business days.</p></div>
+ <div class="tiles">
+  <div class="tile"><div class="lbl">Accounts geocoded this week</div><div class="num">248,610</div><div class="sub">Sample weekly run, wk 14</div></div>
+  <div class="tile"><div class="lbl">Address match rate</div><div class="num good">98.7%</div><div class="sub">Target ≥ 98.0%</div></div>
+  <div class="tile"><div class="lbl">Unmatched in review queue</div><div class="num">3,232</div><div class="sub">Resolved before release</div></div>
+  <div class="tile"><div class="lbl">RFO batch day count</div><div class="num">6 / 10</div><div class="sub">Business days used</div></div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h2>What CPA gets every week</h2><p class="note">Recurring products from Attachment A, Task 1 item 5 and Task 2.</p>
+   <div class="tw"><table><thead><tr><th>Product</th><th>Cadence</th><th>Status</th></tr></thead><tbody>
+   <tr><td>Geocoded DAC-GT / CSGT eligibility list</td><td>Weekly</td><td><span class="pill ok">Delivered Mon</span></td></tr>
+   <tr><td>Eligible unserved accounts</td><td>Monthly</td><td><span class="pill ok">Delivered</span></td></tr>
+   <tr><td>Parcel list append</td><td>Bi-monthly</td><td><span class="pill info">Due 05-04</span></td></tr>
+   <tr><td>Power Ready &amp; Grants reference layers</td><td>Quarterly</td><td><span class="pill warn">Source changed</span></td></tr>
+   </tbody></table></div></div>
+  <div class="card"><h2>Service levels (from the RFP)</h2><p class="note">Tracked on the monthly status report.</p>
+   <div class="tw"><table><thead><tr><th>Measure</th><th>Target</th><th>Sample month</th></tr></thead><tbody>
+   <tr><td>Critical issue acknowledged</td><td>4 business hours</td><td><span class="pill ok">1.5 h</span></td></tr>
+   <tr><td>Critical restored / workaround</td><td>1 business day</td><td><span class="pill ok">0.4 day</span></td></tr>
+   <tr><td>Non-critical acknowledged</td><td>2 business days</td><td><span class="pill ok">0.8 day</span></td></tr>
+   <tr><td>Task 2 work plan + NTE estimate</td><td>5 business days</td><td><span class="pill ok">3 days</span></td></tr>
+   </tbody></table></div></div>
+ </div>
+</section>
+
+<section class="page" id="map" hidden>
+ <p class="banner"><b>Illustrative sample data.</b> Shapes are schematic, not real CPA boundaries or eligibility data.</p>
+ <div><div class="eyebrow">Public map app</div><h1>Experience Builder-style map with layer toggles and filters</h1>
+ <p class="lead">The external app keeps every Web AppBuilder function: layer toggling, queries, filters, pop-ups and a mobile layout, with WCAG 2.1 AA contrast and keyboard access.</p></div>
+ <div class="card"><div class="mapwrap">
+  <div>
+   <h2>Layers</h2>
+   <div class="layers" id="layers">
+    <label><input type="checkbox" data-l="terr" checked><span class="sw" style="background:#cfe3ea;border:1px solid #0e7c80"></span>CPA service territory</label>
+    <label><input type="checkbox" data-l="dac" checked><span class="sw" style="background:#d08a1e"></span>Disadvantaged communities (DAC)</label>
+    <label><input type="checkbox" data-l="fire"><span class="sw" style="background:#b3342b"></span>High fire threat district</label>
+    <label><input type="checkbox" data-l="sites" checked><span class="sw" style="background:#5a6fb3;border-radius:50%"></span>Community solar sites</label>
+   </div>
+   <h2 style="margin-top:14px">Filter</h2>
+   <p style="margin:6px 0 4px;font-size:13px;color:var(--muted)">Member agency</p>
+   <select id="agency"><option value="">All member agencies</option><option>Agency A (sample)</option><option>Agency B (sample)</option><option>Agency C (sample)</option><option>Unincorporated area (sample)</option></select>
+   <p style="margin:10px 0 4px;font-size:13px;color:var(--muted)">Check an address (sample)</p>
+   <input type="search" id="addr" placeholder="e.g. 100 Sample St" aria-label="Address lookup">
+   <p id="addrres" style="font-size:13px;margin:8px 0 0"></p>
+  </div>
+  <div class="map"><svg viewBox="0 0 640 420" role="img" aria-label="Schematic map of sample service territory">
+   <g id="L-terr"><path d="M40 60 L300 30 L420 70 L600 60 L610 230 L520 380 L300 400 L120 360 L50 250 Z" fill="#cfe3ea" stroke="#0e7c80" stroke-width="2"/>
+    <path d="M300 30 L300 400 M50 250 L610 230" stroke="#8fb6c2" stroke-dasharray="4 4"/>
+    <text x="90" y="110" font-size="13" fill="#173c60" data-a="Agency A (sample)">Agency A</text><text x="420" y="120" font-size="13" fill="#173c60" data-a="Agency B (sample)">Agency B</text><text x="140" y="320" font-size="13" fill="#173c60" data-a="Unincorporated area (sample)">Unincorporated</text><text x="420" y="330" font-size="13" fill="#173c60" data-a="Agency C (sample)">Agency C</text></g>
+   <g id="L-dac" fill="#d08a1e" fill-opacity=".55"><path d="M330 260 L420 250 L440 320 L350 340 Z"/><path d="M110 140 L180 130 L190 190 L120 200 Z"/><path d="M470 90 L540 85 L545 140 L480 150 Z"/></g>
+   <g id="L-fire" fill="#b3342b" fill-opacity=".35" hidden><path d="M50 250 L120 360 L230 380 L200 280 Z"/><path d="M520 380 L610 230 L560 250 L500 330 Z"/></g>
+   <g id="L-sites" fill="#5a6fb3" stroke="#fff" stroke-width="2"><circle cx="370" cy="290" r="8"/><circle cx="150" cy="165" r="8"/><circle cx="505" cy="120" r="8"/><circle cx="250" cy="300" r="8"/></g>
+   <g transform="translate(16,394)"><rect width="150" height="20" fill="#fff" opacity=".85" rx="4"/><text x="8" y="14" font-size="11" fill="#5b6b79">Schematic · not to scale</text></g>
+  </svg></div>
+ </div></div>
+ <div class="card"><h2>Web AppBuilder to Experience Builder: function parity check</h2><p class="note">Every widget is mapped before rebuild and signed off side by side.</p>
+  <div class="tw"><table><thead><tr><th>Web AppBuilder widget</th><th>Experience Builder equivalent</th><th>Parity</th></tr></thead><tbody>
+  <tr><td>Layer List</td><td>Map Layers widget</td><td><span class="pill ok">Full</span></td></tr>
+  <tr><td>Query</td><td>Query widget + Filter</td><td><span class="pill ok">Full</span></td></tr>
+  <tr><td>Search (address)</td><td>Search widget with CPA locator</td><td><span class="pill ok">Full</span></td></tr>
+  <tr><td>Chart</td><td>Chart widget</td><td><span class="pill ok">Full</span></td></tr>
+  <tr><td>Custom eligibility pop-up</td><td>Arcade-driven pop-up</td><td><span class="pill warn">Rebuild</span></td></tr>
+  </tbody></table></div></div>
+</section>
+
+<section class="page" id="data" hidden>
+ <p class="banner"><b>Illustrative sample data.</b> Counts and addresses are invented.</p>
+ <div><div class="eyebrow">Recurring data products</div><h1>Weekly DAC-GT / CSGT geocoding run with a QA/QC sheet</h1>
+ <p class="lead">A scheduled ArcGIS Notebook runs the same steps every week. Nothing is released until the QA/QC checks pass and a reviewer signs off.</p></div>
+ <div class="steps">
+  <div class="step"><b>1 · Ingest</b>Account extract from CPA's data manager (secure transfer)</div>
+  <div class="step"><b>2 · Standardise</b>Address parsing, USPS-style normalisation</div>
+  <div class="step"><b>3 · Geocode</b>Batch geocode; score threshold 85</div>
+  <div class="step"><b>4 · Overlay</b>DAC, CSGT eligibility, territory clip</div>
+  <div class="step"><b>5 · QA/QC</b>Counts, match rate, deltas vs last run</div>
+  <div class="step"><b>6 · Release</b>List to data manager; log entry</div>
+ </div>
+ <div class="grid2">
+  <div class="card"><h2>QA/QC sheet: week 14 (sample)</h2>
+   <div class="tw"><table><thead><tr><th>Check</th><th class="r">Value</th><th>Result</th></tr></thead><tbody>
+   <tr><td>Records in</td><td class="r">251,842</td><td><span class="pill info">Logged</span></td></tr>
+   <tr><td>Records geocoded</td><td class="r">248,610</td><td><span class="pill ok">Pass</span></td></tr>
+   <tr><td>Match rate</td><td class="r">98.7%</td><td><span class="pill ok">Pass ≥ 98%</span></td></tr>
+   <tr><td>DAC-GT eligible</td><td class="r">41,207</td><td><span class="pill ok">Δ +0.6%</span></td></tr>
+   <tr><td>CSGT eligible</td><td class="r">18,944</td><td><span class="pill ok">Δ −0.2%</span></td></tr>
+   <tr><td>Outside territory after clip</td><td class="r">112</td><td><span class="pill warn">Review</span></td></tr>
+   <tr><td>Reviewer sign-off</td><td>QA/QC Lead</td><td><span class="pill ok">Signed</span></td></tr>
+   </tbody></table></div></div>
+  <div class="card"><h2>Unmatched review queue</h2><p class="note">Click "Resolve" to simulate a manual match.</p>
+   <div class="tw"><table><thead><tr><th>Sample address</th><th>Issue</th><th class="r">Score</th><th></th></tr></thead><tbody id="queue"></tbody></table></div>
+   <p style="font-size:13px;color:var(--muted)" id="qcount"></p></div>
+ </div>
+ <div class="card"><h2>Match rate, last 8 weekly runs (sample)</h2>
+  <div id="trend"></div></div>
+</section>
+
+<section class="page" id="rfo" hidden>
+ <p class="banner"><b>Illustrative sample data.</b> Project names and acreages are invented.</p>
+ <div><div class="eyebrow">RFO screening</div><h1>Footprint overlap report on a ten-business-day clock</h1>
+ <p class="lead">Each RFO batch is plotted against land use, renewable identifiers and environmental stewardship layers. The clock starts when CPA sends the submission data.</p></div>
+ <div class="card"><h2>Batch RFO-2027-A (sample): day <span id="day">6</span> of 10</h2>
+  <div class="bar" style="margin:10px 0 6px"><i id="dbar" style="width:60%"></i></div>
+  <button class="act" id="adv">Advance one business day</button></div>
+ <div class="card"><h2>Overlap report</h2>
+  <div class="tw"><table><thead><tr><th>Project (sample)</th><th>Type</th><th class="r">Acres</th><th>Land use</th><th>Stewardship overlap</th><th>Fire district</th><th>Flag</th></tr></thead><tbody>
+  <tr><td>Sunridge Solar + Storage</td><td>Solar/BESS</td><td class="r">142</td><td>Agricultural</td><td>None</td><td>No</td><td><span class="pill ok">Clear</span></td></tr>
+  <tr><td>Canyon Wind Repower</td><td>Wind</td><td class="r">310</td><td>Open space</td><td>12% habitat</td><td>Tier 2</td><td><span class="pill bad">Review</span></td></tr>
+  <tr><td>Valley Storage 2</td><td>BESS</td><td class="r">18</td><td>Industrial</td><td>None</td><td>No</td><td><span class="pill ok">Clear</span></td></tr>
+  <tr><td>Mesa Community Solar</td><td>Solar</td><td class="r">36</td><td>Vacant</td><td>3% riparian buffer</td><td>No</td><td><span class="pill warn">Note</span></td></tr>
+  </tbody></table></div></div>
+</section>
+
+<section class="page" id="gov" hidden>
+ <p class="banner"><b>Illustrative sample data.</b> Example controls; final controls follow CPA's Attachment D.</p>
+ <div><div class="eyebrow">Data &amp; governance</div><h1>CPA owns the organisation, the content and the data</h1>
+ <p class="lead">ArcGIS Online stays in CPA's name with CPA as primary administrator. Customer energy data is handled under CPA's Data Protection Requirements and CPUC Decision D.12-08-045, and is never entered into an AI tool.</p></div>
+ <div class="grid2">
+  <div class="card"><h2>Access register (sample)</h2>
+   <div class="tw"><table><thead><tr><th>Account</th><th>Role</th><th>MFA</th><th>Last review</th></tr></thead><tbody>
+   <tr><td>cpa_admin (CPA)</td><td>Primary administrator</td><td><span class="pill ok">On</span></td><td>2027-04-01</td></tr>
+   <tr><td>arx_gis_dev</td><td>Publisher (least privilege)</td><td><span class="pill ok">On</span></td><td>2027-04-01</td></tr>
+   <tr><td>arx_qaqc</td><td>Viewer + Data Reviewer</td><td><span class="pill ok">On</span></td><td>2027-04-01</td></tr>
+   <tr><td>former_user_03</td><td>Revoked</td><td>-</td><td>2027-03-15</td></tr>
+   </tbody></table></div></div>
+  <div class="card"><h2>Content inventory (day-30 deliverable)</h2>
+   <div class="tw"><table><thead><tr><th>Item type</th><th class="r">Count</th><th>Keep</th><th>Migrate</th><th>Retire</th></tr></thead><tbody>
+   <tr><td>Web maps</td><td class="r">34</td><td>22</td><td>6</td><td>6</td></tr>
+   <tr><td>Hosted feature layers</td><td class="r">57</td><td>41</td><td>-</td><td>16</td></tr>
+   <tr><td>Web AppBuilder apps</td><td class="r">3</td><td>-</td><td>3</td><td>-</td></tr>
+   <tr><td>Dashboards</td><td class="r">5</td><td>5</td><td>-</td><td>-</td></tr>
+   <tr><td>Notebooks / scheduled tasks</td><td class="r">9</td><td>9</td><td>-</td><td>-</td></tr>
+   </tbody></table></div></div>
+ </div>
+ <div class="card"><h2>Controls</h2><ul style="margin:6px 0 0;padding-left:20px">
+  <li>Named, least-privilege accounts; MFA on all; quarterly access review.</li>
+  <li>Encrypted transfer; customer data only in CPA's organisation or CPA-approved storage; no copies on personal devices.</li>
+  <li>No CPA confidential data entered into any AI tool; written disclosure of any generative-AI use (Attachment C, section 15).</li>
+  <li>Scripts in version control; changes tested in staging before production; all code, configurations and scripts are CPA Materials.</li>
+  <li>Secure deletion and full handover of scripts, run-books and documentation at term end.</li></ul></div>
+</section>
+
+<section class="page" id="road" hidden>
+ <p class="banner"><b>Illustrative sample data.</b> Dates assume contract execution on 2027-03-04 and start on 2027-03-08.</p>
+ <div><div class="eyebrow">Delivery roadmap</div><h1>Transition in 30 days; Experience Builder live before the Q2 2027 retirement</h1></div>
+ <div class="card"><div class="tw"><table class="gantt"><thead><tr><th>Workstream</th><th>Mar · Apr · May · Jun 2027 → term</th></tr></thead><tbody id="gantt"></tbody></table></div>
+ <p class="note" style="margin-top:12px">Gold bars are decision gates: transition plan accepted, inventory accepted, Experience Builder acceptance, old app retired.</p></div>
+</section>
+
+<footer>Agentic Rx LLC · info@agentic-rx.com · agentic-rx.com · Demonstration only, illustrative sample data.</footer>
+</main>
+<script>
+const tabs=document.querySelectorAll('nav.tabs button');
+function show(t){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));document.querySelectorAll('section.page').forEach(s=>s.hidden=s.id!==t);try{history.replaceState(null,'','#'+t)}catch(e){}}
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.t)));
+if(location.hash&&document.getElementById(location.hash.slice(1)))show(location.hash.slice(1));
+document.querySelectorAll('#layers input').forEach(i=>i.addEventListener('change',()=>{document.getElementById('L-'+i.dataset.l).hidden=!i.checked}));
+document.getElementById('agency').addEventListener('change',e=>{document.querySelectorAll('#L-terr text').forEach(t=>{t.setAttribute('font-weight',t.dataset.a===e.target.value?'700':'400');t.setAttribute('fill',t.dataset.a===e.target.value?'#b3342b':'#173c60')})});
+document.getElementById('addr').addEventListener('input',e=>{const v=e.target.value.trim();document.getElementById('addrres').textContent=v?('Sample result for "'+v+'": inside territory · DAC: '+(v.length%2?'Yes':'No')+' · CSGT eligible: '+(v.length%3?'Yes':'No')+' (illustrative)'):''});
+const q=[["12 Sampel Ave #B","Typo in street","71"],["400 Example Blvd","No unit match","79"],["PO Box 118","PO box, no situs","0"],["88 Placeholder Rd","New construction","64"],["5 Demo Ct","Outside locator","52"]];
+const qb=document.getElementById('queue');let left=3232;
+function rq(){qb.innerHTML='';q.forEach((r,i)=>{const tr=document.createElement('tr');tr.innerHTML=`<td>${r[0]}</td><td>${r[1]}</td><td class="r">${r[2]}</td><td><button class="act" style="padding:3px 10px;font-size:12px">Resolve</button></td>`;tr.querySelector('button').onclick=()=>{q.splice(i,1);left--;rq()};qb.appendChild(tr)});document.getElementById('qcount').textContent=left.toLocaleString()+' records remain in the sample queue.'}
+rq();
+const tr=[97.9,98.1,98.4,98.2,98.6,98.5,98.8,98.7],W=640,H=180;let s=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto"><line x1="40" x2="${W-10}" y1="${H-30-(98-97)/2*(H-50)}" y2="${H-30-(98-97)/2*(H-50)}" stroke="#b8954f" stroke-dasharray="4 4"/><text x="${W-80}" y="${H-34-(98-97)/2*(H-50)}" font-size="11" fill="#9a6a00">target 98%</text>`;
+const pts=tr.map((v,i)=>[40+i*(W-60)/7,H-30-(v-97)/2*(H-50)]);s+=`<polyline fill="none" stroke="#0e7c80" stroke-width="2.5" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;pts.forEach((p,i)=>{s+=`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#0e7c80"/><text x="${p[0]}" y="${H-10}" font-size="11" fill="#5b6b79" text-anchor="middle">wk ${7+i}</text><text x="${p[0]}" y="${p[1]-9}" font-size="11" fill="#13212e" text-anchor="middle">${tr[i]}</text>`});document.getElementById('trend').innerHTML=s+'</svg>';
+let d=6;document.getElementById('adv').onclick=()=>{d=d>=10?1:d+1;document.getElementById('day').textContent=d;document.getElementById('dbar').style.width=d*10+'%';document.getElementById('dbar').style.background=d>8?'#9a6a00':'#0e7c80'};
+const g=[["Kickoff and transition plan",0,6,1],["ArcGIS Online content inventory",2,12,1],["Recurring products reproduced (parallel run)",3,14,0],["Widget inventory and ExB design",12,20,0],["ExB build in staging + accessibility",18,34,0],["Acceptance, cut-over, WAB retired",34,42,1],["Steady state: weekly/monthly products, RFO, Task 2",14,100,0]];
+document.getElementById('gantt').innerHTML=g.map(r=>`<tr><td>${r[0]}</td><td class="g"><span class="gb${r[3]?' p':''}" style="left:${r[1]}%;width:${r[2]-r[1]}%"></span></td></tr>`).join('');
+</script>
+</body>
+</html>
