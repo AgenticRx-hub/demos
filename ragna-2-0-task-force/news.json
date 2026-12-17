@@ -1,12 +1,21 @@
 {
- "updated": "2026-12-17T13:19:17.267Z",
- "digest": "30 AMR headlines in the last two weeks; most about r&d (4), regulation (3), one health (2).",
+ "updated": "2026-12-17T22:12:31.622Z",
+ "digest": "30 AMR headlines in the last two weeks; most about r&d (4), regulation (3), surveillance (3).",
  "items": [
   {
+   "title": "European Report Calls for Farm-to-Fork Approach to Combat Antimicrobial Resistance",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3k1QWVON21ZUHdMVWdnTE5LeDkzd2NSbkpDU09XV1JVaUNRb1Z5Vy0zeG1YeGVIWUNOMERWbnY3OXhzWGtOMWpaZHVOUTRhMkVtQUY4TE5tbGZIWHFKVFNUWHVXYmVzTmowekhabFU1Q1A4SGpUWUt6aW5zQmVSNWRGNHhPX1FWYjQ3TExSZ0ZwY1JRZ1hrQ1ZfNmNtZzY4MzhfTDZWajBXLXcwc1VXaG1McXZZMy03TXJKcURZRElVQQ?oc=5",
+   "source": "Quality Assurance & Food Safety",
+   "date": "2026-12-17T14:00:00.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
    "title": "Antimicrobial Resistance (AMR): Growing health threat no country should ignore",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE80dmRCVmkxRnAzeEE3UzY2V1ZNR0pQUFdmU1M4M085dmlBV1ZvTDJYdVRJTFZIWnpTRnJtS2V0TGhsZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVNjYkxKYVdUb0N1YW4yeEp1NmZFT2FjOWhVRXFuc2I5SjRkNEhQUHp1Q1drX2pVNVo4ak1ES0ZoNjRJYXhfdlBwejFLQzNYWWswcVItcXNnbEZOcXo5RnhyQW5qdjhFMFY4SG55U3hEVUN3YlYxYnBYMHMwTzFrVzFmN0xOZmljTU1mTVdxTWFVdVpRVnpFS2J3?oc=5",
    "source": "The Sun Nigeria",
-   "date": "2026-12-17T09:01:18.000Z",
+   "date": "2026-12-17T09:03:46.000Z",
    "tags": []
   },
   {
@@ -58,6 +67,13 @@
     "Regulation",
     "R&D"
    ]
+  },
+  {
+   "title": "Kuwait CDC wraps up national workshop on outpatient antimicrobial IV therapy program",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYmUzQlY3emZoRlhLWW01YnQtcEw0aHBNeC1YWjVXLTN6YUJiZVVlOEJrTHd2bHdoUTE2bzE0TGJZc1BHU3Z6LXFRYjBmTE5KMk9ZSG1zRW04T2h4Z0NCdmlkUDYxSldldTVOZVNHN1BQcDhvWUI5Y3hxR19JY24xQTl0eWp1cDFQeE9YS0tpVktnRldGMHVnWlpNdjlwTUxYZmowRHVnMWJKU09aVWVyLWRXZXBfcFRDalBtblFjNFN6My0tS01uZjRn0gHOAUFVX3lxTE9XNExTb3FGbXFXMWd2eWVyS2NTeWN2QjlFcmRfVUFOWmIyMXJPRDJXUEI3cFBDUHhIdUZBc19aenM5SElOVW9IN2QwaGZ6YkswSzZRTmpXeGhMR3ZGeHZ2QzN3LWNkdFp5aU9RNUhrZmxWeFZ4czZJWVFRQlRINm9CMnZ4dkMyY0hzS25rbnhZZ0k5WEl2b0dWd1ZYY1lIQUlhamxiQllvcjN5dXVINjVnNjAtU29LZlktOVJpUGQ3Y1lOTEZlSk5DSFRCSWRn?oc=5",
+   "source": "Kuwait Times",
+   "date": "2026-12-16T07:45:32.000Z",
+   "tags": []
   },
   {
    "title": "Ethiopia Mandates Antimicrobial Resistance (AMR) Training for Health Worker Licensing",
@@ -217,20 +233,6 @@
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Mb2dmOFo0M1RiSGkwTUJuX01QajIxODN1WXdOZzZNTHM1dHFGUUhTbUhseEVJR29qaW1r?oc=5",
    "source": "Howl.Link",
    "date": "2026-12-15T09:06:01.000Z",
-   "tags": []
-  },
-  {
-   "title": "Made in India, built to beat superbugs: New antibiotic Zaynich launched countrywide",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmdGTmVSaDFCaEFoSklBdDN6UXRJc1FsN0V1Ynh4SkhqWjBYdTNkOUFibjFhNFR0ekxQU2k2V0x5ekY2SGRhTEVDa3lyRUhYdFBkcmQ2dmtFUThDXzVwdHZocGFrMXNTUVN2cFdjV2JkcU1WTlhyUXgyS3RXcUVfVmhGU29EWVVIRnRJNlZrNUJpT3gzTFRFcV9kRjh5VmxObFpCaEVDUE1sb0N3c3MxZWREaGkwMDdX0gG-AUFVX3lxTE5CcDBCS1M0b01qUXZyTnh1dHo3UGt0SGJYWFBlUXMycEJNTzRNc0FESkRJN1U1Y3B2MWtvcWVWY0docmY1WDZWSENyTlpCTUswNlZlaWhpY0JGVzBvc3Y4VkM0UGZtM0c4NEtiZTN0dlo5MHU0U2g4RmEtcE8zOXlEWnYyMGQ5N0JJRXFCcmpHZlZWWXBZUGc1SVEwSl9QUHpTOEZxLVBNVzREZmNES2cxbUROYVpsMFFKVUNaVGc?oc=5",
-   "source": "India Today",
-   "date": "2026-12-15T08:04:49.000Z",
-   "tags": []
-  },
-  {
-   "title": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR255STBJRUJHMjQ4Um9zZGxPaHFxZ3ByY2FTejJ2N2xaY25YQXpHa25rSEhyOG55Y25OX0VmQTJrcEljckkwWWhpZmpYTTRJeXlQRU04TDZiRnhpTEdCUVNDNVk3T0Q5c3FmQlRVT2dKSDJZWTVBUmlfS3I3alRKYVIyczBoZXAxZHd4MHhyNjk1T2tyUWRmVXFoaTdXUF9NOUhZdDVDNy1TRUxIZFBfR09ZelZLUkpPN2FNYTBZZGc5NXpiZ29La3lR?oc=5",
-   "source": "Australian Academy of Science",
-   "date": "2026-12-15T01:45:56.000Z",
    "tags": []
   }
  ]
