@@ -1,7 +1,28 @@
 {
- "updated": "2026-12-18T12:55:43.356Z",
- "digest": "30 AMR headlines in the last two weeks; most about r&d (5), regulation (3), one health (2).",
+ "updated": "2026-12-18T22:07:05.946Z",
+ "digest": "30 AMR headlines in the last two weeks; most about r&d (5), regulation (2), one health (2).",
  "items": [
+  {
+   "title": "Bacterial Resistance Mutations Can Change One Another’s Effects",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUnhiUXA1Smd3OFlJN2hSOXhjckNnZXJ0UW45VVVLaTZhUzBkby1BRlhaR2I2NWF0RkxXbkJNRmxYNjF4Uzh0eDl2aU9yU0h4UjNYb19fUDBsZGlIM2ZBa0ZkaXQzcDZWZVhsdk1wSXdNZTVzc3hwNGpiU0kwQVh2SEhNSHBIR2VibkFmUVFUUjA?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-12-18T19:43:44.000Z",
+   "tags": []
+  },
+  {
+   "title": "WHO urges people-centred approach to tackling antimicrobial resistance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpYc1FLajdqT0dCMnZzYnQ5dEpENnhWeDZEbUFZUG54MUlET1l0MVhZMHpiRUJXaUkwM2c1RFRxNFZHNlhTSm5vekJVZ3JMcW5iYklwak53VW1rMEE5anlyZDRwN2NxV1h2ZmM4WGdJSV9lMk9NTHB6eVN5Z19SbFZQT3gwUjhqX1d2QzNHanUwc1A4c1M1R3FsSU5JOTRY?oc=5",
+   "source": "Tribune Online",
+   "date": "2026-12-18T18:58:34.000Z",
+   "tags": []
+  },
+  {
+   "title": "AMA warns of antimicrobial resistance after salmon pen antibiotics",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUlwcnlnenBWeVZBdWY2UmhQUDQxbkgxX1M4T0loaGhKSnltV19ZenExTTNJdUJBZDBybk9fZmxBbGxIUWJMNkZOZmw1ZnZKWG9QVXV6YTcwRnRpRy1KempUbmxYX3UybG9KRDBfUDZQU29rd3VUSGNMNGVuX2dlMFJhcmZMNFZBT3hqR0tuVHdPR0VmUkNyWWNkcFIzbE5lYW42ZjZXSDZwX2o2OUc0MlkwNGx4QQ?oc=5",
+   "source": "The Saturday Paper",
+   "date": "2026-12-18T13:00:00.000Z",
+   "tags": []
+  },
   {
    "title": "Drug-Resistant Klebsiella pneumoniae Raises Hypervirulence Concerns",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSTJGVU1mYTJ0NzMta2p5RlJZZm1QeXlqYVliLW51ZHktdG80R1FRSmRBamxZOTdoeGVFYU9zLWpBZWlrVTdCZDU4NjQ3VUZRbzFqX19MazVSRkFhaXoyNU1OemJIVUFGTERCcC12OGJLdVhaYlFaNjRrQjBrRGRkQlhNc1dhVUxkQ05uY3hkQW5BX3F4NWRDdW5SM3k0VTAtWFh4VHhPeEhuZ04yc0VvYThSZklMSXN1S1NPU2dZeHVQSXVHdVB3ZG5TeUItUQ?oc=5",
@@ -10,10 +31,26 @@
    "tags": []
   },
   {
+   "title": "Infex Therapeutics wins GBP 1m from iiCON to run early-stage antimicrobial resistance platform",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0FJSk1SNE4xcmRzQXdHYlBMVUwzaEtuczN1b2pzbndyOXJLQXNCQ1NoUlBVVWJDendKS1MyVHRhSVk3cDhuNFpCdldzeWdNTklvNkZ2RXZualNzZElvQzVPdFpEQWs1TlIxNFZmWmg3dWR3WHNsV0FlVzBOTGh5cG0zNWo?oc=5",
+   "source": "AllSci",
+   "date": "2026-12-18T09:47:16.000Z",
+   "tags": [
+    "Policy"
+   ]
+  },
+  {
    "title": "Men Saw Gonorrhoea Resistance as Serious but Distant",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2N5OHB0Z215Q3MwNDQ0bDhSVXRFTFhkNlp3UVpmeDNIN3BkUlJaejVqTzhIdUJBRVdna3pyb3k5OWdPRlZjekZtaTBBTmVvdzdKRkIzUHRKVE1aaDE3N0VGRF9VMW9kYnp3dmtXZ1dHR1hXTlY4a0N2eXhKNFhCOExYTQ?oc=5",
    "source": "Bioengineer.org",
    "date": "2026-12-18T03:42:58.000Z",
+   "tags": []
+  },
+  {
+   "title": "Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5",
+   "source": "CIDRAP",
+   "date": "2026-12-17T20:25:54.000Z",
    "tags": []
   },
   {
@@ -66,13 +103,6 @@
    "tags": []
   },
   {
-   "title": "Functional genetic landscape of antibiotic sensitivity across the pneumococcal pangenome reveals conserved and lineage-specific vulnerabilities",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nRnpJMnZSN3M3dVR1b2tRMXZyQnh5SkhOR05ReHpkVG1vSTRJeUlQRm1PTzUzSjloZUlYU2JCTDhSMjlHS0Q3N2kzQUNuU3VXTDJpSWgyYkZ3UFJKcHR3?oc=5",
-   "source": "Nature",
-   "date": "2026-12-16T16:46:14.000Z",
-   "tags": []
-  },
-  {
    "title": "Meet Zaynich, first FDA-approved antibiotic developed in India",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN21Vb20taUM4ODdJS1QwYmNFOVNOOFZuMERvNVp6R3dCOXVYX29Cb1hVTXpkVWljVzhLVlZac2E5QnJxYklTVnNsMmVnNnFFd0pidUlMSHZRcDV2Z3FaTFdNeTQwLTFDN1JIY2VXTXBqbFZlQS1BTHJqbl9WSUtNWkk0WG1zQTFSc25mbTRNRVlTVFZVaWlyMnlIQUE4ZWRuU1lHSVNnQTR0R1R0bkFDZ3FCdE5PMnZOT2cwN0pIeng?oc=5",
    "source": "NewsBytes",
@@ -81,6 +111,13 @@
     "Regulation",
     "R&D"
    ]
+  },
+  {
+   "title": "About the National Antimicrobial Resistance Monitoring System (NARMS)",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbS14VFBpTjhNbjYtTGNubHE2NExHcE5NcnZUejE1SnRsa3dGVmhMRHd3NU9LNFFhMzlSdlpxQ3RzMEJhSFFvMGtxVGR6SnlrU2Zvbg?oc=5",
+   "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+   "date": "2026-12-16T08:00:00.000Z",
+   "tags": []
   },
   {
    "title": "Ethiopia Mandates Antimicrobial Resistance (AMR) Training for Health Worker Licensing",
@@ -128,9 +165,9 @@
   },
   {
    "title": "Online scams, antimicrobial resistance, LTU project in focus at Dewan Negara",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONHZidjZWZzRheXZFTWVCZUlzWWtqN1l4b2RtMFJiblJkVlJlODdBUmdUWjNNcXk5emFyMjd3WFV3YXA5d2NnSUY5SWV4Q2trUzhuNWpMSUpaZ0s5U1RJem1ubkhOcWZsNTcwSkcxTW5zR1RXYndtTzhiNW9aOXV0cU5HZDBoN2FPTlcxLVhPUFpoeVdNTE4zSnd1NUptdHZPWUhpT3FKS2ltb2czTjlxVWJUTzRGQQ?oc=5",
-   "source": "Newswav",
-   "date": "2026-12-16T01:26:57.000Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckhPS1NyQkk3UUg2VG5LVzBCSmtYSW4zQ1Y1Y2ZaYTdOdFFXeUhPcjVDVG9OQjlMOWt6NzhkcXJ2RmRFUzhCdWlhNE1mMVIzdzRaQUlldVRPUFNSdmJ5VkNVNkQwTTF3UU9nUFFxRFg4amRKY0c3ajNuOFJmOEFZVE5NWUZ1M2ozWGxGNGxtZS1CQ1hSNFRxd1BCUVlFS2JreEx6Mkx4bjRJTUt3bk53aUw0dXZtNmUxRUM0RjJBTS1ZQQ?oc=5",
+   "source": "The Star",
+   "date": "2026-12-16T00:31:00.000Z",
    "tags": []
   },
   {
@@ -166,13 +203,6 @@
    ]
   },
   {
-   "title": "Wockhardt Launches Made-In-India Antibiotic Zaynich: How It Could Help Fight AMR, UTIs",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeFhCLXU1b3ozV2lNM3o5SmRldllzSkpHOXFTUmNmcmVQUGF4V09rRFpueEVySTloeHA4TFBPcWRjYWNlX0xUNDhRWmtBcU5NY0JNWEhQLXhNMm01d0FvZ1l6VjIzMXRuTWZBQ2Rvc2dPdVZWLVZNWlpHQzIyeDkwT1ZIdFExemNhUE8ydVc0WExTZ0FWd0NwdGdzNk1NZnhtdEtZZUZUZGpndWYyamlkMVhaSFZfbVBqOFlmcmtwMlZTV0gxTlVKMjNvR3k5RlZ0TTk1SnFUUnJYUQ?oc=5",
-   "source": "Health and Me",
-   "date": "2026-12-15T14:11:01.000Z",
-   "tags": []
-  },
-  {
    "title": "Newly Developed Indian Antibiotic Offers Fresh Hope In The Fight Against Drug-Resistant Infections",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXQtUGtabHZXeFZrMHJIdGc4bFQ2bzNLT1pLbFM0ZkN4OEpaWlNWblF3dUJ1RlhpZVRHTzNMcExRanFqMkZOa3F6VzAyUmhzTXF2azVPQlJETFBYZXBLMXdFM2hPbk9ERVh1ODgyNGQ4YVZ0LW5MUmx2Wnc5M05OdkFEUzFHb25DaHU0aGJLaHNEOHg2cTZZT09IRkZtVUQ2ei1VTzJ5d29nMGs4bzlDb2FMUWtZWS1lbGVMemNILWhuY0NkU09ra0daalZBcXRiY3FZd3R30gHbAUFVX3lxTE1SSElBUm92R0lNUEktNlNOaGdjREp2U3R0WUhkRXZqRDBQb1lvVnVZZHVoZ2V4WXVWU0Y3NVB4WHhaQVRjVTF3YmxXSzdxMGJNbVhsYm5xUkstM2k4cHBydEh0TVJhODRLcEtNOTYzWWJpN2RQU21TYjRRUWRJcVpfZG1WZ2w2ZTJ0MzlDem9QWC11clpVU1l0VG1lSGNSa21ucGpkdGtmbWNrMUJvdGNFZ2c3a0FHU2hKNHRoRGpmQTQxQUhmZ3VDZmRGRWI3WHRuMXU1TmxaWFNLNA?oc=5",
    "source": "Free Press Journal",
@@ -202,37 +232,6 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODdtMGMzWkYwTDg0LTM1YmxCcnhUUFhvc2w5UzdFV1RRUnR2QVJLVXlaY1l2M0FMODZkSDBZU2FmSERjbzNRdVZIdkxucmtCVC1QM2QtbV9KOUR2THNTVkpCY0Y4clFmdmVoeVFJblRzN3NhbFM4dmI2U3pNTlhmU0l5Q0pncnJnekM0UHk4MTNFdw?oc=5",
    "source": "Voice of Healthcare",
    "date": "2026-12-15T12:30:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0NOM2hBWGRzZlREMWExOTNsbE1kMTNGeVh4UnZ4VHE2bmZNX3diTHcxZUI2Z2ZlREZxQV9ETW1qVnRmS1YxaWtjMTNGU1RkU3paVkVsRUJMaVJ4dDQ0UFBvblpVN1huY2ZjeFlfNkQ0d3FleWdsQ3hwUFRpU1RQRTVoNHJZWURSVzk2RXNDaTk4WWY1dUdNcDR6QnNPaHFjNUZVM3F5cTk3aFAzcmdCNE9lMGVCVVUxYm0tRk1iNHQ?oc=5",
-   "source": "EFSA",
-   "date": "2026-12-15T12:00:00.000Z",
-   "tags": [
-    "Regulation",
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Wockhardt Launches Zaynich: New Antibiotic for Complicated UTIs",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjNNY0hTR2FQdTZwbV9LMmh2U0ZVTTNsTFlvVmdlOTFOc29BeXZWVUNYWWw4dl9aWkM5aGdDem1hNDg5MGh6eUpFdE53ZDk1bTBKSExJRlE4NEtyRnM4bEV1cURIXzFWSFFGVFpmcG9DbXcyMlUxYTNHbmFiOUhfaGktNktMNGxCdTB4Qy02ODg2eENzdFlTdTlRaGxuQnF3RjI2NVFFTnN4eC12OVZ3MllQLUTSAboBQVVfeXFMTnpvSldiOWZzdzJadmthVGxaWllYWjNGVjZ1VW9NNm9FSzYybFRxeVdPM0h2bFhDaTdXeUFhTk15OGxXUnFmRFFpaHRtUzR6R2h6czRqWVVzZ2s5T1kxeGhVMlVuZjl6MjA0VHFMSWNjZ0VDRHVucHBCVjVBVW1lem9zQzhEb1lScDFPVTctSGlYNWRUbFRaZkxRSDJKdWVFQ0VTTlBSWU9IOUFyQkJMM0w5V0RoMHI5R3N3?oc=5",
-   "source": "Rediff MoneyWiz",
-   "date": "2026-12-15T12:00:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "EU Agencies Link Antibiotic Use in Poultry to Drug-Resistant Campylobacter Infections in Humans",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMEEzLXlCMGI4cWJuOUZJZkgtOVZtVjBaQUNvdTBYT2MzTFVVeEN5dURzWm9HcXlpV1RxVTZpSWY5RUtQWTZoeTR0d2dpRlJuZ0tWdnV0bDhmY2NRaE45Q2RjbWJlZzkwa1AtQWJqLW84b0F5ak9CbWthTmJidllaV1N3OWJOZjlqWlkxMlFncXVNZkNRdFBjSkttYlhGSXlTSC1hWjlMTzFOaFJLRjB1LVh5SVlTelR5TFRjRnY4dGg0eDRjcld3cXJwWC1XZ2U3VzdOUA?oc=5",
-   "source": "Food Safety Magazine",
-   "date": "2026-12-15T10:00:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Wockhardt Launches Zaynich Across India, a New Antibiotic Targeting Drug-Resistant Superbugs",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2FVVmZLVnJ1UHZBWUdHcktObDhxallwSG1tbFpoVzVkSmE3TlJSTC1BVTc1a1JLV1VvLVR6UW9vZXhCd0l5dXg3dklzQVJDSTcxc2lxN3hEYmdiQXd6Z2tvRlpNUjRDcHpVY2hFS3U3SVZtREdDcTN0NkdYM0M0c21QRXZPNjZwbnVPRW1vM3BZTkJ2ZTZZYlpxMG4?oc=5",
-   "source": "https://ascendants.in/",
-   "date": "2026-12-15T09:34:04.000Z",
    "tags": []
   }
  ]
