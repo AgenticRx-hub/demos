@@ -1,12 +1,33 @@
 {
- "updated": "2026-12-21T15:39:08.275Z",
+ "updated": "2026-12-22T00:44:21.401Z",
  "digest": "30 AMR headlines in the last two weeks; most about one health (3), regulation (2), r&d (2).",
  "items": [
+  {
+   "title": "Antibiotic resistance: Are we looking at the whole picture?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYnpaSDh0d2RhRWkxTWpVYnlkU2lYZXY2aUx3ODdUUWVheWtqWVdneEg1OWhkTzRFYUE3YmpVT29CY2hXMGo2X2pPTjdmcl9fWXFFRXJIV2FtRG52dGp6eFpkUVpWUzlqQ2ozUGVyWG12VVBDc2tWWHl0MGwxTzhFbUYzVGljWURBWGw5VC1UTzFQNDAwMEhrSg?oc=5",
+   "source": "The European Times",
+   "date": "2026-12-21T18:17:00.000Z",
+   "tags": []
+  },
+  {
+   "title": "Wartime heavy metals can drive antibiotic resistance in wound bacteria",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcEYtcFZIQmxRbkVFeXBKNjNnLWNyUmJHQV84U2dJaHE3VFNOOVdrMXNHTGF4bnJSNEdXMjdja2R0V1MxaUZQNERScXZGNV81dm9CSVVpY2I0cEZfalBtbzUzdXdJWERLODh3T3NpMDZqZjN4YWVvS0ozMFVEVnc0d2VBMUNmOVkwN0pma0RhSmp6cWIwVmhyU05OUktYN1YzMVRVVFFpeEwta1N0RTFaeUNrTnJCVWZTZ1E?oc=5",
+   "source": "News-Medical",
+   "date": "2026-12-21T16:40:00.000Z",
+   "tags": []
+  },
   {
    "title": "Can Machine Learning Predict Antibiotic Resistance Before Culture Results Arrive?",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNODdDRnlKbU9YY05uT3A4dEtrYW9mNTNQNHFTenZfbC1iWjl3RTNCU1FJVTllb3k4RkJUSmFIdUc5blBrWnR3NHlsMkRVc0JEVFhoNnJJTzVpNEJLU0NNVDRuUlpLbVlfcnRyMEZWQU52XzNISFdBcmNqdEs1anNpRlZKelVRT3ZHUWltU0I4VkNBOXRlUVdwN2ZaOVFGd2d5cElLekZic2hqbFh3WjNYQlJKYmQxdi1NOWIwYldoRW9lMnFZX1ZzX0JOMW9sR3IzbVJQVzB5VlliX3VE?oc=5",
    "source": "Infectious Disease Special Edition",
-   "date": "2026-12-21T15:29:54.000Z",
+   "date": "2026-12-21T15:39:35.000Z",
+   "tags": []
+  },
+  {
+   "title": "Genome Mining Isn’t Failing: We’re Just Not Turning the Genes On",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWhxT3VuWUZwOEhhQ2pNdE5sTzFTNEtkTmhrMUtQcHZFemVjbmpVMGlWRUZzSC1FNDZQekcxZENJalFvSGcwcGlINHBlQVI1RlJUanNNbG1TV1NGLWtkc1FLaGxydi1reWg5QjRYVFRjNWIzbkh6VGk2WWFzUTdCZWo2NGl0M01Rek41TURxUHpWYkRzYnF2MXloQnlQT2c0QVFmVVQtRkdqbjlXSUNuVlpYZHozNnN3cjc0VUktOUVWWDI3MXBHQQ?oc=5",
+   "source": "Infectious Disease Special Edition",
+   "date": "2026-12-21T15:39:35.000Z",
    "tags": []
   },
   {
@@ -45,7 +66,7 @@
    "title": "Plague Review Finds Resistance Rare but Calls for Broader Surveillance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNlFlVHQydjdENDVUZGFyYU44bERTWHgtUG5QX0hYYy03QXVVdlBtRW95MWxmUEVvR1NFcG56YzBsS196aUNLQ0lkQzI5dERMSHlWa3o1aGE0ZlVNRlRlWHJNQVMzU3dFbERzS1NCbDdQa1VkQkM0VnRyb1UzSWV1T1FvYmdNQ0I3S1BpLVQ2UEZkQWZVNVJpSzlLSQ?oc=5",
    "source": "Bioengineer.org",
-   "date": "2026-12-21T11:06:35.000Z",
+   "date": "2026-12-21T11:12:24.000Z",
    "tags": [
     "Surveillance"
    ]
@@ -95,13 +116,6 @@
    "tags": []
   },
   {
-   "title": "Strengthening AMS in hospitals serving deprived populations via international improvement programme",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMjk3V3hXa2FUV25ITHA4RnkyRFFlejBCejdhT25PMi1QaUFOVzliZ01LeFQ5R3EwWW9IakdlSWR0VEZQNVB0SF9ha3c3Wm5BWTgyWmF1Q3dwN2FocHpKZWRack1UREhsVmtBaGpaR1JYTEZxSlVQVFRLNDF5dUI5b2c4ZDlfSTBkSTBzclIyUVhPcDh6ZmN0M280STFmM0ZtdDBZWDRkeFlfLWdyMFJlLTd3aXZ0ajlaRWpDampKZ3JBMGp5QzhCc0Q0cE1sVTJ5dTJudGRyVlRlaFNZc2x4NzdZbUpHNk9Ib180ektxQTdMRE91NWtKeUd1bzk5UlJFTnRmZDNiRHdlZGZGSWc?oc=5",
-   "source": "Hospital Pharmacy Europe",
-   "date": "2026-12-18T20:08:46.000Z",
-   "tags": []
-  },
-  {
    "title": "WHO urges people-centred approach to tackling antimicrobial resistance",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpYc1FLajdqT0dCMnZzYnQ5dEpENnhWeDZEbUFZUG54MUlET1l0MVhZMHpiRUJXaUkwM2c1RFRxNFZHNlhTSm5vekJVZ3JMcW5iYklwak53VW1rMEE5anlyZDRwN2NxV1h2ZmM4WGdJSV9lMk9NTHB6eVN5Z19SbFZQT3gwUjhqX1d2QzNHanUwc1A4c1M1R3FsSU5JOTRY?oc=5",
    "source": "Tribune Online",
@@ -137,13 +151,6 @@
    "tags": [
     "Policy"
    ]
-  },
-  {
-   "title": "Genome Mining Isn’t Failing: We’re Just Not Turning the Genes On",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWhxT3VuWUZwOEhhQ2pNdE5sTzFTNEtkTmhrMUtQcHZFemVjbmpVMGlWRUZzSC1FNDZQekcxZENJalFvSGcwcGlINHBlQVI1RlJUanNNbG1TV1NGLWtkc1FLaGxydi1reWg5QjRYVFRjNWIzbkh6VGk2WWFzUTdCZWo2NGl0M01Rek41TURxUHpWYkRzYnF2MXloQnlQT2c0QVFmVVQtRkdqbjlXSUNuVlpYZHozNnN3cjc0VUktOUVWWDI3MXBHQQ?oc=5",
-   "source": "Infectious Disease Special Edition",
-   "date": "2026-12-18T08:00:00.000Z",
-   "tags": []
   },
   {
    "title": "Men Saw Gonorrhoea Resistance as Serious but Distant",
@@ -224,13 +231,6 @@
     "Regulation",
     "R&D"
    ]
-  },
-  {
-   "title": "About the National Antimicrobial Resistance Monitoring System (NARMS)",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbS14VFBpTjhNbjYtTGNubHE2NExHcE5NcnZUejE1SnRsa3dGVmhMRHd3NU9LNFFhMzlSdlpxQ3RzMEJhSFFvMGtxVGR6SnlrU2Zvbg?oc=5",
-   "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-   "date": "2026-12-16T08:00:00.000Z",
-   "tags": []
   }
  ]
 }
