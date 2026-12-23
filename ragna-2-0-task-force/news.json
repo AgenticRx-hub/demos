@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-22T23:14:15.008Z",
- "digest": "30 AMR headlines in the last two weeks; most about surveillance (4), one health (2), r&d (1).",
+ "updated": "2026-12-23T06:10:17.342Z",
+ "digest": "30 AMR headlines in the last two weeks; most about surveillance (4), r&d (3), one health (2).",
  "items": [
+  {
+   "title": "Novel Antifungals Show Promise",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRi01WmowR0hCTmRiajZsUWU5S19DVVZraWgwQ0dTbjcxdXdFQ01JdjJiN2MtZHdEWE93LTBRZ3BHYl9pcFFvdlhLVWtKVVBoR3p0VDZkX2cwUkZaODl2WGNIUlpHdFJNQ1ExVlVLMTRMSkRWcFVERmktSmVoQTc3THVXT2xOaU04YVlPenJXQ19wdw?oc=5",
+   "source": "Infectious Disease Special Edition",
+   "date": "2026-12-23T05:03:25.000Z",
+   "tags": [
+    "R&D"
+   ]
+  },
+  {
+   "title": "Partners Support in the Fight Against Antimicrobial Resistance | OMS | Bureau régional pour l'Afrique",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fVDVuOVF6RmhZdVo3QjBEdUwyb2ZidU9zRUpXbzhCOXpSOVlCLWl2UVlpcmxFd1k2MjhXTGJlM0lFb21oakJXaXo3TkdZMFk5aEdLUVBncDJYV2tER2poQVFqSjQ?oc=5",
+   "source": "WHO | Regional Office for Africa",
+   "date": "2026-12-22T19:42:19.000Z",
+   "tags": []
+  },
   {
    "title": "After Abuja, Nigeria moves to turn Antimicrobial Resistance (AMR) commitments into action",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFdCY2ZuaTBlUkxGdG43UnVYTTNSTDBUb3hMN3l3WnNqRFpNY2pLREN3MWN4Y2tGcFdWdFJERWVLeVVtd19yejNrSG5NY0N3eUpsbTNybV9vdWNHUjltOFR0Z3U2d2VaOTA4M3ZBUzVfaUt1R2ZMNHZhQTdoM2pPXzRIbGV1dkwtZGd6Zw?oc=5",
@@ -45,6 +61,15 @@
    "tags": []
   },
   {
+   "title": "Discuss in the light of global health security why antimicrobial resistance poses an asymmetric threat to developing nations. How can international mechanisms ensure equitable access to novel life-saving therapeutics? – GKToday",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMlVMQ3lLUk1BVHREa3dqN25GeExSM1IxRE1hNlJudDJLbHVzRUNwSzhFRldQbE93UHh4Vzc1bUhpclc0SEJCamw5MGpiU1BxcTNINkFSZ25jSnB3Y0N3dE9QcG5QNExXUUdzbGlnZXFPWlRUM3F2NlBWYmJxbkEwTnNDekpjN2ljdzBaQUpiVE5aMndhazlFeEdjV21LVTNPQjNJTGFNYk5uYWljV295Q01vQlZySEk4NHVQY3J0aEtCNy15SDRBd2tMMFoxdDN0SnBFOF9lYi1HYm85QnZwelJJclRSRzlubVZ2X0R5TnpEcGxCZWstYzZPZHBwMUp2aG5kZnJsdkRPU3ZzQWhHSkx5akowSDZmX0VhYld4Zi02enNuTzRFS1IxRVJ0bDVHSkpnR2s0cTFSTnR2QUt6WERQMnR0QlIyWnc0X0FZR3NuQ2N3dDFVTUpR?oc=5",
+   "source": "GK Today",
+   "date": "2026-12-22T11:29:13.000Z",
+   "tags": [
+    "R&D"
+   ]
+  },
+  {
    "title": "Tinubu Orders Annual Reports on Drug Resistance, WHO Warns of Over 1m Deaths Yearly",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWVOeElFWDJMSEVYa01FV0tZWTlmcExCaUlNLXVJNTYydDhJWVN1d3Ffdnk0YWdLbHdrdmxxa3E4Si1IWWNjMjVVcmdSdUphMVhKN0NaV2lxODIyNy1ZdjY3VEpFbWtJREM5Y01kOUNlT2NPc2hTcTdmck9oX3R3bVNWM2xlVWRkT21nemhtWTRNeHl3bThVWjZGa1YzeVRxajljNVNxdzFJOXFTZXJMVHRLNjZzeFJBQTFKZkV2RQ?oc=5",
    "source": "THISDAYLIVE",
@@ -65,13 +90,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd09vdzAwQXllZDBiaVdvZmx6QXFkZnNLbTdlbW1SaTloWi1rbFNabnZqZTFUYjZJX3RMbmZmVDE2ZHVhVjRMdF9HNEJZQ040SXlCbU1VcVJTTmF4cmhINndSVzhWLW5TZTFCYWxBOHJPSnJmVzQxZDE1WHdhc014Q2Ftd3RaRVd5NjJtOXJ6M0FSb19MMUIxLUlxeXVRLW1IdldtV21HQ0NBd0k?oc=5",
    "source": "AP News",
    "date": "2026-12-21T21:53:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Health Ministry launches World AMR Awareness Week 2026, calls for responsible antibiotic use",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmUzWGs5VnFWR3I2ajBOTWl1YzBCNXhwSVY2QW1VMkxua1U1bmNub2hoZExJU3loQmJwUWEwR0Fxc2dkQ0tVeWxSdl84NXZISTY1UHB6bTlIdExxM0l3UG9IQ2pJZU0yOGoxQ1lSQUlmblNXOElodWRVZUVRLUluRkpkd05teWFTb1h1Qi1QUTZVcUJFU1hpWlIzLXpYTmkxNE9aSkhxRGJnM0ozQVRGNkNSNFJsanVY?oc=5",
-   "source": "DD News",
-   "date": "2026-12-21T19:48:36.000Z",
    "tags": []
   },
   {
@@ -197,13 +215,6 @@
    "tags": []
   },
   {
-   "title": "Patient Advocacy Highlights Challenges of Recurrent Infections and Antimicrobial Resistance During World Awareness Week",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOE9KVGRWa0RBeEd1Um83MUpENEpGeEExYW1yQmwwRjR1TkRhQUdrOXlPcGRKWVBBNmd0dFdfcl9jdmZ3VmNZYURuODR4Z3puZ210dEhCbmtGNFFQWlRjYV9QSktHYWtWZktLd1JfX0JOcUY2dzdUVlhyaER1UjJzVkNla1hPWTJPY2xzRHNhb0NHeFFkZm9Ea3NJS0JrN29XYUQ2RFUtMURQN2J3NTNVTnJBTVVpQ00tTklJRTFYXzVfd2t2eVVsaHNNbmh5VS1uLW5ROWFxaWVrUGpkWjFqZw?oc=5",
-   "source": "GeneOnline",
-   "date": "2026-12-19T22:00:36.000Z",
-   "tags": []
-  },
-  {
    "title": "AMR: Tinubu Orders Yearly Progress Reports From Ministries, Agencies",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWlhaFVNRFRGNnlTNTBPZHNaOU13NmZnM0wwMm5ZdFBtNVpDNExqalZhSGo1MzBXVmc4MkpPdl9kRDFfUUk2N0ZaV3lSc1o4dnJxMHk5aFVsSlZUci1QRHlVa1phanNpalRfeGhvYldXajZJNmt2UDJidkU0b0hKTmNZNzFCbTlyTE4xWHFFUQ?oc=5",
    "source": "https://thefact.ng/",
@@ -217,13 +228,6 @@
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMjk3V3hXa2FUV25ITHA4RnkyRFFlejBCejdhT25PMi1QaUFOVzliZ01LeFQ5R3EwWW9IakdlSWR0VEZQNVB0SF9ha3c3Wm5BWTgyWmF1Q3dwN2FocHpKZWRack1UREhsVmtBaGpaR1JYTEZxSlVQVFRLNDF5dUI5b2c4ZDlfSTBkSTBzclIyUVhPcDh6ZmN0M280STFmM0ZtdDBZWDRkeFlfLWdyMFJlLTd3aXZ0ajlaRWpDampKZ3JBMGp5QzhCc0Q0cE1sVTJ5dTJudGRyVlRlaFNZc2x4NzdZbUpHNk9Ib180ektxQTdMRE91NWtKeUd1bzk5UlJFTnRmZDNiRHdlZGZGSWc?oc=5",
    "source": "Hospital Pharmacy Europe",
    "date": "2026-12-18T20:08:46.000Z",
-   "tags": []
-  },
-  {
-   "title": "Bacterial Resistance Mutations Can Change One Another’s Effects",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUnhiUXA1Smd3OFlJN2hSOXhjckNnZXJ0UW45VVVLaTZhUzBkby1BRlhaR2I2NWF0RkxXbkJNRmxYNjF4Uzh0eDl2aU9yU0h4UjNYb19fUDBsZGlIM2ZBa0ZkaXQzcDZWZVhsdk1wSXdNZTVzc3hwNGpiU0kwQVh2SEhNSHBIR2VibkFmUVFUUjA?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-18T19:43:44.000Z",
    "tags": []
   }
  ]
