@@ -1,14 +1,56 @@
 {
- "updated": "2026-12-23T06:10:17.342Z",
- "digest": "30 AMR headlines in the last two weeks; most about surveillance (4), r&d (3), one health (2).",
+ "updated": "2026-12-23T13:57:27.932Z",
+ "digest": "30 AMR headlines in the last two weeks; most about r&d (2), surveillance (2), one health (1).",
  "items": [
   {
-   "title": "Novel Antifungals Show Promise",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRi01WmowR0hCTmRiajZsUWU5S19DVVZraWgwQ0dTbjcxdXdFQ01JdjJiN2MtZHdEWE93LTBRZ3BHYl9pcFFvdlhLVWtKVVBoR3p0VDZkX2cwUkZaODl2WGNIUlpHdFJNQ1ExVlVLMTRMSkRWcFVERmktSmVoQTc3THVXT2xOaU04YVlPenJXQ19wdw?oc=5",
-   "source": "Infectious Disease Special Edition",
-   "date": "2026-12-23T05:03:25.000Z",
+   "title": "Antibiotic resistance market to reach USD 12.72B",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNUxabGtSVGpqVFRvdWY2cTZTa1ljX3hpV3FYclBWbXdhWkhfNnE0RUllZzkyLVNpejJkR0hTNHdiOUdTVnhjeFpWQmx5MlJGOGtHdEpsdkt2RzgtMmNaUDJuWVdZVWwzenJyZ25VWnhDX09rMkJIZUdYZjM4eXBoWWlB?oc=5",
+   "source": "Medical Buyer",
+   "date": "2026-12-23T12:10:53.000Z",
+   "tags": []
+  },
+  {
+   "title": "International group created to tackle antimicrobial resistance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenRnSGp0UmJNZ3dibGZfNmhxRU5ZY1NMX1FHdUpCNDJsVGM1b0dJMkN3a3JiYmNsYU9LR3BlMDdxMWtSME1ISUtQSmtIOXZmcGlBYjBCbWtLbVpEeHRzSkZBT3AxaGVQSXZwbEZKVzBiMHlCcENPS05wMzY3Y0tQMkRWSzNfZ2xhc3VMX3FnSGtIQ2VRTTZnT0pHUnQ?oc=5",
+   "source": "Ветеринария и жизнь",
+   "date": "2026-12-23T10:26:33.000Z",
+   "tags": []
+  },
+  {
+   "title": "Review Details How Antimicrobial Resistance Complicates Cancer Care",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQThON0JjMWVVaWR6c2JqdjZIa2tZSk1pOU55VUt5dTY2eDZfYzBiNU1EX2xfbHB4VVdMa280Y25rUzgxbmVUMTlZWTR5TGpsQi1LYVdTR0pubzZrNlRDMW4zTHJ0bTViSC1DX0xtbU9aak1ubEZWc3NKYXZ2dHdNdEV3M3RoN1laclAyN1l3dDNmZFcxOTI4?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-12-23T09:25:09.000Z",
+   "tags": []
+  },
+  {
+   "title": "UNEP Warns Of Drug-Resistant Pollution In Nigeria’s Waterways",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUhCbjMtcXloV3hrWkhQa0dEQXFCUUg5WUJubFFYQnVvazBDelJtY293cklPV3IyenFKc0FoNXRCYUlJckNkQUlwVlZfaVFXWGZWT3dsU01Nd0ZnVVBsY204WlhLTlRJY3pUUnlyN1VobTN4c0RfQWpBdFl3VmZNOXNwc1FPTlU?oc=5",
+   "source": "https://thefact.ng/",
+   "date": "2026-12-23T06:43:48.000Z",
+   "tags": []
+  },
+  {
+   "title": "Small acne study finds a more than 30-fold rise in throat antibiotic resistance genes after doxycycline use",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRldMVi1CWmVnOEVQZHJJUm5wdlhxUFQ3cE4zM3YxbXRzYXVJOVl3RG92WUp6VkdnVVltbkN4UVVRQ3F5eE5NUnZ2ZWhSenBUMUhrM25fZTBPVWhRbTFDUkQyZ1NDMHRuT2hQTXZ2NWZ1YTNSTFlvc2VMb1dTQlYya0t2WUh2bk5PZ3hkWDZpeGk?oc=5",
+   "source": "Medical Daily",
+   "date": "2026-12-23T06:30:37.000Z",
+   "tags": []
+  },
+  {
+   "title": "Buying Salmon For Christmas - Read This First",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTF1Um90X1pmRGtsZlhCbG1faTMzcWZETjQ3a2VuLWViUGRqNmZMejM3Y3FxWUtfNmRseVFVbktBeXJqTHo2M3U1b2ZNOXlVbHJpTUxHX21tU09tODFwVE16cGFreVFJMmZ4c1dveC1rS29CMk5na25vTmJ5UUc0MU1SWGUtUQ?oc=5",
+   "source": "Tasmanian Times",
+   "date": "2026-12-23T04:32:12.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu Orders Annual Reports on Drug Resistance, WHO Warns of Over 1m Deaths Yearly",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWVOeElFWDJMSEVYa01FV0tZWTlmcExCaUlNLXVJNTYydDhJWVN1d3Ffdnk0YWdLbHdrdmxxa3E4Si1IWWNjMjVVcmdSdUphMVhKN0NaV2lxODIyNy1ZdjY3VEpFbWtJREM5Y01kOUNlT2NPc2hTcTdmck9oX3R3bVNWM2xlVWRkT21nemhtWTRNeHl3bThVWjZGa1YzeVRxajljNVNxdzFJOXFTZXJMVHRLNjZzeFJBQTFKZkV2RQ?oc=5",
+   "source": "THISDAYLIVE",
+   "date": "2026-12-23T04:07:34.000Z",
    "tags": [
-    "R&D"
+    "Surveillance"
    ]
   },
   {
@@ -40,13 +82,6 @@
    "tags": []
   },
   {
-   "title": "Antifungal Resistance: Public Health Impact, Resistance Mechanisms, and Therapeutic Advances",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNW9BQVYxZG5iTlRId01nMHBwMnJjTXdQN3lQcnZZeXBVQW10eFNUSFRaOExyeXJhcUcxVkFFZlNYYWZpb1J2eEJ5S1VCUzBYV1VqRHJ3dGZBQTk1aWNNR2hzLWt2elA5d252TENDWmZQREZFdkRBeEg3SWFybnpHa0VXWkw1SlhaaFJFaFV2UjhJTXVTcVlrQWJvU3l4eW9FYy1reEstbDBKMXZCWGlNNDhTQ1dDOE9IbUxmUkpwZjFBWGdLRXpiLXBHWU56RnJjWGEya3A4OXBxQTNXRk0xSG9n?oc=5",
-   "source": "Infectious Disease Special Edition",
-   "date": "2026-12-22T15:10:23.000Z",
-   "tags": []
-  },
-  {
    "title": "Thai Clinical E. coli Carry Diverse Tigecycline Resistance",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnMzUXkyemoyQnp1WHI1NUEzWXFibUJLZjhLMm9iSEJVRWc0OG01VFFiLTdHbm9MSlo5RE03cUV1Z3hlT1F2dVpzcks2NEN0c2NhdUN1SmNZeTBOWnhEMFJTTTVwMWd1OU9BX29BejNMblhrV3hzV3IwLUQ4eUJnall0cTFtUVJSQWc?oc=5",
    "source": "Bioengineer.org",
@@ -67,15 +102,6 @@
    "date": "2026-12-22T11:29:13.000Z",
    "tags": [
     "R&D"
-   ]
-  },
-  {
-   "title": "Tinubu Orders Annual Reports on Drug Resistance, WHO Warns of Over 1m Deaths Yearly",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWVOeElFWDJMSEVYa01FV0tZWTlmcExCaUlNLXVJNTYydDhJWVN1d3Ffdnk0YWdLbHdrdmxxa3E4Si1IWWNjMjVVcmdSdUphMVhKN0NaV2lxODIyNy1ZdjY3VEpFbWtJREM5Y01kOUNlT2NPc2hTcTdmck9oX3R3bVNWM2xlVWRkT21nemhtWTRNeHl3bThVWjZGa1YzeVRxajljNVNxdzFJOXFTZXJMVHRLNjZzeFJBQTFKZkV2RQ?oc=5",
-   "source": "THISDAYLIVE",
-   "date": "2026-12-22T05:54:10.000Z",
-   "tags": [
-    "Surveillance"
    ]
   },
   {
@@ -118,6 +144,13 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWhxT3VuWUZwOEhhQ2pNdE5sTzFTNEtkTmhrMUtQcHZFemVjbmpVMGlWRUZzSC1FNDZQekcxZENJalFvSGcwcGlINHBlQVI1RlJUanNNbG1TV1NGLWtkc1FLaGxydi1reWg5QjRYVFRjNWIzbkh6VGk2WWFzUTdCZWo2NGl0M01Rek41TURxUHpWYkRzYnF2MXloQnlQT2c0QVFmVVQtRkdqbjlXSUNuVlpYZHozNnN3cjc0VUktOUVWWDI3MXBHQQ?oc=5",
    "source": "Infectious Disease Special Edition",
    "date": "2026-12-21T15:39:35.000Z",
+   "tags": []
+  },
+  {
+   "title": "AMR: Poor Sanitation, Waste Disposal Worsen Drug Resistance, Minister Warn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcy1lb0xTeXBMU2diR2FuWDJfWGh1WUJQa1JnR3Zvd2FBSWZNUzdMN3puXzhodmc4bG4yT1o0NFg1ZS1JMkJxdnFxZVpzVWNMWkpPYTdxNWVKdWdJd2hJaTI4YXJnWWNQSXlCT2g1RDJNZHd1c2Q3YTZucGd6VlBtNlI2LS1Xd0E3RUhJaExWdmZPdU9KRFQzQTFR?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-21T15:17:17.000Z",
    "tags": []
   },
   {
@@ -167,6 +200,13 @@
    "tags": []
   },
   {
+   "title": "Ex-minister Tasks Lawmakers On Budgetary Oversight, Accountability",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDRkSTZ5Yk5xVmlWSDkzMm9KZ00wV3dNMHdReU5EbjQ2eDJ5djhURllyNElHQjJ6djJGeFB4ejhjV0NSWjdFNlg0RHF5NzM5SFRBUml0NzlMTjhneEhLa01zX2lxb0F4aUsxQzZmcUk5cTY5YkR0WWcwTXZLSnBJYVVMM1dHOFltS2JWc19MOHh5Zw?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-21T12:09:03.000Z",
+   "tags": []
+  },
+  {
    "title": "Plague Review Finds Resistance Rare but Calls for Broader Surveillance",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNlFlVHQydjdENDVUZGFyYU44bERTWHgtUG5QX0hYYy03QXVVdlBtRW95MWxmUEVvR1NFcG56YzBsS196aUNLQ0lkQzI5dERMSHlWa3o1aGE0ZlVNRlRlWHJNQVMzU3dFbERzS1NCbDdQa1VkQkM0VnRyb1UzSWV1T1FvYmdNQ0I3S1BpLVQ2UEZkQWZVNVJpSzlLSQ?oc=5",
    "source": "Bioengineer.org",
@@ -176,58 +216,10 @@
    ]
   },
   {
-   "title": "The resistance to antibiotics seeks a place on the political agenda of the next legislature",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQamRXNUVTVXZSaFBrcjBWVE1FM1k0cUtOSmdpcTVyUm5uT0FiVVZtN3dvWnduWVlGUFphZERjYldEM3ppQi11V0o1T1dOVG9RWGdoNUt1RjF3cXNOR2V2bW9ISmdsbXN6YTd5a25zYURoeTZ5VE5EOFJWblh3WWlEMlBmcUk0c0RwNTRmMVZvb3Y2bTRMOG1MRGVzbE1La1JxYS1Sb1AxUEx1Z3lLMnJlVktxSFpDVVdsXzRvTHZfcGdWUWM5ellUdU1RazA5b3d5MExlQUZnV3IyMHotRVN1U3ZFcHlsM0pZV3pvbl8zNUpNbG9JUHhRTWloYnQ0UdIBgwJBVV95cUxPNkRiSnI4U3BOcHNZVzRuaExoMWw5NHhFYmRRaldqWFhJeVpMXzl6Y01WcFhSaS0zdEVhRm1EUXNXTmNfejVtbGpBM19BNGt6blJuVU5UQzN3WE9yaURiQ1pJRU1pMi1aX21RdEtaRy11UE1WYWJpOS1iVThsUHNVTG9aR0dZcDd1b1l1b1NaMmJRUTBleU5LV1dNazZsTVVybVd2UWdlNVFZQ1F1bnhLcUlZUF9WalM3SDl3ZlQyRzdCWDdreGRYdEtwenlzNjN3SWlzb3ByVUthVkxPZzhPNmVNb2dRVkNDN1pSNnJPUTNFMWNMNzdGbGVGTkQ1WFlyWGl3?oc=5",
-   "source": "Demócrata",
-   "date": "2026-12-21T04:00:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "Antibiotic resistance could cost Spain more than 1.3 billion annually by 2044",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnN6WXRqbFQtWndfR2NzbTdhN29WVl9FelFJVGpoU24tczFtclpkRGNlYzd5R1dabF9YSXRQRzJlRGVPN2VoQk5tNmx2QmktZTdybVgycmZBX0hTemZsNHd2bnF2RnB2SmJCd1dCQnpXUlByRzZNLVhhOGdmaDlZRDY2Ym40U2pwWXJJQV9wV2stNHhibFBLWWhHTHotdjdtZUdzcHQ5MlZPd29ibTZ4ekZDLWtnY05DZ0Q3R9IBwgFBVV95cUxPdkc3QzA5dVdzaXQzc24tN3FBbmhCUk1STFlDVEpRT01jR2VpMWpHRXRpYlUwNXlCb1BIeTBUckY3T3FLY1kwaUhzR3JsNnFRMTNXSGMySDBTYmM3ZVdVLXJHQzJUSGNTM1FOeVN3Z0pkYlhQcUpKVkYzMkVjVG01M2JMdWtwN0hIY2RPQU1FYXN4SnIwUFg5bVV3UnBNZG5FQ1pSdlhrcnpuYWZucEIyY1hOcGFvdjJZWHFfNFpUZkRpUQ?oc=5",
-   "source": "Demócrata",
-   "date": "2026-12-21T04:00:00.000Z",
-   "tags": []
-  },
-  {
-   "title": "WHO and partners bring One Health action against antimicrobial resistance to communities in Aden",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUE9hRjBmUFJ6cWhtR3BadU9hM24wdndFLTgwQXRkZnh5ZGx6ZnVJUUZjY0pHVXdJNDJjLUtzTzh5T3Y1VFY1MU5TbU5qeFF4WXRKRjhWQ2cyeXR3X3Q1RlFnRURNSVV2SUdPMW1KSklBOXpmZ3NfMnI0alc4VVhjRFRzckdmWkEwUUc3T2JxR3Z6Y09hZGNlaEQ1SXliS2xSQjdMUXoxdTdpOV95Vk1VY0wyajh1RWcwOWZnUmtOZC1lMGwwVl9SZS1FTlltNWNkM2tZ?oc=5",
-   "source": "World Health Organization (WHO)",
-   "date": "2026-12-20T13:36:20.000Z",
-   "tags": [
-    "One Health"
-   ]
-  },
-  {
-   "title": "Seven previously unreported infections uncovered at Glasgow's flagship hospital",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVI3ZF9WOGVyZUxkT3d3bk1sWnJzUWxKVGFWWU45QW9uczhfMndyTE1wOUdQMm00Z2VpMWtUY0l1UmlBY1ZjNnlEb3l2M1N2eHNvVEl5R1dENDZHNlh5YjZwU08xZTR6aDRCUnotWFdxSkJ0NXNvRFRaYVo5NlA4RWUwZVFBMjNYOWdEWmlNZjVpUGtKTlB3dW9jWTVjQ3pV?oc=5",
-   "source": "The Herald",
-   "date": "2026-12-20T11:56:36.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "The call that changed everything: Two Indian scientists and a fight against superbugs",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGxRVnFDVklGcUlVM2k2b1A4LUl6Rm1EVEFHTjN1ZUgtU2tnTGhQRGg2RnVKR19PaG1oN2QxYzNab1VfMEtTTlFrQXE4NjMzN2FUUV84ZFIyTFYzX1RnUTctaWhHbGVzRVVTY1BSS2hlazZaOE5XSHpmUmhxQTJha1JuR2NSQ1h5LWV0Nkx0NDRieHdPWXNISFpva2pBV3dCemZCU3AtSk5tUUtKMEt5anFyb1RhTTc1Z19vakpSUmVpVVo5elNGQlVjQ3Eta3QwRnZBbmIwQU13eVZQV2RRSXZ5ZWlpZ9IB6wFBVV95cUxNRDRxZmJTeFpselU1TTNyb1gzaXhQRUZKdnpZRFlEUWVGRDdOZEoteWIwMGVKVjFaQmhyVlZQVWVpZzFpbnlrZEctTFdQclA5dENRYUpHYlh4RHRFTWVfeXdwREZNVHFUS0VxV1hLdFlkZVhGWWUyMHd1ZURoV1gxNzFzNk1PWk11OHdoSmstRkthMVU5YWIwNnRCd1NsVkJvdE1VeTVIVlppLWxOaGtMM2gyZHlXbkwteFBnUHM0YldnelpfUmVzTkU0NkdWOXpuRkFoSW9iWE00emNHcEhpNUtpSzlTX0I4N1hj?oc=5",
-   "source": "India Today",
-   "date": "2026-12-20T04:27:42.000Z",
-   "tags": []
-  },
-  {
-   "title": "AMR: Tinubu Orders Yearly Progress Reports From Ministries, Agencies",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWlhaFVNRFRGNnlTNTBPZHNaOU13NmZnM0wwMm5ZdFBtNVpDNExqalZhSGo1MzBXVmc4MkpPdl9kRDFfUUk2N0ZaV3lSc1o4dnJxMHk5aFVsSlZUci1QRHlVa1phanNpalRfeGhvYldXajZJNmt2UDJidkU0b0hKTmNZNzFCbTlyTE4xWHFFUQ?oc=5",
-   "source": "https://thefact.ng/",
-   "date": "2026-12-18T21:49:23.000Z",
-   "tags": [
-    "Surveillance"
-   ]
-  },
-  {
-   "title": "Strengthening AMS in hospitals serving deprived populations via international improvement programme",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMjk3V3hXa2FUV25ITHA4RnkyRFFlejBCejdhT25PMi1QaUFOVzliZ01LeFQ5R3EwWW9IakdlSWR0VEZQNVB0SF9ha3c3Wm5BWTgyWmF1Q3dwN2FocHpKZWRack1UREhsVmtBaGpaR1JYTEZxSlVQVFRLNDF5dUI5b2c4ZDlfSTBkSTBzclIyUVhPcDh6ZmN0M280STFmM0ZtdDBZWDRkeFlfLWdyMFJlLTd3aXZ0ajlaRWpDampKZ3JBMGp5QzhCc0Q0cE1sVTJ5dTJudGRyVlRlaFNZc2x4NzdZbUpHNk9Ib180ektxQTdMRE91NWtKeUd1bzk5UlJFTnRmZDNiRHdlZGZGSWc?oc=5",
-   "source": "Hospital Pharmacy Europe",
-   "date": "2026-12-18T20:08:46.000Z",
+   "title": "Drug-resistant germs are 'growing threat' to US, causing more than 50,000 deaths annually: CDC",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0o2cFplaXlYYjFjOXZyczV0eXphY3hPVW81dTRRNlhCSTgxTloxT0tEVkRCX1kxT01vYkRPLW0xbTFMR1QyX0xETnBtTmFac1dKUHhCZkJRTll0ODB6SG45MzhpQ2N0MzZJU214OVRzZjhLTkhHWTM3WUttT3k0a0k3UV9iV0pKMFRwMEtRSXZCX1A1d09qVVdXdVdOSGvSAaQBQVVfeXFMUExheC1kN3pRM0VMYjN4RzE5OXlCMlB4d0NKSVhVcGplZkcxLXZCUTZ2OWF6Yzc1YnBmLTNLdkEwck5WZ2piZTBJMERnYU1qOXRxNTZGUDBjWEIwWTdIaEpVYXBxd0RHOE9tekxsRTR1TzNIWmxNX1BuVUlIUUZjR3JDcWxHTk1jdmtTTk41X3dWY1JxQUlIVTVabkVEMUVEVVhRVGo?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "date": "2026-12-21T08:52:48.000Z",
    "tags": []
   }
  ]
