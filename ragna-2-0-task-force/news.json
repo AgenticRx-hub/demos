@@ -1,26 +1,232 @@
 {
- "updated": "2026-12-27T13:30:06.757Z",
- "digest": "3 AMR headlines in the last two weeks.",
+ "updated": "2026-12-27T22:24:13.779Z",
+ "digest": "30 AMR headlines in the last two weeks; most about surveillance (5), r&d (2), regulation (1).",
  "items": [
   {
-   "title": "Independent evaluation of global COVID-19 response announced",
-   "link": "https://www.who.int/news/item/09-07-2020-independent-evaluation-of-global-covid-19-response-announced",
-   "source": "WHO news",
-   "date": "2020-07-09T13:40:54.000Z",
+   "title": "A review found multidrug-resistant bacteria in about 44% of urinary infections among older adults—but the rate varied widely by study",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3RaYUpJcVpzb29jOFVEWnZTOFkxVTJoZkRROHhfREJiZTJqVGNkYXpZZjA5STBuTVN1OEw2amlRZGpOZG5BcF84M3JBYVhSSS01VS10dHZNeGh4bmo2aXBVVG1URm5mSEV3SHVsNElWQkFQMlIxandheXNLdVJJVnNkVzlTTjBOWFh6d2VTbGlJRXJDSDAzWTQ0ZkF6WTA?oc=5",
+   "source": "Medical Daily",
+   "date": "2026-12-27T13:01:57.000Z",
    "tags": []
   },
   {
-   "title": "WHO calls on malaria-endemic countries to strengthen monitoring of antimalarial drug efficacy",
-   "link": "https://www.who.int/news/item/11-12-2010-who-calls-on-malaria-endemic-countries-to-strengthen-monitoring-of-antimalarial-drug-efficacy",
-   "source": "WHO news",
-   "date": "2020-01-10T12:27:45.000Z",
+   "title": "FG Expands AMR Surveillance, Targets Responsible Antibiotic Use",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbW5la0FpSl9oaEtuRnNkTGozM3hpUjFkSE0xN1ltMDVvMkZLeTJaWUpZUEo5emlqWnBibXQzTzZXa2xjaUMwVklVWVcxdE5aUUlSM0Q2WllzYTZ5blVMU21KT2VSamgtZHM0SkxZbmVlLXZQcTdYODRRaXZhWFI5TC03NV9FRE5SNWhQeU9B?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-27T07:29:30.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "AMR: Drug-Resistant Infections Kill 1.14m People Globally, Nigeria, Africa Face Rising Threat",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFM1cDhUMldtVkVoZEJTeFBxeW02TzY5MjdPNTR6aWFwckdxZWNydWZNYmQ0ZWdORHNqbDFvbTR0Q1BfRi16cnhhdnNfU19aV2pKMG1CMVFQUXpmeVQ5MUg5ajJvbHNNTzR2OVZIcEpsUmJtOVR2Z3pJUXBZRzZVOFZRNnpNTHVkdFhyaDBBMlVObFpBdC1xbTFCVk5fMGhhTDF0V1JsOGtQQkVadm1aN0d5aw?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-27T02:33:19.000Z",
    "tags": []
   },
   {
-   "title": "WHO recommends 29 ways to stop surgical infections and avoid superbugs",
-   "link": "https://www.who.int/news/item/03-11-2016-who-recommends-29-ways-to-stop-surgical-infections-and-avoid-superbugs",
-   "source": "WHO news",
-   "date": "2018-06-02T02:19:44.000Z",
+   "title": "Ex-minister Tasks Lawmakers On Budgetary Oversight, Accountability",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeDRkSTZ5Yk5xVmlWSDkzMm9KZ00wV3dNMHdReU5EbjQ2eDJ5djhURllyNElHQjJ6djJGeFB4ejhjV0NSWjdFNlg0RHF5NzM5SFRBUml0NzlMTjhneEhLa01zX2lxb0F4aUsxQzZmcUk5cTY5YkR0WWcwTXZLSnBJYVVMM1dHOFltS2JWc19MOHh5Zw?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-26T23:45:14.000Z",
+   "tags": []
+  },
+  {
+   "title": "AMR: Poor Sanitation, Waste Disposal Worsen Drug Resistance, Minister Warn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcy1lb0xTeXBMU2diR2FuWDJfWGh1WUJQa1JnR3Zvd2FBSWZNUzdMN3puXzhodmc4bG4yT1o0NFg1ZS1JMkJxdnFxZVpzVWNMWkpPYTdxNWVKdWdJd2hJaTI4YXJnWWNQSXlCT2g1RDJNZHd1c2Q3YTZucGd6VlBtNlI2LS1Xd0E3RUhJaExWdmZPdU9KRFQzQTFR?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-26T15:48:53.000Z",
+   "tags": []
+  },
+  {
+   "title": "Iranian Nano Product Targets Antibiotic Resistance",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSW1PS2h3UDFQNVJZLXJVRFJRWHhFbS12RExfQlpvVU54STRmU1FvdTd3VWdGUzRLaFNqczZkVXh5X2x2dFB4TnpvUXdja0pLR3VSNHNsVDlrLWczWDJxRzhvdjZqeUl4V2d2WTBGdnlrWDlEcEFiOGJEQmVPYXdkWFZ0eW16dw?oc=5",
+   "source": "خبرگزاری آنا",
+   "date": "2026-12-26T11:33:19.000Z",
+   "tags": []
+  },
+  {
+   "title": "Dubai scientist awarded Harvard fellowship to study antibiotic resistance",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaDdKZjlEX203QnlIdm00b3VCcUxHRFh6TW5BbHh6ZjZLM0l6RGZBZnVGR1Ewb01Kb191T1F5QUt3YVNENXozY2xJRFdUQkYwX2pwbEtCcDdkYUVTdml6YjBtY2hXajJGTHZGUm5BQlpuZ09QT25YOENWckhPb1hxdm9CR0hxbUJTM1ZLNll6bGwwaUdjeWc5ZlRZYkRKX1Z1amJmV1lXeHhFMUZsWFpwYmxLUF84U0J60gHLAUFVX3lxTE5qeC1vTXYxMnN2bVpySjlWbDVweURSYkJQQVhjNGJjaDF2VkRaOWNaa1ZCdzdYSjJ3QUlCS0Nma0VrRXRDU25Qa1hZSXRjekhJZ3lMR3lQUTY4dVJ6WVlWdHlxY01vS2ltUDE5b0R6NFFuV293aXBfQ2dyekFpcV9WTElkZFU4R3VCeWhoZ3ZFLVpacERuWWdLNkxKSjREMy1lNW1uLXcwWTZSUnNDSUljZVVOOUxXcVpJRHZWNEhuU0pVVWFBOFJvYnVv?oc=5",
+   "source": "Gulf News",
+   "date": "2026-12-25T10:40:16.000Z",
+   "tags": []
+  },
+  {
+   "title": "Biaxin Antibiotics: A Practical Look at Their Role in Managing Bacterial Infections - View VSzrQk9Gz",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUhRRUVUY1pVVU05anJvLXMyZGVYbUtkZUpDY3Rhc2xuNEt6b1NsZjZwQjBEQzFSYUs4RFYyaGdEOTVJeXNUeDVqRkphWDM5S1RKVHV3VHBkVDRHTklWcFUzRzFLRnNQd1J3VlBERXNLMmVHN0FuSWZ4Z1JBZXpWeWZjbjIwV1Q3dUs3MFdONWg2YlNGbklB?oc=5",
+   "source": "NTNU",
+   "date": "2026-12-25T10:00:55.000Z",
+   "tags": []
+  },
+  {
+   "title": "AMR: Tinubu Orders Yearly Progress Reports From Ministries, Agencies",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTWlhaFVNRFRGNnlTNTBPZHNaOU13NmZnM0wwMm5ZdFBtNVpDNExqalZhSGo1MzBXVmc4MkpPdl9kRDFfUUk2N0ZaV3lSc1o4dnJxMHk5aFVsSlZUci1QRHlVa1phanNpalRfeGhvYldXajZJNmt2UDJidkU0b0hKTmNZNzFCbTlyTE4xWHFFUQ?oc=5",
+   "source": "https://thefact.ng/",
+   "date": "2026-12-25T05:15:14.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Rynfobel® for Intravenous Infusion 1 g, Meiji Seika Pharma's Novel β-Lactamase Inhibitor, Receives Manufacturing and Marketing Approval in Japan",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNDF5S3VuMkx6enlWZFJqUnNmV3JnTFRvd1pzbUZSYy1DZ0Z4NTVwYXNRWWI3czZoVE44M1lBc1h4anhvNDFnLUpwOTJUa1hzR29XYnBvTDJuLTB2Z2NLRDFFeWxYckFGMFhxZUxQcm1ScURjMS1mSWZWRkFzQXA3bmVkOFJxOFZYYkM3VmVBdERCRVFOZVFtUVdEVzlLY3I4NkFZN0ZwLXdRYmFsVTl0ek8teDJnajhZcWxldlk5MzQxN0NpSUl2QkljQXZBUnp5X2JBX3RSemM4eWd1NDdfRnBRZkpNYVBCQVVtS09XR2pkeHlxd2h6RUc1MU5URXRsbklMRVlQWUoyQmZRT0NUZFZhOA?oc=5",
+   "source": "BioSpace",
+   "date": "2026-12-25T01:09:08.000Z",
+   "tags": [
+    "Regulation",
+    "R&D"
+   ]
+  },
+  {
+   "title": "Tinubu Targets Fake Drugs, Antibiotic Misuse In Renewed AMR Fight",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObnEyZl9aVXlVOG9nT0ZPaGxXeFM2QXdZcUlURHRndTJaT19RZnpLTUFlTm9rNGxSeDFHOWxpN29SSFlYXzdfTXdINGt6eWctOTg0bmpEeXhxTWFiVFdza3NvYUFfXzE0Y21PX3h6d29TVVVSSUZ4bi1qZTB5Q3pFdVBNaF9DREc4OUMyRXh0Wmg?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-24T13:36:47.000Z",
+   "tags": []
+  },
+  {
+   "title": "Abuja: From Commitment to Action, reflecting on the Global Conference on Antimicrobial Resistance held in Abuja.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTGZOakstSnlWTzFmUDhMWXoyUkNzR3M3dXBsZlZZSEhBY01TY0d1UDJlQXpObzNBLVZnY2FYbmFKUkE5WHVuU1ZCTXBLeEdFUEJVemk0dDFBWkR6WlNaZl9CYmROY0x5R29YTl8tTTZtMjZJc3N4VFFrUG8wYVRLZHBEbjZWX054XzlySEdDTW1KVVdVaGNTZ01LbS1HYnl6RWNEdWVPMmJncU1XYkR3VzJxRDIwcDJuVXFXNjcxU2VvVGNkWFRNeDNlSkhwX3o1QzJoMFZwSHZBMlk?oc=5",
+   "source": "WHO | Regional Office for Africa",
+   "date": "2026-12-24T11:10:53.000Z",
+   "tags": []
+  },
+  {
+   "title": "Why is Antimicrobial Resistance (AMR) considered a silent pandemic in modern healthcare? Discuss in the light of the ‘One Health’ approach to mitigate this growing threat. – GKToday",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOMDRDbzkyQ09HUVVVWVY5cUJaMzNHMUZXbHBoVThSZEdmYVl6RmpzSkFoV1hLUnU3SWlDQWRwMk9SamZZZlFPdU1GWFFLNXNqLUpJaFJNbzFrazVlNnRjMU5BUUhJUjZDbHoxSlROVVh2NlZ2VmY0akRpZU5ET0Q1X3d3SXpMdE44STZCcXJoTDB0cFM5M0FEemhPVE9XQ2Zsa3pxRGFBMlMwUzdKcXIxQVR6Y0lMaDZlaUltUTZnN3ZkTmJGcmx4NFVyelNiYmVaRS1FR2VuQzBTNUdtaXpxR2R5ZC1IcWxKMTlFVWJuTHJGb2hBclI5STlZU3BmQXNOMVVDbl9MUHZZNGI0NjVGaWlOVm4tbG5meS11bWppUm50TmpZS1BoTmM4LTI?oc=5",
+   "source": "GK Today",
+   "date": "2026-12-24T10:15:17.000Z",
+   "tags": [
+    "One Health"
+   ]
+  },
+  {
+   "title": "Systemic Antibiotic Prophylaxis After Open Fractures and Antimicrobial Resistance in Fracture-Related Infection: Current Evidence and Knowledge Gaps",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOclA3OG1kZlR5Q0VBVV9sdkdnVFlSZTdTcFFYblJmUUw2enRIRHpQZkpLS0NpMkJCX3FWc1lTZWwwelh3SG1qTjcwUzNiOXF3LTc2eHJKYXJ2aHNyTzFMM2J2b0t0SlVxRU1XWE0wVm1xd3U3ZTlDVlR3UnZEeFRZai1IeFdiSENEY01hUnhfRFUwT2VuREJvMkhCQnV6emctWlo1RWVBUFpXN281MFJrdGt4Rld5NkZCX0lIOXBVZ0hRTGZuWFZWLWd6QU1OcFFxZ0xCV1dDWjFheDRpZUktU09NYjNmc24zenNCUVctWjJ1MVROSG5kalMwMUZMVUJodkNjdUpkVFgzQ0ZLX29KdUxDbTUzbFN4ZC1tWVdJVklGY1NDNjlOTy0tVWppUQ?oc=5",
+   "source": "Cureus",
+   "date": "2026-12-24T07:21:54.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu Orders Annual Reports On Antimicrobial Resistance, Backs Tougher Measures To Curb Drug Misuse",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclJkY3FPWXRkb29uRXUxdTY4YjZGVk14UWY1c2twaU00U2tySVZRMUpObU1USTlyR1UxeWxhTTBXdWtHcDZIM0NpRjZwTDJYR2hoa2Y5SW50TTVrdU5aY3RxcU92aTJiM2lFdUVFLWxPMVl4VW5BQlg4OXJ1eTBuZVVTcmhlWGxCVVItN1BVbXdhWU5FQlpNY3FqUUJQTW55R0ctbkI4STZuejFrYWYzdEdVajNKcUxxRHNoOFcwSQ?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-23T23:23:27.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Editorial Reviews Venom Antimicrobials, Including a Mouse Sepsis Study",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT2FKTk9vaUd3REVGRENnZEduM0Y5dlA4X25CWkpXSjZzcGI1VVA5dC1nWUNaSm9wSDhoV0x2X3dzdmFqQmtrU2h6eXNGWE1XdWNSS0wtMGZjWjdyS1dpN2JPZGI2Z1hZMUp4Z2hycDB6RkdDY1E2NDh5QnRyNDBJOVVqVmo5dUl0VldUQ0ZtOE1VZXJPTzQ5b2tR?oc=5",
+   "source": "Bioengineer.org",
+   "date": "2026-12-23T23:18:53.000Z",
+   "tags": []
+  },
+  {
+   "title": "Tinubu Orders Annual Reports On Nigeria’s Fight Against Drug-Resistant Infections",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSmZ5TzR6YjVORmdYbmJEVXFJWWZxRkFCQXFMUXNtZFZNVkZpOUNEZzZJbGJ6Uno2cFBwVC1ORE9mUmlDWHhQZXBhOVl6ZnllMXhwVVg4RVVqSWlEQkNWVU16UF9tZFI1U0phRkpwYzU0UHZtTDhSd3pvT0dORkxYeGlxaElra2EtbmtnVWtjM0l6TFpaNE9HMXBXOUFuUFAtVFVJcHh3?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-23T22:43:29.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Pharmacists Warn Against Self-Medication, Antibiotic Abuse",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZzZfcHJsOG9PYWFtREdDRWNPTzhkZl9tTDB1NzRNcm9MSkljb0RBRk5zZ2pHakEyZVVMWHF1a3d6SHlOTnljS0p3ZzhHYlF1REdLUFJNSUVtQWNzZV93MDM0X3FIbXpmTXVUX2s0YmVJdkdQaWFJdV9RUTJ1aWNodDB2ZHpKclE?oc=5",
+   "source": "LEADERSHIP Newspapers",
+   "date": "2026-12-23T22:20:16.000Z",
+   "tags": []
+  },
+  {
+   "title": "Superbugs, sewers and stories we don't tell: The unseen routes of antibiotic resistance in India",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbm5wSmE5MUhCVG1XWlNMTXkzelRfSC1mYlpjV1E4ZEhOM1lQaHdCdVpwa0VrTlZLb1U0T1hUbTBOTTJTN0Rka2JMMm5jdng2MlZ4TGxYeGx2UElXMmZ4WUxmZDNLcWVkaUtyUlBTQ2hNMjM1WkZ2aW05NmFoZzVNMkptaEpCWmlnakZpekZySmlld3NBRHVDUXF3RGVNTUlQbFJLbS1YelluZmZ6Z0dVckgtSmdXcmk4eTB3WWhvc2dibnlsWkdzZWhQVFQzRWZ6UEVTa1lkamRyTk5wbEdOeExEam96YVBWVF81Ml8tQWRUUDU1Ty1ZU3pVWdIBiAJBVV95cUxPLWctckNrWEc5eGZsSk5TcVpadVJkdkFOSXF6R1JSVUlwOXhJVTg3OGRxZ2lPemlxUGR3SVNTMEZaZ3I0NjdXVHVsN2dWQjFBY0dmZHU4WlNZa3ZQa1h6RFNkR3FGSTFINTUweGtOQ01jblRtRkNYamZqY19xNGlUMHlXRGtlZXdvUjJOdGhLTy1CZXpaM3hEQjRQRjJrMjNGUlA2YXJhYkJ5SUMxend5RlNVZVRrNGlSQ3l5eTY4Y0EyN3ZpVVUtb3hlNTkweTVKb1E2cWstbmRiQ0dCbGJORVN4VS1hbGt1eHZpM0FaejhaWmRfR0tjWGwzQV9KUGgxd2VqMEh3SzI?oc=5",
+   "source": "India Water Portal",
+   "date": "2026-12-23T17:35:19.000Z",
+   "tags": []
+  },
+  {
+   "title": "UNEP Warns Of Drug-Resistant Pollution In Nigeria’s Waterways",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUhCbjMtcXloV3hrWkhQa0dEQXFCUUg5WUJubFFYQnVvazBDelJtY293cklPV3IyenFKc0FoNXRCYUlJckNkQUlwVlZfaVFXWGZWT3dsU01Nd0ZnVVBsY204WlhLTlRJY3pUUnlyN1VobTN4c0RfQWpBdFl3VmZNOXNwc1FPTlU?oc=5",
+   "source": "https://thefact.ng/",
+   "date": "2026-12-23T13:50:36.000Z",
+   "tags": []
+  },
+  {
+   "title": "Antibiotic resistance market to reach USD 12.72B",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNUxabGtSVGpqVFRvdWY2cTZTa1ljX3hpV3FYclBWbXdhWkhfNnE0RUllZzkyLVNpejJkR0hTNHdiOUdTVnhjeFpWQmx5MlJGOGtHdEpsdkt2RzgtMmNaUDJuWVdZVWwzenJyZ25VWnhDX09rMkJIZUdYZjM4eXBoWWlB?oc=5",
+   "source": "Medical Buyer",
+   "date": "2026-12-23T12:30:32.000Z",
+   "tags": []
+  },
+  {
+   "title": "International group established to tackle antimicrobial resistance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenRnSGp0UmJNZ3dibGZfNmhxRU5ZY1NMX1FHdUpCNDJsVGM1b0dJMkN3a3JiYmNsYU9LR3BlMDdxMWtSME1ISUtQSmtIOXZmcGlBYjBCbWtLbVpEeHRzSkZBT3AxaGVQSXZwbEZKVzBiMHlCcENPS05wMzY3Y0tQMkRWSzNfZ2xhc3VMX3FnSGtIQ2VRTTZnT0pHUnQ?oc=5",
+   "source": "Ветеринария и жизнь",
+   "date": "2026-12-23T10:26:33.000Z",
+   "tags": []
+  },
+  {
+   "title": "Healthcare-associated infections and antimicrobial resistance in selected hospitals in Yemen: a prospective multicenter sentinel surveillance cohort",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1pGTE82NG9URFVmMmg0XzFCMWxjRmcwbzBzLVBlcUR5bGpXSk1LUFBMZHNUaWtpSU1JTXFnZEVrU1d1MUZWS241OGRVNVhrRHpFaFlsRWNOU1luN2txMGdoZ0JPdVZfUDcyR1NFYV9BTXM3NE0xdzhjNG1XZnFOQi1wcVBZU09Nc2FkY29TcU9sVDI5dTRYLUFSUkZRRzRRU25zZmRFZ2JtMjFZWUxUNEViYw?oc=5",
+   "source": "Frontiers",
+   "date": "2026-12-23T08:00:00.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "Small acne study finds a more than 30-fold rise in throat antibiotic resistance genes after doxycycline use",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRldMVi1CWmVnOEVQZHJJUm5wdlhxUFQ3cE4zM3YxbXRzYXVJOVl3RG92WUp6VkdnVVltbkN4UVVRQ3F5eE5NUnZ2ZWhSenBUMUhrM25fZTBPVWhRbTFDUkQyZ1NDMHRuT2hQTXZ2NWZ1YTNSTFlvc2VMb1dTQlYya0t2WUh2bk5PZ3hkWDZpeGk?oc=5",
+   "source": "Medical Daily",
+   "date": "2026-12-23T06:30:37.000Z",
+   "tags": []
+  },
+  {
+   "title": "Prevalence, molecular detection and antimicrobial resistance of Mannheimia haemolytica carrying PHSSA and Rpt2 genes in sheep in central Sudan",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5La3R0cEkwOHFOOXhKSk9yNU56N3g2dURZNGdMTDlCeTU4cURiazZQMlVHUnVRZEdkOVBZUHViMlNtT05raXBmNlBZbEQxdUNJbmYtZEx3bnB4aEU5SnRz?oc=5",
+   "source": "Nature",
+   "date": "2026-12-23T05:51:06.000Z",
+   "tags": []
+  },
+  {
+   "title": "Buying Salmon For Christmas - Read This First",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTF1Um90X1pmRGtsZlhCbG1faTMzcWZETjQ3a2VuLWViUGRqNmZMejM3Y3FxWUtfNmRseVFVbktBeXJqTHo2M3U1b2ZNOXlVbHJpTUxHX21tU09tODFwVE16cGFreVFJMmZ4c1dveC1rS29CMk5na25vTmJ5UUc0MU1SWGUtUQ?oc=5",
+   "source": "Tasmanian Times",
+   "date": "2026-12-23T04:32:12.000Z",
+   "tags": []
+  },
+  {
+   "title": "Partners Support in the Fight Against Antimicrobial Resistance | OMS | Bureau régional pour l'Afrique",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fVDVuOVF6RmhZdVo3QjBEdUwyb2ZidU9zRUpXbzhCOXpSOVlCLWl2UVlpcmxFd1k2MjhXTGJlM0lFb21oakJXaXo3TkdZMFk5aEdLUVBncDJYV2tER2poQVFqSjQ?oc=5",
+   "source": "WHO | Regional Office for Africa",
+   "date": "2026-12-22T19:42:19.000Z",
+   "tags": []
+  },
+  {
+   "title": "After Abuja, Nigeria moves to turn AMR commitments into action",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnRuUkRtdkhRWU5Xcldld29tTzJrTVkzN282dkNyeHF0U3VjcWctdWwzRW04MmNObDRQMjRIamoteGRTb1pzVUtWUGJBQ21tZHJudnNtdVF3Znd6cGx6WnZiUmo0eEZ1VmxpdFpQVnZaVi00SjhTZWQyRXVjU3Y4UHYyZVhUWm85c25zZmRFQmZDYTA4dUdmeUlkbDZUdw?oc=5",
+   "source": "WHO | Regional Office for Africa",
+   "date": "2026-12-22T13:17:41.000Z",
+   "tags": []
+  },
+  {
+   "title": "Discuss in the light of global health security why antimicrobial resistance poses an asymmetric threat to developing nations. How can international mechanisms ensure equitable access to novel life-saving therapeutics? – GKToday",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMlVMQ3lLUk1BVHREa3dqN25GeExSM1IxRE1hNlJudDJLbHVzRUNwSzhFRldQbE93UHh4Vzc1bUhpclc0SEJCamw5MGpiU1BxcTNINkFSZ25jSnB3Y0N3dE9QcG5QNExXUUdzbGlnZXFPWlRUM3F2NlBWYmJxbkEwTnNDekpjN2ljdzBaQUpiVE5aMndhazlFeEdjV21LVTNPQjNJTGFNYk5uYWljV295Q01vQlZySEk4NHVQY3J0aEtCNy15SDRBd2tMMFoxdDN0SnBFOF9lYi1HYm85QnZwelJJclRSRzlubVZ2X0R5TnpEcGxCZWstYzZPZHBwMUp2aG5kZnJsdkRPU3ZzQWhHSkx5akowSDZmX0VhYld4Zi02enNuTzRFS1IxRVJ0bDVHSkpnR2s0cTFSTnR2QUt6WERQMnR0QlIyWnc0X0FZR3NuQ2N3dDFVTUpR?oc=5",
+   "source": "GK Today",
+   "date": "2026-12-22T11:29:13.000Z",
+   "tags": [
+    "R&D"
+   ]
+  },
+  {
+   "title": "Be Antibiotics Aware Partner Toolkit",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HbzBuRXl0ZE9xX0tRVXA4TmZic2dib2V3TTNjbnk0NlZ4Mno1aXBnNk4zYnMyNEY2ckVjRHhDa3M5ZEF2T1g5LUc5WmQ5UWlGOVpYV05DSzMxXzZmejctOE5zTnRxV3k1TU1xNDRwU1FyMUdpdFRUdU5tWQ?oc=5",
+   "source": "Centers for Disease Control and Prevention | CDC (.gov)",
+   "date": "2026-12-22T08:00:00.000Z",
    "tags": []
   }
  ]
