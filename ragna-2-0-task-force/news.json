@@ -1,22 +1,41 @@
 {
- "updated": "2026-12-27T22:24:13.779Z",
- "digest": "30 AMR headlines in the last two weeks; most about surveillance (5), r&d (2), regulation (1).",
+ "updated": "2026-12-28T06:50:40.675Z",
+ "digest": "30 AMR headlines in the last two weeks; most about surveillance (4), one health (1).",
  "items": [
   {
-   "title": "A review found multidrug-resistant bacteria in about 44% of urinary infections among older adults—but the rate varied widely by study",
+   "title": "Superbugs Are Winning Because Nobody Gets Paid to Stop Them",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3IyTG1Temc2U0U5VmhIU28yZmlmUmpUQ1VmdlFncVBjLXZjbkRCQUh6eHZkWmtXWm04M05EVlVJVDliSVdPUUlRTkFtMjJOZkJkVUZWSUJKUkE1VU1maFRwOGZnQ2dvZkdQdEhDZXZ3bG9sczNpRVdKYXYtR0ozNjIzM3FSTlAyNUJZYU1XT1I?oc=5",
+   "source": "GeneOnline",
+   "date": "2026-12-28T03:49:39.000Z",
+   "tags": []
+  },
+  {
+   "title": "When antibiotics stop working, everyday medicine becomes harder to protect",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlBRUFhZX0hXc3Nib2dYamw5WnFQN29FSDBQaEVyOGhFekJWaFU4Zl9PRnFEQUlSVmp3UDZjNFM0VzRJTXlyNVdCNFBMMWRUNjVCUWhNYmVoeTFBNXNvcDMtYjI5QkJJOTZaMlgyWWtxT1dDamE5SllJamlYZ2xFVWhMV1BTNlpKX1pxVE54SF9uQ3cxWENGaXlFRThTbXl0UG5GcVljd0xlUHk3?oc=5",
+   "source": "www.razonysaber.com",
+   "date": "2026-12-28T01:43:14.000Z",
+   "tags": []
+  },
+  {
+   "title": "The Global Fight Against Viruses and Bacteria",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHVmck0xZXFCaHpUS1Y0Y1FiaWc4V241NDk3TFVncWdfMnY5MlF2ZWk1TGdqRDl1QWRfOGZLVnlHUVI4LXh4Mk95OXZKY2NDTnFzSFlsRjFXWnpKUmxjZ2hrNVlKVFdoUkxsT0c5Y3hYRWU2QVRLb1lpS2pKU2E3dUdrR2p4Zw?oc=5",
+   "source": "https://debuglies.com",
+   "date": "2026-12-27T14:08:03.000Z",
+   "tags": []
+  },
+  {
+   "title": "Nigeria Hosts First African Global Ministerial Conference On AMR",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWVpN1dscjJXbjdfTml4ak5FR1N1dGpxRGJ2QkxJOVBQLTZOdlViQkdsOFJvZjVPcWV0dERpTWhCTzJpUlEtSVdzUTg0MGFEVHM1dndIaWxHaWZPU0hSVi1ySFVkMWMtYzFfZ0lFcUNhSGd6Sjl0dmpvUVRBRXJ4T2dDdHFud3NPT0xfMw?oc=5",
+   "source": "https://thefact.ng/",
+   "date": "2026-12-27T13:29:37.000Z",
+   "tags": []
+  },
+  {
+   "title": "Drug-Resistant Bacteria Found in About 44% of Older Adults' Urinary Infections, but Results Varied Widely Across Studies",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT3RaYUpJcVpzb29jOFVEWnZTOFkxVTJoZkRROHhfREJiZTJqVGNkYXpZZjA5STBuTVN1OEw2amlRZGpOZG5BcF84M3JBYVhSSS01VS10dHZNeGh4bmo2aXBVVG1URm5mSEV3SHVsNElWQkFQMlIxandheXNLdVJJVnNkVzlTTjBOWFh6d2VTbGlJRXJDSDAzWTQ0ZkF6WTA?oc=5",
    "source": "Medical Daily",
    "date": "2026-12-27T13:01:57.000Z",
    "tags": []
-  },
-  {
-   "title": "FG Expands AMR Surveillance, Targets Responsible Antibiotic Use",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbW5la0FpSl9oaEtuRnNkTGozM3hpUjFkSE0xN1ltMDVvMkZLeTJaWUpZUEo5emlqWnBibXQzTzZXa2xjaUMwVklVWVcxdE5aUUlSM0Q2WllzYTZ5blVMU21KT2VSamgtZHM0SkxZbmVlLXZQcTdYODRRaXZhWFI5TC03NV9FRE5SNWhQeU9B?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "date": "2026-12-27T07:29:30.000Z",
-   "tags": [
-    "Surveillance"
-   ]
   },
   {
    "title": "AMR: Drug-Resistant Infections Kill 1.14m People Globally, Nigeria, Africa Face Rising Threat",
@@ -70,14 +89,11 @@
    ]
   },
   {
-   "title": "Rynfobel® for Intravenous Infusion 1 g, Meiji Seika Pharma's Novel β-Lactamase Inhibitor, Receives Manufacturing and Marketing Approval in Japan",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNDF5S3VuMkx6enlWZFJqUnNmV3JnTFRvd1pzbUZSYy1DZ0Z4NTVwYXNRWWI3czZoVE44M1lBc1h4anhvNDFnLUpwOTJUa1hzR29XYnBvTDJuLTB2Z2NLRDFFeWxYckFGMFhxZUxQcm1ScURjMS1mSWZWRkFzQXA3bmVkOFJxOFZYYkM3VmVBdERCRVFOZVFtUVdEVzlLY3I4NkFZN0ZwLXdRYmFsVTl0ek8teDJnajhZcWxldlk5MzQxN0NpSUl2QkljQXZBUnp5X2JBX3RSemM4eWd1NDdfRnBRZkpNYVBCQVVtS09XR2pkeHlxd2h6RUc1MU5URXRsbklMRVlQWUoyQmZRT0NUZFZhOA?oc=5",
-   "source": "BioSpace",
-   "date": "2026-12-25T01:09:08.000Z",
-   "tags": [
-    "Regulation",
-    "R&D"
-   ]
+   "title": "Opposition to Prescribing Zithromax (Azithromycin) on the Rise",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRzlMeWR3RTJjWnQ0WG45TFlVRGRtVGhBR1RqaTNNcnBHTHFNZ2lWdTVqOEZ0X3NKT1N0LVBEVGVFVTV1S1ZaRTV0MUVRcEg3VXpUbm9aWEJvbWJXc0hiSTdyRzF5bm1ZWVg3a212UG56Rm1oMDVpNmRELUhnVzJCNjd1UlhLai1WTmxXTDZkbk5VZ19ac2xRZEExaUd5dw?oc=5",
+   "source": "Top Class Actions",
+   "date": "2026-12-24T20:40:29.000Z",
+   "tags": []
   },
   {
    "title": "Tinubu Targets Fake Drugs, Antibiotic Misuse In Renewed AMR Fight",
@@ -204,29 +220,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fVDVuOVF6RmhZdVo3QjBEdUwyb2ZidU9zRUpXbzhCOXpSOVlCLWl2UVlpcmxFd1k2MjhXTGJlM0lFb21oakJXaXo3TkdZMFk5aEdLUVBncDJYV2tER2poQVFqSjQ?oc=5",
    "source": "WHO | Regional Office for Africa",
    "date": "2026-12-22T19:42:19.000Z",
-   "tags": []
-  },
-  {
-   "title": "After Abuja, Nigeria moves to turn AMR commitments into action",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnRuUkRtdkhRWU5Xcldld29tTzJrTVkzN282dkNyeHF0U3VjcWctdWwzRW04MmNObDRQMjRIamoteGRTb1pzVUtWUGJBQ21tZHJudnNtdVF3Znd6cGx6WnZiUmo0eEZ1VmxpdFpQVnZaVi00SjhTZWQyRXVjU3Y4UHYyZVhUWm85c25zZmRFQmZDYTA4dUdmeUlkbDZUdw?oc=5",
-   "source": "WHO | Regional Office for Africa",
-   "date": "2026-12-22T13:17:41.000Z",
-   "tags": []
-  },
-  {
-   "title": "Discuss in the light of global health security why antimicrobial resistance poses an asymmetric threat to developing nations. How can international mechanisms ensure equitable access to novel life-saving therapeutics? – GKToday",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMlVMQ3lLUk1BVHREa3dqN25GeExSM1IxRE1hNlJudDJLbHVzRUNwSzhFRldQbE93UHh4Vzc1bUhpclc0SEJCamw5MGpiU1BxcTNINkFSZ25jSnB3Y0N3dE9QcG5QNExXUUdzbGlnZXFPWlRUM3F2NlBWYmJxbkEwTnNDekpjN2ljdzBaQUpiVE5aMndhazlFeEdjV21LVTNPQjNJTGFNYk5uYWljV295Q01vQlZySEk4NHVQY3J0aEtCNy15SDRBd2tMMFoxdDN0SnBFOF9lYi1HYm85QnZwelJJclRSRzlubVZ2X0R5TnpEcGxCZWstYzZPZHBwMUp2aG5kZnJsdkRPU3ZzQWhHSkx5akowSDZmX0VhYld4Zi02enNuTzRFS1IxRVJ0bDVHSkpnR2s0cTFSTnR2QUt6WERQMnR0QlIyWnc0X0FZR3NuQ2N3dDFVTUpR?oc=5",
-   "source": "GK Today",
-   "date": "2026-12-22T11:29:13.000Z",
-   "tags": [
-    "R&D"
-   ]
-  },
-  {
-   "title": "Be Antibiotics Aware Partner Toolkit",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HbzBuRXl0ZE9xX0tRVXA4TmZic2dib2V3TTNjbnk0NlZ4Mno1aXBnNk4zYnMyNEY2ckVjRHhDa3M5ZEF2T1g5LUc5WmQ5UWlGOVpYV05DSzMxXzZmejctOE5zTnRxV3k1TU1xNDRwU1FyMUdpdFRUdU5tWQ?oc=5",
-   "source": "Centers for Disease Control and Prevention | CDC (.gov)",
-   "date": "2026-12-22T08:00:00.000Z",
    "tags": []
   }
  ]
