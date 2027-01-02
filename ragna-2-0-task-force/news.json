@@ -1,7 +1,23 @@
 {
- "updated": "2027-01-01T19:57:10.004Z",
- "digest": "30 AMR headlines in the last two weeks; most about surveillance (3), regulation (1), labelling (1).",
+ "updated": "2027-01-02T06:38:00.305Z",
+ "digest": "30 AMR headlines in the last two weeks; most about surveillance (5), one health (1).",
  "items": [
+  {
+   "title": "Resistant Salmonella on Chicken: What the Government's Own Data Said Six Weeks Before FSIS Denied Our Petition",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUxKc2tWVDlDY0NFd1dlWG91M3ZHYWJfMFpCd0pvLWZWZGM2ZXduMVlvb29SX3RJYzlPbkVLaGtfOFFZc3JXdmV5LTV0cTJMbTBZeUtVY05yS0xBUEdBVXhBN0FBS3MzRzJwUHJFeUdXek5xU3cxQVpyU3FIZjdqQTU0NGVLZFNFYTJLblIxODhMT0NZRk4wYlZkR3U2dWFURjFYbEhVLUsyT2l1TXJ5ODBJYlNMX1daZE9NQ0czaDNiT09lNl9qdnBBVEhmeVkxN0ZkZEJMNG1YZFVmLXNJ?oc=5",
+   "source": "Marler Blog",
+   "date": "2027-01-02T02:41:44.000Z",
+   "tags": [
+    "Surveillance"
+   ]
+  },
+  {
+   "title": "ANTIBIOTICS ARE LOSING THEIR POWER AGAINST INFECTIONS | The Daily Guardian - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3hYWm9yTUVMa0cxVHVuclEtV3l2OGUxdmNyYktWczNOLW9Ua1c2VDB0bkw3R1FUTGVUY3BlVlVrdjAwd0VSUU9pQUl3NXdhMEtISUphb29MWkNfNWhHS2Nqb2s4SG5iYUVqYWRqTmFOSXlBWjB2ZU1jRmFHRGhnRDV6VEtnVEkxclVXRThIbjZ2Vms1RUkyaS1NQThyOGwzSmstWjRQNFF6VlRfbFlRdXpDdk8?oc=5",
+   "source": "Magzter",
+   "date": "2027-01-01T22:48:37.000Z",
+   "tags": []
+  },
   {
    "title": "Frogs, Sharks, and Other Animals Could Help Find New Ways to Fight Antibiotic Resistance",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTBWOTc2TzRsam5SMXFFUUNaWWRZUHlBZDhuZlBoLWNHVC1xNWMyZnQta1pmOVFYRy1ib2lscE05bHVJYmhsdnlwdUtRbkQxVFRVd21xUks4VVlPbF9pck5OeFFsTHQ2djQyYVpkbGx2cGlMVkxuYWg2amNORTdWaUlWSXhSblZkT3g4T3dnR1I1T1hoS1BjS3p5TWdSRFRZVDRoNDl6cDNKNE5tN3RObG5wczMwV2xiSEoxcmZPQVRadm8?oc=5",
@@ -19,17 +35,26 @@
    "tags": []
   },
   {
-   "title": "Drug-resistant germs are 'growing threat' to US, causing more than 50,000 deaths annually: CDC",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0o2cFplaXlYYjFjOXZyczV0eXphY3hPVW81dTRRNlhCSTgxTloxT0tEVkRCX1kxT01vYkRPLW0xbTFMR1QyX0xETnBtTmFac1dKUHhCZkJRTll0ODB6SG45MzhpQ2N0MzZJU214OVRzZjhLTkhHWTM3WUttT3k0a0k3UV9iV0pKMFRwMEtRSXZCX1A1d09qVVdXdVdOSGvSAaQBQVVfeXFMUExheC1kN3pRM0VMYjN4RzE5OXlCMlB4d0NKSVhVcGplZkcxLXZCUTZ2OWF6Yzc1YnBmLTNLdkEwck5WZ2piZTBJMERnYU1qOXRxNTZGUDBjWEIwWTdIaEpVYXBxd0RHOE9tekxsRTR1TzNIWmxNX1BuVUlIUUZjR3JDcWxHTk1jdmtTTk41X3dWY1JxQUlIVTVabkVEMUVEVVhRVGo?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "date": "2027-01-01T08:54:19.000Z",
-   "tags": []
+   "title": "New NARMS report shows rising resistance in Salmonella, Campylobacter",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXJubVpFYjgtSDdwQkNuSkxSblRxQVI1bldseERnRDRFWVBmNHVOWGxMSXNhTDdfanpGSW01dnhQNXNnQ1hUcV9WS2U1eGhqemYzZDRhaERUMVBiREtNc2traG5EVEdFNWxoT2dsNnlheWQ5Y1dzUDFFS2hYbWI1WmV6UnFEMXZJSkVVa1RNT1hjam1oMU8zQkxLUi1ZUGVqTlI3UEpIQmhMRDBXUkgyc3pkWVRTS2xsa2c?oc=5",
+   "source": "CIDRAP",
+   "date": "2027-01-01T09:09:05.000Z",
+   "tags": [
+    "Surveillance"
+   ]
   },
   {
    "title": "Antibiotic Resistance Could Make a Shaving Nick Deadly, New Book Warns",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QeVN3bzQwcE5obXdYU2xaMTltUGJfNTJXeHZxX2xxUVhnZFp1RlZQM1FQcHJIbFlMOG9xUTdlNmt4YlZqRUpRNTRfemVRS2R3Unc?oc=5",
    "source": "매일경제",
    "date": "2027-01-01T07:19:32.000Z",
+   "tags": []
+  },
+  {
+   "title": "Antimicrobial Stewardship",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fcFVfQ0REcVl5QmFqSXhhNFY2cXhOTU1kSWo0a3BYVjlRY0xkbnNuOUNxcU1TZlhNbnhiRS1Sek82SkpLeDd4S1VqelJmTExSNGtoZXlkalRTX3ZseEE?oc=5",
+   "source": "GK Today",
+   "date": "2027-01-01T06:25:42.000Z",
    "tags": []
   },
   {
@@ -44,13 +69,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObnEyZl9aVXlVOG9nT0ZPaGxXeFM2QXdZcUlURHRndTJaT19RZnpLTUFlTm9rNGxSeDFHOWxpN29SSFlYXzdfTXdINGt6eWctOTg0bmpEeXhxTWFiVFdza3NvYUFfXzE0Y21PX3h6d29TVVVSSUZ4bi1qZTB5Q3pFdVBNaF9DREc4OUMyRXh0Wmg?oc=5",
    "source": "LEADERSHIP Newspapers",
    "date": "2026-12-31T22:12:51.000Z",
-   "tags": []
-  },
-  {
-   "title": "Ethical Analysis Finds Shared Justice Challenges in Climate and Antibiotic Resistance",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaW1Pb1hXYnp1VWJmZHpvRW1SWld6U2t4MzE1TzVNdmVlRnh4QXhGa3pRSXp4N3hGemxuVno1U09vbnpQVGpKaW02SGg4dnpYSjFBRUpkSjVhYUFFZkNXRURGMl81d3drWHlwdC1iQl84TnUtRzRfelZGVlVOUXZpYWpmSTRLV3pIMXByZE9Fb2RpbTJuWVR0VlpfT19CVW1ERjFpdF9mdlMxWHhDUkI4?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-31T19:55:09.000Z",
    "tags": []
   },
   {
@@ -130,20 +148,6 @@
    "tags": []
   },
   {
-   "title": "Tuberculosis: Undetected Drug-Resistant Cases Fuel Spread Of Infection – Experts Warn",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSlFsV2N4ZnM3bzhvTXZWN3dXWVotOUJiV3g3akZjckF5Qm55OXhLQTNSQkw5VHdyTGhLZWhfMVpHdDFZOHdObjdCMnM5bDJBMXVYR2dieHBmSjlvNGFhSTBwVjRNb2xpTjRkQS1FMnM5OFRLQTFLWUNrSGl1OHVkVW9KN0hZSVM0QTRYTU5LampQZG1BRnBvS0o5a1hlR29ERElpbF9oaXk?oc=5",
-   "source": "LEADERSHIP Newspapers",
-   "date": "2026-12-30T11:12:21.000Z",
-   "tags": []
-  },
-  {
-   "title": "Review Maps Systems Biology Approaches to Recurrent UTIs in Asian Women",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2ktZ3ZZeVFob2JXSFNnQU1KeHF2UkZLTEI5d1RnSlQ3Y0JKSFhyMjRCc2lJSzhWTE91WF9uRkRaSk96eDg0cDQxS0Z1ZUhUVUN2T094TXZSWnJDeDlaOTV0ekRrRGg5c2l2ZHR5LTBIZE9VbjhkLWxEcmN1MThfM3VwbF9uM09QdDBWZVRPM1dHRmNUa0xGQ3NUOC0?oc=5",
-   "source": "Bioengineer.org",
-   "date": "2026-12-30T09:15:58.000Z",
-   "tags": []
-  },
-  {
    "title": "Srinivas University & Srinivas Group of Colleges to organize health awareness rally",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUWFpDeG5PdVlLR0oxT3BEVXJFdUFIaXBZWF9TTGR6WldzTGlnNmsxRVNtNE9zRnVRcVJhZkRhTDZKQW51bmZ3dTE4S2VwS0FrbEFURDhQNUNQTzZjSGh2czB6NWE?oc=5",
    "source": "Daijiworld",
@@ -172,13 +176,11 @@
    "tags": []
   },
   {
-   "title": "Nonallergists Often Delabel Penicillin Allergy",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHJJTHZaWEJENW1ORWNwbW1DS3BwUEp3c0F1YWg4S3FkMDVfNmVSYzJDUlUybzh1MGJxVGZGRmVMcVdJWUd2UVR1RDhpTTNFbi1JRkFWcVRtVVpXa3lvd1FObjJDNEZBLXpmMmh1QVJGZThsYW9sRUNyVkV4MXRtT2xiaHRsSm0wa1oySGJNdmtBNHVtYjM5MG9fcFdtUGhwX0JZ?oc=5",
-   "source": "Medscape",
-   "date": "2026-12-29T11:25:40.000Z",
-   "tags": [
-    "Labelling"
-   ]
+   "title": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVhJSXNiMmRsMnhQRW5kNURnUG1hRkFQSTJQMUhiWG1FWjV3aDJYZjBwcU94aDh5V3g5TG41YlA4c21hdHBzNHNfcFQ5SWZxNVlTTWZkQktsX1lSb3djVVJGLUFzWnF3WkRzQVdsbEJ3cVZwalhtbnM1SXhHQjAwWnNidVAwSzRwSlpxVy12T0daZmpKU0ZsMlVEZkd6V29qcTZocjN1OWdsRjNvX2VuQTVMYmhoaGtYVU1UYlg2cloyZw?oc=5",
+   "source": "CIDRAP",
+   "date": "2026-12-29T15:53:00.000Z",
+   "tags": []
   },
   {
    "title": "2026 Antimicrobial Stewardship Highlights: Top 10 Most-Read Stories on Contagion",
@@ -195,20 +197,6 @@
    "tags": []
   },
   {
-   "title": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVhJSXNiMmRsMnhQRW5kNURnUG1hRkFQSTJQMUhiWG1FWjV3aDJYZjBwcU94aDh5V3g5TG41YlA4c21hdHBzNHNfcFQ5SWZxNVlTTWZkQktsX1lSb3djVVJGLUFzWnF3WkRzQVdsbEJ3cVZwalhtbnM1SXhHQjAwWnNidVAwSzRwSlpxVy12T0daZmpKU0ZsMlVEZkd6V29qcTZocjN1OWdsRjNvX2VuQTVMYmhoaGtYVU1UYlg2cloyZw?oc=5",
-   "source": "CIDRAP",
-   "date": "2026-12-28T23:11:30.000Z",
-   "tags": []
-  },
-  {
-   "title": "Hobart protest targets salmon farms’ florfenicol permit",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3RZak92ZGphVXY4aTlqRUhvLUtkbHUxT0VQWUtDaHBQTGgzZWloSzY2dEZYUjlrQmdZSHExQXB5VWVlTVY5bUcxTzJHekcxRHlpOFZxTkROODhsNmp6ZVFDOWJsTkd2SU80MngzdGJkY0t0Rmx0WVB3NExOa09XUzZn?oc=5",
-   "source": "Oz Arab Media",
-   "date": "2026-12-28T20:02:51.000Z",
-   "tags": []
-  },
-  {
    "title": "Ahmedabad Wastewater Study Finds Monthly Shifts in Resistance Genes",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNejI2aUstdFJRVll3WkhfbHhkZVRnR2pNZXlMLXo4TWVpbEZrYm9veW45dXp6anFWZ0xPQnVoQWxVZXNKaWFCTU9WeEhPYk1aR2tpX3Q2RjE5Q2JVY0REbWUwWVlaZlp2N2hHcF94LUtLbU0wNFNnekFNa1pZbklVa1Z5NlUzNGk3M0hVOUtGcVN4aFNRbnR3?oc=5",
    "source": "Bioengineer.org",
@@ -216,13 +204,25 @@
    "tags": []
   },
   {
-   "title": "Maharashtra FDA Crackdown: 71 Licences Suspended, 13 Food Businesses Ordered To Shut",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZlFzM3lpdVFiOWhtb0JxQTdEUEpDUlFrMmwtR3ZSZVNDU0V3UUtfZWo0UkRnUU1rWExpUzV3VTFNLVFqQ2MybWhjVzMwRm5yenVqbGFVUHl6RmU1OEFPS3VJcGg4eWs0VEotWUhJR2taUTNOdkdjckVtclA4NTNwT3FOVzItQ3VKN0xlYlVOSFZFU3VCc05sRU5qYzc5SGI5aUd5amVLUVRpTHlrS2V0SExZNWRFZDFsbTVRNE1LUEJnQTUxZXJ30gHMAUFVX3lxTE1ZdjNQbXNvRFMyeWJITm5sZVliUEhNOG14YnFCbXBhbkNJQ0RZbHdDSGtrNkZ6Y3JnOEhMankzRzdnMlhZLTBLbTNQSEE1WGxFNkRuRFlsWUc3VnhlQlcwamtySDktWjhWek1iUXJmNzJFZFVJbWVOYTRqM0JLS0R0UW9telZiNmNpLXFQaE5TbnhBaXdEX2xXWWZ6ZE9OeGFIZHdVa1NCU3c5LU42UjluS19rTzEwRHdOUzhRZ3E0RkVFTDczWmRFdjF0eQ?oc=5",
-   "source": "Lokmat Times",
-   "date": "2026-12-28T13:00:16.000Z",
-   "tags": [
-    "Regulation"
-   ]
+   "title": "Taking Azithromycin For Every Cough And Cold? Doctors Warn Of Antibiotic Resistance",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbjBFTE5oNnF4SlNCZFhYem50UERFbm1raXVnb045S0Q0TWpzdlNacnNYckh3blhhajEzMzl1UmRoVkFKOUdYU1NKbTVNbjdoajhraXlFR09RSWlIX3hGQjdkUkN2SkprNVE0SURQOFdRMkt1N0tZbFM0RnQxbHo1NGJzaUdaaGVWREdweEdmdTFWaS1FaWE4NXBpNHZhX3VNVEtweG1wbXRZUXV5R1l4UVFMeVptZmxxOW5RejU3ZGJ1akpCTWJiT3dPclFrX1BKbVhKVjUxTjFXR01k?oc=5",
+   "source": "Health and Me",
+   "date": "2026-12-28T10:30:00.000Z",
+   "tags": []
+  },
+  {
+   "title": "Superbugs Are Winning Because Nobody Gets Paid to Stop Them",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3IyTG1Temc2U0U5VmhIU28yZmlmUmpUQ1VmdlFncVBjLXZjbkRCQUh6eHZkWmtXWm04M05EVlVJVDliSVdPUUlRTkFtMjJOZkJkVUZWSUJKUkE1VU1maFRwOGZnQ2dvZkdQdEhDZXZ3bG9sczNpRVdKYXYtR0ozNjIzM3FSTlAyNUJZYU1XT1I?oc=5",
+   "source": "GeneOnline",
+   "date": "2026-12-28T03:50:14.000Z",
+   "tags": []
+  },
+  {
+   "title": "When antibiotics stop working, everyday medicine becomes harder to protect",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlBRUFhZX0hXc3Nib2dYamw5WnFQN29FSDBQaEVyOGhFekJWaFU4Zl9PRnFEQUlSVmp3UDZjNFM0VzRJTXlyNVdCNFBMMWRUNjVCUWhNYmVoeTFBNXNvcDMtYjI5QkJJOTZaMlgyWWtxT1dDamE5SllJamlYZ2xFVWhMV1BTNlpKX1pxVE54SF9uQ3cxWENGaXlFRThTbXl0UG5GcVljd0xlUHk3?oc=5",
+   "source": "www.razonysaber.com",
+   "date": "2026-12-28T01:43:14.000Z",
+   "tags": []
   }
  ]
 }
